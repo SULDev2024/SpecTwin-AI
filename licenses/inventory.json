@@ -1,0 +1,670 @@
+[
+  {
+    "name": "annotated-doc",
+    "version": "0.0.7",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/annotated-doc/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.8.0",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/annotated-types/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "anyio",
+    "version": "4.16.0",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/anyio/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "certifi",
+    "version": "2026.11.20",
+    "declared_license": "MPL-2.0",
+    "license_files": [
+      "licenses/certifi/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "cffi",
+    "version": "2.1.1",
+    "declared_license": "MIT-0",
+    "license_files": [
+      "licenses/cffi/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.3",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/charset-normalizer/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "click",
+    "version": "8.5.1",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/click/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "declared_license": "See included license files",
+    "license_files": [
+      "licenses/colorama/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "cryptography",
+    "version": "50.0.2",
+    "declared_license": "Apache-2.0 OR BSD-3-Clause",
+    "license_files": [
+      "licenses/cryptography/licenses/LICENSE",
+      "licenses/cryptography/licenses/LICENSE.APACHE",
+      "licenses/cryptography/licenses/LICENSE.BSD"
+    ]
+  },
+  {
+    "name": "distro",
+    "version": "1.9.0",
+    "declared_license": "Apache License, Version 2.0",
+    "license_files": [
+      "licenses/distro/LICENSE"
+    ]
+  },
+  {
+    "name": "fastapi",
+    "version": "0.165.0",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/fastapi/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "google-auth",
+    "version": "2.63.1",
+    "declared_license": "Apache 2.0",
+    "license_files": [
+      "licenses/google-auth/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "google-genai",
+    "version": "3.6.1",
+    "declared_license": "Apache-2.0",
+    "license_files": [
+      "licenses/google-genai/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/h11/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "httpcore",
+    "version": "1.0.9",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/httpcore/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "httpcore2",
+    "version": "2.16.2",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/httpcore2/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "httpx",
+    "version": "0.28.1",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/httpx/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "httpx2",
+    "version": "2.16.2",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/httpx2/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "hypothesis",
+    "version": "6.170.17",
+    "declared_license": "MPL-2.0",
+    "license_files": [
+      "licenses/hypothesis/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "idna",
+    "version": "3.20",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/idna/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "iniconfig",
+    "version": "2.3.1",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/iniconfig/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "jsonpatch",
+    "version": "1.48",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/jsonpatch/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "jsonpointer",
+    "version": "3.12",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/jsonpointer/licenses/AUTHORS",
+      "licenses/jsonpointer/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "langchain-core",
+    "version": "1.8.4",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/langchain-core/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "langchain-protocol",
+    "version": "0.0.22",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/langchain-protocol/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "langgraph",
+    "version": "1.2.24",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/langgraph/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "langgraph-checkpoint",
+    "version": "4.3.2",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/langgraph-checkpoint/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "langgraph-prebuilt",
+    "version": "1.1.3",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/langgraph-prebuilt/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "langgraph-sdk",
+    "version": "0.4.14",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/langgraph-sdk/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "langsmith",
+    "version": "0.16.2",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/langsmith/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "lxml",
+    "version": "6.1.3",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/lxml/licenses/LICENSE.txt",
+      "licenses/lxml/licenses/LICENSES.txt"
+    ]
+  },
+  {
+    "name": "markdown-it-py",
+    "version": "4.3.0",
+    "declared_license": "See included license files",
+    "license_files": [
+      "licenses/markdown-it-py/licenses/LICENSE",
+      "licenses/markdown-it-py/licenses/LICENSE.markdown-it"
+    ]
+  },
+  {
+    "name": "mdurl",
+    "version": "0.1.2",
+    "declared_license": "See included license files",
+    "license_files": [
+      "licenses/mdurl/LICENSE"
+    ]
+  },
+  {
+    "name": "networkx",
+    "version": "3.7",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/networkx/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "opentelemetry-api",
+    "version": "1.45.2",
+    "declared_license": "Apache-2.0",
+    "license_files": [
+      "licenses/opentelemetry-api/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "orjson",
+    "version": "3.13.0",
+    "declared_license": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+    "license_files": [
+      "licenses/orjson/licenses/LICENSE-APACHE",
+      "licenses/orjson/licenses/LICENSE-MIT",
+      "licenses/orjson/licenses/LICENSE-MPL-2.0"
+    ]
+  },
+  {
+    "name": "ormsgpack",
+    "version": "1.13.1",
+    "declared_license": "Apache-2.0 OR MIT",
+    "license_files": [
+      "licenses/ormsgpack/licenses/LICENSE-APACHE",
+      "licenses/ormsgpack/licenses/LICENSE-MIT"
+    ]
+  },
+  {
+    "name": "packaging",
+    "version": "26.4",
+    "declared_license": "Apache-2.0 OR BSD-2-Clause",
+    "license_files": [
+      "licenses/packaging/licenses/LICENSE",
+      "licenses/packaging/licenses/LICENSE.APACHE",
+      "licenses/packaging/licenses/LICENSE.BSD"
+    ]
+  },
+  {
+    "name": "pdfminer.six",
+    "version": "20260107",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/pdfminer.six/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pdfplumber",
+    "version": "0.11.11",
+    "declared_license": "See included license files",
+    "license_files": [
+      "licenses/pdfplumber/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "pillow",
+    "version": "13.0.0",
+    "declared_license": "MIT-CMU",
+    "license_files": [
+      "licenses/pillow/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pip",
+    "version": "25.0.1",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/pip/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "pluggy",
+    "version": "1.7.0",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/pluggy/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pyasn1",
+    "version": "0.6.5",
+    "declared_license": "BSD-2-Clause",
+    "license_files": [
+      "licenses/pyasn1/licenses/LICENSE.rst"
+    ]
+  },
+  {
+    "name": "pyasn1_modules",
+    "version": "0.4.2",
+    "declared_license": "BSD",
+    "license_files": [
+      "licenses/pyasn1_modules/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "pycparser",
+    "version": "3.12",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/pycparser/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.4",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/pydantic/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.50.5",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/pydantic_core/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pydantic-settings",
+    "version": "2.16.3",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/pydantic-settings/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "declared_license": "BSD-2-Clause",
+    "license_files": [
+      "licenses/Pygments/licenses/AUTHORS",
+      "licenses/Pygments/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pypdf",
+    "version": "7.2.0",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/pypdf/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pypdfium2",
+    "version": "5.15.2",
+    "declared_license": "BSD-3-Clause, Apache-2.0, dependency licenses",
+    "license_files": [
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/SHARED/Apache-2.0.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/abseil.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/agg23.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/all_except_musl/llvm-libc.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/android/catapult.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/android/cpu_features.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/android/libunwind.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/cibw_musl/libgcc_and_libstdc++.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/dragonbox-Apache2-LLVM.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/dragonbox-Boost.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/fast_float.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/freetype.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/harfbuzz.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/highway.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/icu.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/lcms.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/libjpeg_turbo.ijg",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/libjpeg_turbo.md",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/libopenjpeg.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/libpng.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/libtiff.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/pbin_and_sbuild/brotli.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/pbin_and_sbuild/libyuv.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/pbin_musl/musl.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/pdfium-binaries.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/pdfium.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/simdutf.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/v8_xfa/bigint.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/v8_xfa/fdlibm.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/v8_xfa/fp16.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/v8_xfa/inspector_protocol.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/v8_xfa/strongtalk.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/v8_xfa/v8.txt",
+      "licenses/pypdfium2/licenses/BUILD_LICENSES/zlib.txt",
+      "licenses/pypdfium2/licenses/LICENSES/Apache-2.0.txt",
+      "licenses/pypdfium2/licenses/LICENSES/BSD-3-Clause.txt",
+      "licenses/pypdfium2/licenses/LICENSES/CC-BY-4.0.txt"
+    ]
+  },
+  {
+    "name": "pytest",
+    "version": "9.2.0",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/pytest/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "python-docx",
+    "version": "1.2.0",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/python-docx/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "python-dotenv",
+    "version": "1.2.4",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/python-dotenv/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "python-multipart",
+    "version": "0.0.34",
+    "declared_license": "Apache-2.0",
+    "license_files": [
+      "licenses/python-multipart/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.4",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/PyYAML/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "reportlab",
+    "version": "5.1.2",
+    "declared_license": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+    "license_files": [
+      "licenses/reportlab/licenses/LICENSE",
+      "licenses/reportlab/reportlab/fonts/DarkGarden-copying-gpl.txt",
+      "licenses/reportlab/reportlab/fonts/DarkGarden-copying.txt",
+      "licenses/reportlab/reportlab/fonts/bitstream-vera-license.txt"
+    ]
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "declared_license": "Apache-2.0",
+    "license_files": [
+      "licenses/requests/licenses/LICENSE",
+      "licenses/requests/licenses/NOTICE"
+    ]
+  },
+  {
+    "name": "requests-toolbelt",
+    "version": "1.0.0",
+    "declared_license": "Apache 2.0",
+    "license_files": [
+      "licenses/requests-toolbelt/LICENSE"
+    ]
+  },
+  {
+    "name": "ruff",
+    "version": "0.17.6",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/ruff/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "simpy",
+    "version": "4.1.2",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/simpy/licenses/LICENSE.rst"
+    ]
+  },
+  {
+    "name": "sniffio",
+    "version": "1.3.1",
+    "declared_license": "MIT OR Apache-2.0",
+    "license_files": [
+      "licenses/sniffio/LICENSE",
+      "licenses/sniffio/LICENSE.APACHE2",
+      "licenses/sniffio/LICENSE.MIT"
+    ]
+  },
+  {
+    "name": "sortedcontainers",
+    "version": "2.4.0",
+    "declared_license": "Apache 2.0",
+    "license_files": [
+      "licenses/sortedcontainers/LICENSE"
+    ]
+  },
+  {
+    "name": "SQLAlchemy",
+    "version": "2.1.9",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/SQLAlchemy/licenses/AUTHORS",
+      "licenses/SQLAlchemy/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "starlette",
+    "version": "1.10.0",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/starlette/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "tenacity",
+    "version": "9.1.4",
+    "declared_license": "Apache 2.0",
+    "license_files": [
+      "licenses/tenacity/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "truststore",
+    "version": "0.10.5",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/truststore/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "declared_license": "PSF-2.0",
+    "license_files": [
+      "licenses/typing_extensions/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.5",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/typing-inspection/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.0",
+    "declared_license": "MIT",
+    "license_files": [
+      "licenses/urllib3/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "uuid_utils",
+    "version": "0.19.0",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/uuid_utils/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.54.0",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/uvicorn/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "websockets",
+    "version": "17.4",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/websockets/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "xxhash",
+    "version": "4.1.0",
+    "declared_license": "BSD-2-Clause",
+    "license_files": [
+      "licenses/xxhash/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "z3-solver",
+    "version": "5.4.1.0",
+    "declared_license": "MIT License",
+    "license_files": []
+  },
+  {
+    "name": "zstandard",
+    "version": "0.25.0",
+    "declared_license": "BSD-3-Clause",
+    "license_files": [
+      "licenses/zstandard/licenses/LICENSE"
+    ]
+  }
+]

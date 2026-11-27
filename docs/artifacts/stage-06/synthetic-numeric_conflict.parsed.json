@@ -1,0 +1,508 @@
+{
+  "metadata": {
+    "original_filename": "synthetic-formal.md",
+    "file_size": 731,
+    "processed_at": "2026-11-26T08:27:54.898630Z",
+    "duration_seconds": 0.003462
+  },
+  "content": {
+    "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+    "fingerprint": "59b6d454d5d2ccdc39152a770ba154727ca8854ec5bbef94ae5d2c04fb79e64c",
+    "file_format": "md",
+    "parser_version": "2.0.0",
+    "settings": {
+      "max_file_bytes": 10485760,
+      "max_pages": 200,
+      "max_blocks": 20000,
+      "max_characters": 2000000,
+      "max_cells": 20000,
+      "max_archive_members": 1000,
+      "max_archive_bytes": 31457280,
+      "max_compression_ratio": 200,
+      "max_processing_seconds": 30.0,
+      "chunk_characters": 2400,
+      "overlap_characters": 160,
+      "text_encoding": "auto",
+      "pdf_min_text_characters": 10,
+      "detect_pdf_tables": true
+    },
+    "encoding": "utf-8",
+    "status": "complete",
+    "blocks": [
+      {
+        "block_id": "blk_af44574aa82bfa64ee02c36ca60b3eb4",
+        "kind": "heading",
+        "original_text": "# SYNTHETIC formal verification\n",
+        "normalized_text": "# SYNTHETIC formal verification",
+        "source": {
+          "source_id": "src_e4cb0f570132c4aeb958c44079483610",
+          "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+          "block_id": "blk_af44574aa82bfa64ee02c36ca60b3eb4",
+          "start": 0,
+          "end": 32,
+          "quote": "# SYNTHETIC formal verification\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+            "heading_path": [
+              "SYNTHETIC formal verification"
+            ],
+            "line_start": 1,
+            "line_end": 1,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": 1,
+        "heading_title": "SYNTHETIC formal verification",
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_0755697917263125de0f7b5b4b443b96",
+        "kind": "unclassified",
+        "original_text": "\n",
+        "normalized_text": "",
+        "source": {
+          "source_id": "src_af84681588a209775054349df3676fba",
+          "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+          "block_id": "blk_0755697917263125de0f7b5b4b443b96",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+            "heading_path": [
+              "SYNTHETIC formal verification"
+            ],
+            "line_start": 2,
+            "line_end": 2,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_9c8a7e216cb1abe42f9edf5f90fdf5d9",
+        "kind": "paragraph",
+        "original_text": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+        "normalized_text": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+        "source": {
+          "source_id": "src_8eef2c5ce4a6ede8b0e976f8c8319b15",
+          "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+          "block_id": "blk_9c8a7e216cb1abe42f9edf5f90fdf5d9",
+          "start": 0,
+          "end": 349,
+          "quote": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+            "heading_path": [
+              "SYNTHETIC formal verification"
+            ],
+            "line_start": 3,
+            "line_end": 3,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_46429bfdb7a86fc8a3f3591cacff9b7a",
+        "kind": "unclassified",
+        "original_text": "\n",
+        "normalized_text": "",
+        "source": {
+          "source_id": "src_e2edcd2b266892176396465aac4231d9",
+          "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+          "block_id": "blk_46429bfdb7a86fc8a3f3591cacff9b7a",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+            "heading_path": [
+              "SYNTHETIC formal verification"
+            ],
+            "line_start": 4,
+            "line_end": 4,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_e31db7a3b3cd9d5b557b7b626b0e6c10",
+        "kind": "paragraph",
+        "original_text": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+        "normalized_text": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+        "source": {
+          "source_id": "src_d98338f9ef89d410fd927696dd482ced",
+          "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+          "block_id": "blk_e31db7a3b3cd9d5b557b7b626b0e6c10",
+          "start": 0,
+          "end": 348,
+          "quote": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+          "location": {
+            "page": null,
+            "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+            "heading_path": [
+              "SYNTHETIC formal verification"
+            ],
+            "line_start": 5,
+            "line_end": 5,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      }
+    ],
+    "sections": [
+      {
+        "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+        "title": "SYNTHETIC formal verification",
+        "level": 1,
+        "parent_id": null,
+        "heading_path": [
+          "SYNTHETIC formal verification"
+        ],
+        "heading_source": {
+          "source_id": "src_e4cb0f570132c4aeb958c44079483610",
+          "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+          "block_id": "blk_af44574aa82bfa64ee02c36ca60b3eb4",
+          "start": 0,
+          "end": 32,
+          "quote": "# SYNTHETIC formal verification\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+            "heading_path": [
+              "SYNTHETIC formal verification"
+            ],
+            "line_start": 1,
+            "line_end": 1,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "block_ids": [
+          "blk_af44574aa82bfa64ee02c36ca60b3eb4",
+          "blk_0755697917263125de0f7b5b4b443b96",
+          "blk_9c8a7e216cb1abe42f9edf5f90fdf5d9",
+          "blk_46429bfdb7a86fc8a3f3591cacff9b7a",
+          "blk_e31db7a3b3cd9d5b557b7b626b0e6c10"
+        ]
+      }
+    ],
+    "pages": [],
+    "tables": [],
+    "requirements": [
+      {
+        "candidate_id": "req_2ab8ba33e73980a6f694c0b25e5994dd",
+        "classification": "explicit_identifier",
+        "explicit_id": "REQ-1",
+        "detection_rule": "explicit_prefix_identifier",
+        "original_text": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+        "normalized_text": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+        "sources": [
+          {
+            "source_id": "src_8eef2c5ce4a6ede8b0e976f8c8319b15",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_9c8a7e216cb1abe42f9edf5f90fdf5d9",
+            "start": 0,
+            "end": 349,
+            "quote": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ]
+      },
+      {
+        "candidate_id": "req_505c12ac6afa7a2bf41aeb60024ad351",
+        "classification": "explicit_identifier",
+        "explicit_id": "REQ-2",
+        "detection_rule": "explicit_prefix_identifier",
+        "original_text": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+        "normalized_text": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+        "sources": [
+          {
+            "source_id": "src_d98338f9ef89d410fd927696dd482ced",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_e31db7a3b3cd9d5b557b7b626b0e6c10",
+            "start": 0,
+            "end": 348,
+            "quote": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ]
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "chunk_265c38dd651d22c5efbe973e7cee2a34",
+        "original_text": "# SYNTHETIC formal verification\n\n\n\nREQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n\n\n\nREQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+        "normalized_text": "# SYNTHETIC formal verification\n\nREQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n\nREQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+        "heading_path": [
+          "SYNTHETIC formal verification"
+        ],
+        "sources": [
+          {
+            "source_id": "src_e4cb0f570132c4aeb958c44079483610",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_af44574aa82bfa64ee02c36ca60b3eb4",
+            "start": 0,
+            "end": 32,
+            "quote": "# SYNTHETIC formal verification\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 1,
+              "line_end": 1,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_af84681588a209775054349df3676fba",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_0755697917263125de0f7b5b4b443b96",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 2,
+              "line_end": 2,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_8eef2c5ce4a6ede8b0e976f8c8319b15",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_9c8a7e216cb1abe42f9edf5f90fdf5d9",
+            "start": 0,
+            "end": 349,
+            "quote": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_e2edcd2b266892176396465aac4231d9",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_46429bfdb7a86fc8a3f3591cacff9b7a",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 4,
+              "line_end": 4,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_d98338f9ef89d410fd927696dd482ced",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_e31db7a3b3cd9d5b557b7b626b0e6c10",
+            "start": 0,
+            "end": 348,
+            "quote": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "approximate_tokens": 245,
+        "overlap_characters": 0
+      }
+    ],
+    "warnings": [
+      {
+        "code": "MARKDOWN_LITERAL_EVIDENCE",
+        "message": "Raw Markdown is retained; markup is not rendered and links are not followed.",
+        "location": null,
+        "affects_completeness": false
+      }
+    ],
+    "statistics": {
+      "pages": 0,
+      "blocks": 5,
+      "sections": 1,
+      "tables": 0,
+      "characters": 731,
+      "normalized_characters": 727,
+      "words": 130,
+      "explicit_candidates": 2,
+      "unique_explicit_ids": 2,
+      "heuristic_candidates": 0,
+      "unclassified_blocks": 3,
+      "chunks": 1,
+      "approximate_tokens": 244
+    },
+    "manifest": {
+      "sections": [
+        {
+          "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+          "title": "SYNTHETIC formal verification",
+          "level": 1,
+          "parent_id": null
+        }
+      ],
+      "explicit_ids": [
+        "REQ-1",
+        "REQ-2"
+      ],
+      "candidate_locations": [
+        {
+          "candidate_id": "req_2ab8ba33e73980a6f694c0b25e5994dd",
+          "classification": "explicit_identifier",
+          "source_ids": [
+            "src_8eef2c5ce4a6ede8b0e976f8c8319b15"
+          ]
+        },
+        {
+          "candidate_id": "req_505c12ac6afa7a2bf41aeb60024ad351",
+          "classification": "explicit_identifier",
+          "source_ids": [
+            "src_d98338f9ef89d410fd927696dd482ced"
+          ]
+        }
+      ],
+      "table_locations": [],
+      "chunk_ids": [
+        "chunk_265c38dd651d22c5efbe973e7cee2a34"
+      ],
+      "statistics": {
+        "pages": 0,
+        "blocks": 5,
+        "sections": 1,
+        "tables": 0,
+        "characters": 731,
+        "normalized_characters": 727,
+        "words": 130,
+        "explicit_candidates": 2,
+        "unique_explicit_ids": 2,
+        "heuristic_candidates": 0,
+        "unclassified_blocks": 3,
+        "chunks": 1,
+        "approximate_tokens": 244
+      }
+    }
+  }
+}

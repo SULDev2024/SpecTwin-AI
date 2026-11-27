@@ -1,0 +1,3531 @@
+[
+  {
+    "name": "@acemir/cssom",
+    "version": "0.9.33",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@acemir/cssom/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "@adobe/css-tools",
+    "version": "4.5.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@adobe/css-tools/LICENSE"
+    ]
+  },
+  {
+    "name": "@asamuzakjp/css-color",
+    "version": "4.1.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@asamuzakjp/css-color/LICENSE"
+    ]
+  },
+  {
+    "name": "lru-cache",
+    "version": "11.5.3",
+    "declared_license": "BlueOak-1.0.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@asamuzakjp/css-color/nested/lru-cache/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@asamuzakjp/dom-selector",
+    "version": "6.8.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@asamuzakjp/dom-selector/LICENSE"
+    ]
+  },
+  {
+    "name": "lru-cache",
+    "version": "11.5.3",
+    "declared_license": "BlueOak-1.0.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@asamuzakjp/dom-selector/nested/lru-cache/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@asamuzakjp/nwsapi",
+    "version": "2.3.9",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@asamuzakjp/nwsapi/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/code-frame",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/code-frame/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/compat-data",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/compat-data/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/core",
+    "version": "7.29.13",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/core/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/generator",
+    "version": "7.29.15",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/generator/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-compilation-targets",
+    "version": "7.29.13",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/helper-compilation-targets/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-globals",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/helper-globals/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-module-imports",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/helper-module-imports/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-module-transforms",
+    "version": "7.29.14",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/helper-module-transforms/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-plugin-utils",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/helper-plugin-utils/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-string-parser",
+    "version": "7.29.15",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/helper-string-parser/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-validator-identifier",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/helper-validator-identifier/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helper-validator-option",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/helper-validator-option/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/helpers",
+    "version": "7.29.15",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/helpers/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/parser",
+    "version": "7.29.15",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/parser/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/plugin-transform-react-jsx-self",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/plugin-transform-react-jsx-self/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/plugin-transform-react-jsx-source",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/plugin-transform-react-jsx-source/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/runtime",
+    "version": "7.29.15",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/runtime/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/template",
+    "version": "7.29.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/template/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/traverse",
+    "version": "7.29.15",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/traverse/LICENSE"
+    ]
+  },
+  {
+    "name": "@babel/types",
+    "version": "7.29.15",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@babel/types/LICENSE"
+    ]
+  },
+  {
+    "name": "@csstools/color-helpers",
+    "version": "6.1.3",
+    "declared_license": "MIT-0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@csstools/color-helpers/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@csstools/css-calc",
+    "version": "3.4.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@csstools/css-calc/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@csstools/css-color-parser",
+    "version": "4.2.8",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@csstools/css-color-parser/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@csstools/css-parser-algorithms",
+    "version": "4.0.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@csstools/css-parser-algorithms/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@csstools/css-syntax-patches-for-csstree",
+    "version": "1.1.17",
+    "declared_license": "MIT-0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@csstools/css-syntax-patches-for-csstree/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@csstools/css-tokenizer",
+    "version": "4.0.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@csstools/css-tokenizer/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@dagrejs/dagre",
+    "version": "3.1.4",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@dagrejs/dagre/LICENSE"
+    ]
+  },
+  {
+    "name": "@dagrejs/graphlib",
+    "version": "4.0.8",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@dagrejs/graphlib/LICENSE"
+    ]
+  },
+  {
+    "name": "@esbuild/win32-x64",
+    "version": "0.28.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/evanw/esbuild.git"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/@esbuild/win32-x64/package.json",
+      "licenses/frontend/@esbuild/win32-x64/README.md",
+      "licenses/frontend/@esbuild/win32-x64/README.md"
+    ]
+  },
+  {
+    "name": "@eslint-community/eslint-utils",
+    "version": "4.10.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint-community/eslint-utils/LICENSE"
+    ]
+  },
+  {
+    "name": "eslint-visitor-keys",
+    "version": "3.4.3",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint-community/eslint-utils/nested/eslint-visitor-keys/LICENSE"
+    ]
+  },
+  {
+    "name": "@eslint-community/regexpp",
+    "version": "4.12.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint-community/regexpp/LICENSE"
+    ]
+  },
+  {
+    "name": "@eslint/config-array",
+    "version": "0.21.2",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint/config-array/LICENSE"
+    ]
+  },
+  {
+    "name": "@eslint/config-helpers",
+    "version": "0.4.2",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint/config-helpers/LICENSE"
+    ]
+  },
+  {
+    "name": "@eslint/core",
+    "version": "0.17.0",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint/core/LICENSE"
+    ]
+  },
+  {
+    "name": "@eslint/eslintrc",
+    "version": "3.3.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint/eslintrc/LICENSE"
+    ]
+  },
+  {
+    "name": "globals",
+    "version": "14.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint/eslintrc/nested/globals/license"
+    ]
+  },
+  {
+    "name": "@eslint/js",
+    "version": "9.39.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint/js/LICENSE"
+    ]
+  },
+  {
+    "name": "@eslint/object-schema",
+    "version": "2.1.7",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint/object-schema/LICENSE"
+    ]
+  },
+  {
+    "name": "@eslint/plugin-kit",
+    "version": "0.4.1",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@eslint/plugin-kit/LICENSE"
+    ]
+  },
+  {
+    "name": "@exodus/bytes",
+    "version": "1.16.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@exodus/bytes/LICENSE"
+    ]
+  },
+  {
+    "name": "@humanfs/core",
+    "version": "0.19.2",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@humanfs/core/LICENSE"
+    ]
+  },
+  {
+    "name": "@humanfs/node",
+    "version": "0.16.8",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@humanfs/node/LICENSE"
+    ]
+  },
+  {
+    "name": "@humanfs/types",
+    "version": "0.15.0",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/humanwhocodes/humanfs.git"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/@humanfs/types/package.json",
+      "licenses/frontend/@humanfs/types/README.md",
+      "licenses/frontend/@humanfs/types/README.md"
+    ]
+  },
+  {
+    "name": "@humanwhocodes/module-importer",
+    "version": "1.0.1",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@humanwhocodes/module-importer/LICENSE"
+    ]
+  },
+  {
+    "name": "@humanwhocodes/retry",
+    "version": "0.4.3",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@humanwhocodes/retry/LICENSE"
+    ]
+  },
+  {
+    "name": "@isaacs/nonrecursive-glob-match",
+    "version": "1.1.0",
+    "declared_license": "BlueOak-1.0.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@isaacs/nonrecursive-glob-match/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@jridgewell/gen-mapping",
+    "version": "0.3.13",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@jridgewell/gen-mapping/LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/remapping",
+    "version": "2.3.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@jridgewell/remapping/LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/resolve-uri",
+    "version": "3.1.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@jridgewell/resolve-uri/LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/sourcemap-codec",
+    "version": "1.6.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@jridgewell/sourcemap-codec/LICENSE"
+    ]
+  },
+  {
+    "name": "@jridgewell/trace-mapping",
+    "version": "0.3.31",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@jridgewell/trace-mapping/LICENSE"
+    ]
+  },
+  {
+    "name": "@playwright/test",
+    "version": "1.65.1",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@playwright/test/LICENSE",
+      "licenses/frontend/@playwright/test/NOTICE"
+    ]
+  },
+  {
+    "name": "@radix-ui/primitive",
+    "version": "1.2.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/primitive/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-compose-refs",
+    "version": "1.1.5",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-compose-refs/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-context",
+    "version": "1.3.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-context/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-dialog",
+    "version": "1.3.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-dialog/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-dismissable-layer",
+    "version": "1.2.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-dismissable-layer/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-focus-guards",
+    "version": "1.2.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-focus-guards/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-focus-scope",
+    "version": "1.3.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-focus-scope/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-id",
+    "version": "1.1.4",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-id/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-portal",
+    "version": "1.2.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-portal/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-presence",
+    "version": "1.1.11",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-presence/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-primitive",
+    "version": "2.2.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-primitive/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-slot",
+    "version": "1.5.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-slot/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-use-callback-ref",
+    "version": "1.1.5",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-use-callback-ref/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-use-controllable-state",
+    "version": "1.3.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-use-controllable-state/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-use-effect-event",
+    "version": "0.0.5",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-use-effect-event/LICENSE"
+    ]
+  },
+  {
+    "name": "@radix-ui/react-use-layout-effect",
+    "version": "1.1.4",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@radix-ui/react-use-layout-effect/LICENSE"
+    ]
+  },
+  {
+    "name": "@reduxjs/toolkit",
+    "version": "2.15.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@reduxjs/toolkit/LICENSE"
+    ]
+  },
+  {
+    "name": "@rolldown/pluginutils",
+    "version": "1.0.0-rc.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@rolldown/pluginutils/LICENSE"
+    ]
+  },
+  {
+    "name": "@rollup/rollup-win32-x64-gnu",
+    "version": "4.68.8",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rollup/rollup.git"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/@rollup/rollup-win32-x64-gnu/package.json",
+      "licenses/frontend/@rollup/rollup-win32-x64-gnu/README.md",
+      "licenses/frontend/@rollup/rollup-win32-x64-gnu/README.md"
+    ]
+  },
+  {
+    "name": "@rollup/rollup-win32-x64-msvc",
+    "version": "4.68.8",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/rollup/rollup.git"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/@rollup/rollup-win32-x64-msvc/package.json",
+      "licenses/frontend/@rollup/rollup-win32-x64-msvc/README.md",
+      "licenses/frontend/@rollup/rollup-win32-x64-msvc/README.md"
+    ]
+  },
+  {
+    "name": "@standard-schema/spec",
+    "version": "1.1.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@standard-schema/spec/LICENSE"
+    ]
+  },
+  {
+    "name": "@standard-schema/utils",
+    "version": "0.3.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@standard-schema/utils/LICENSE"
+    ]
+  },
+  {
+    "name": "@tailwindcss/node",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@tailwindcss/node/LICENSE"
+    ]
+  },
+  {
+    "name": "@tailwindcss/oxide",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@tailwindcss/oxide/LICENSE"
+    ]
+  },
+  {
+    "name": "@tailwindcss/oxide-wasm32-wasi",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/tailwindlabs/tailwindcss.git",
+      "directory": "crates/node"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/@tailwindcss/oxide-wasm32-wasi/package.json",
+      "licenses/frontend/@tailwindcss/oxide-wasm32-wasi/README.md",
+      "licenses/frontend/@tailwindcss/oxide-wasm32-wasi/README.md"
+    ]
+  },
+  {
+    "name": "@emnapi/core",
+    "version": "1.11.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@tailwindcss/oxide-wasm32-wasi/nested/@emnapi/core/LICENSE"
+    ]
+  },
+  {
+    "name": "@emnapi/runtime",
+    "version": "1.11.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@tailwindcss/oxide-wasm32-wasi/nested/@emnapi/runtime/LICENSE"
+    ]
+  },
+  {
+    "name": "@emnapi/wasi-threads",
+    "version": "1.2.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@tailwindcss/oxide-wasm32-wasi/nested/@emnapi/wasi-threads/LICENSE"
+    ]
+  },
+  {
+    "name": "@napi-rs/wasm-runtime",
+    "version": "1.2.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/napi-rs/napi-rs.git",
+      "directory": "wasm-runtime"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/@napi-rs/wasm-runtime/package.json"
+    ]
+  },
+  {
+    "name": "@tybys/wasm-util",
+    "version": "0.10.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/toyobayashi/wasm-util.git"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/@tybys/wasm-util/package.json",
+      "licenses/frontend/@tybys/wasm-util/README.md",
+      "licenses/frontend/@tybys/wasm-util/README.md"
+    ]
+  },
+  {
+    "name": "tslib",
+    "version": "2.8.1",
+    "declared_license": "0BSD",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@tailwindcss/oxide-wasm32-wasi/nested/tslib/CopyrightNotice.txt",
+      "licenses/frontend/@tailwindcss/oxide-wasm32-wasi/nested/tslib/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "@tailwindcss/oxide-win32-x64-msvc",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@tailwindcss/oxide-win32-x64-msvc/LICENSE"
+    ]
+  },
+  {
+    "name": "@tailwindcss/vite",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@tailwindcss/vite/LICENSE"
+    ]
+  },
+  {
+    "name": "@tanstack/query-core",
+    "version": "5.108.4",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@tanstack/query-core/LICENSE"
+    ]
+  },
+  {
+    "name": "@tanstack/react-query",
+    "version": "5.108.4",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@tanstack/react-query/LICENSE"
+    ]
+  },
+  {
+    "name": "@testing-library/dom",
+    "version": "10.4.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@testing-library/dom/LICENSE"
+    ]
+  },
+  {
+    "name": "@testing-library/jest-dom",
+    "version": "6.9.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@testing-library/jest-dom/LICENSE"
+    ]
+  },
+  {
+    "name": "dom-accessibility-api",
+    "version": "0.6.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@testing-library/jest-dom/nested/dom-accessibility-api/LICENSE.md"
+    ]
+  },
+  {
+    "name": "@testing-library/react",
+    "version": "16.3.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@testing-library/react/LICENSE"
+    ]
+  },
+  {
+    "name": "@testing-library/user-event",
+    "version": "14.6.13",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@testing-library/user-event/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/aria-query",
+    "version": "5.0.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@types/aria-query/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/babel__core",
+    "version": "7.20.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@types/babel__core/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/babel__generator",
+    "version": "7.27.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@types/babel__generator/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/babel__template",
+    "version": "7.4.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@types/babel__template/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/babel__traverse",
+    "version": "7.28.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@types/babel__traverse/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/chai",
+    "version": "5.2.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@types/chai/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-array",
+    "version": "3.2.2",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-array/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-color",
+    "version": "3.1.3",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-color/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-drag",
+    "version": "3.0.7",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-drag/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-ease",
+    "version": "3.0.2",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-ease/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-interpolate",
+    "version": "3.0.4",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-interpolate/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-path",
+    "version": "3.1.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-path/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-scale",
+    "version": "4.0.9",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-scale/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-selection",
+    "version": "3.0.13",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-selection/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-shape",
+    "version": "3.2.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-shape/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-time",
+    "version": "3.0.4",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-time/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-timer",
+    "version": "3.0.2",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-timer/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-transition",
+    "version": "3.0.9",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-transition/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/d3-zoom",
+    "version": "3.0.9",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/d3-zoom/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/deep-eql",
+    "version": "4.0.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@types/deep-eql/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/estree",
+    "version": "1.0.11",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@types/estree/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/json-schema",
+    "version": "7.0.15",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@types/json-schema/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/node",
+    "version": "22.20.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@types/node/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/react",
+    "version": "19.3.3",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/react/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/react-dom",
+    "version": "19.3.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/react-dom/LICENSE"
+    ]
+  },
+  {
+    "name": "@types/use-sync-external-store",
+    "version": "0.0.6",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@types/use-sync-external-store/LICENSE"
+    ]
+  },
+  {
+    "name": "@typescript-eslint/eslint-plugin",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/eslint-plugin/LICENSE"
+    ]
+  },
+  {
+    "name": "ignore",
+    "version": "7.0.17",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/eslint-plugin/nested/ignore/LICENSE-MIT"
+    ]
+  },
+  {
+    "name": "@typescript-eslint/parser",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/parser/LICENSE"
+    ]
+  },
+  {
+    "name": "@typescript-eslint/project-service",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/project-service/LICENSE"
+    ]
+  },
+  {
+    "name": "@typescript-eslint/scope-manager",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/scope-manager/LICENSE"
+    ]
+  },
+  {
+    "name": "@typescript-eslint/tsconfig-utils",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/tsconfig-utils/LICENSE"
+    ]
+  },
+  {
+    "name": "@typescript-eslint/type-utils",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/type-utils/LICENSE"
+    ]
+  },
+  {
+    "name": "@typescript-eslint/types",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/types/LICENSE"
+    ]
+  },
+  {
+    "name": "@typescript-eslint/typescript-estree",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/typescript-estree/LICENSE"
+    ]
+  },
+  {
+    "name": "balanced-match",
+    "version": "4.0.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/typescript-estree/nested/balanced-match/LICENSE.md"
+    ]
+  },
+  {
+    "name": "brace-expansion",
+    "version": "5.1.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/typescript-estree/nested/brace-expansion/LICENSE"
+    ]
+  },
+  {
+    "name": "minimatch",
+    "version": "11.0.9",
+    "declared_license": "BlueOak-1.0.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/typescript-estree/nested/minimatch/LICENSE.md"
+    ]
+  },
+  {
+    "name": "semver",
+    "version": "7.8.6",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/typescript-estree/nested/semver/LICENSE"
+    ]
+  },
+  {
+    "name": "@typescript-eslint/utils",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/utils/LICENSE"
+    ]
+  },
+  {
+    "name": "@typescript-eslint/visitor-keys",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/visitor-keys/LICENSE"
+    ]
+  },
+  {
+    "name": "eslint-visitor-keys",
+    "version": "5.0.1",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@typescript-eslint/visitor-keys/nested/eslint-visitor-keys/LICENSE"
+    ]
+  },
+  {
+    "name": "@vitejs/plugin-react",
+    "version": "5.2.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@vitejs/plugin-react/LICENSE"
+    ]
+  },
+  {
+    "name": "@vitest/expect",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@vitest/expect/LICENSE"
+    ]
+  },
+  {
+    "name": "@vitest/mocker",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@vitest/mocker/LICENSE"
+    ]
+  },
+  {
+    "name": "magic-string",
+    "version": "0.30.21",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@vitest/mocker/nested/magic-string/LICENSE"
+    ]
+  },
+  {
+    "name": "@vitest/pretty-format",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@vitest/pretty-format/LICENSE"
+    ]
+  },
+  {
+    "name": "@vitest/runner",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@vitest/runner/LICENSE"
+    ]
+  },
+  {
+    "name": "@vitest/snapshot",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@vitest/snapshot/LICENSE"
+    ]
+  },
+  {
+    "name": "magic-string",
+    "version": "0.30.21",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@vitest/snapshot/nested/magic-string/LICENSE"
+    ]
+  },
+  {
+    "name": "@vitest/spy",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@vitest/spy/LICENSE"
+    ]
+  },
+  {
+    "name": "@vitest/utils",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/@vitest/utils/LICENSE"
+    ]
+  },
+  {
+    "name": "@xyflow/react",
+    "version": "12.12.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@xyflow/react/LICENSE"
+    ]
+  },
+  {
+    "name": "@xyflow/system",
+    "version": "0.0.84",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/@xyflow/system/LICENSE"
+    ]
+  },
+  {
+    "name": "acorn",
+    "version": "8.19.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/acorn/LICENSE"
+    ]
+  },
+  {
+    "name": "acorn-jsx",
+    "version": "5.3.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/acorn-jsx/LICENSE"
+    ]
+  },
+  {
+    "name": "agent-base",
+    "version": "7.1.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/agent-base/LICENSE"
+    ]
+  },
+  {
+    "name": "ajv",
+    "version": "6.15.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/ajv/LICENSE"
+    ]
+  },
+  {
+    "name": "ansi-regex",
+    "version": "5.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/ansi-regex/license"
+    ]
+  },
+  {
+    "name": "ansi-styles",
+    "version": "4.3.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/ansi-styles/license"
+    ]
+  },
+  {
+    "name": "argparse",
+    "version": "2.0.1",
+    "declared_license": "Python-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/argparse/LICENSE"
+    ]
+  },
+  {
+    "name": "aria-hidden",
+    "version": "1.2.6",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/aria-hidden/LICENSE"
+    ]
+  },
+  {
+    "name": "aria-query",
+    "version": "5.3.0",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/aria-query/LICENSE"
+    ]
+  },
+  {
+    "name": "assertion-error",
+    "version": "2.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/assertion-error/LICENSE"
+    ]
+  },
+  {
+    "name": "balanced-match",
+    "version": "1.0.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/balanced-match/LICENSE.md"
+    ]
+  },
+  {
+    "name": "baseline-browser-mapping",
+    "version": "2.11.39",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/baseline-browser-mapping/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "bidi-js",
+    "version": "1.1.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/bidi-js/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "brace-expansion",
+    "version": "1.1.22",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/brace-expansion/LICENSE"
+    ]
+  },
+  {
+    "name": "browserslist",
+    "version": "4.29.6",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/browserslist/LICENSE"
+    ]
+  },
+  {
+    "name": "callsites",
+    "version": "3.1.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/callsites/license"
+    ]
+  },
+  {
+    "name": "caniuse-lite",
+    "version": "1.0.30001828",
+    "declared_license": "CC-BY-4.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/caniuse-lite/LICENSE"
+    ]
+  },
+  {
+    "name": "chai",
+    "version": "6.3.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/chai/LICENSE"
+    ]
+  },
+  {
+    "name": "chalk",
+    "version": "4.1.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/chalk/license"
+    ]
+  },
+  {
+    "name": "classcat",
+    "version": "5.0.5",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/classcat/LICENSE.md"
+    ]
+  },
+  {
+    "name": "clsx",
+    "version": "2.1.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/clsx/license"
+    ]
+  },
+  {
+    "name": "color-convert",
+    "version": "2.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/color-convert/LICENSE"
+    ]
+  },
+  {
+    "name": "color-name",
+    "version": "1.1.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/color-name/LICENSE"
+    ]
+  },
+  {
+    "name": "concat-map",
+    "version": "0.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/concat-map/LICENSE"
+    ]
+  },
+  {
+    "name": "convert-source-map",
+    "version": "2.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/convert-source-map/LICENSE"
+    ]
+  },
+  {
+    "name": "cookie",
+    "version": "1.1.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/cookie/LICENSE"
+    ]
+  },
+  {
+    "name": "cross-spawn",
+    "version": "7.0.6",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/cross-spawn/LICENSE"
+    ]
+  },
+  {
+    "name": "css-tree",
+    "version": "3.2.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/css-tree/LICENSE"
+    ]
+  },
+  {
+    "name": "css.escape",
+    "version": "1.5.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/css.escape/LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "name": "cssstyle",
+    "version": "5.3.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/cssstyle/LICENSE"
+    ]
+  },
+  {
+    "name": "lru-cache",
+    "version": "11.5.3",
+    "declared_license": "BlueOak-1.0.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/cssstyle/nested/lru-cache/LICENSE.md"
+    ]
+  },
+  {
+    "name": "csstype",
+    "version": "3.2.4",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/csstype/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-array",
+    "version": "3.2.5",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-array/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-color",
+    "version": "3.1.1",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-color/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-dispatch",
+    "version": "3.0.2",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-dispatch/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-drag",
+    "version": "3.0.1",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-drag/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-ease",
+    "version": "3.0.2",
+    "declared_license": "BSD-3-Clause",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-ease/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-format",
+    "version": "3.1.3",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-format/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-interpolate",
+    "version": "3.0.2",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-interpolate/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-path",
+    "version": "3.1.1",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-path/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-scale",
+    "version": "4.0.3",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-scale/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-selection",
+    "version": "3.0.1",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-selection/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-shape",
+    "version": "3.2.1",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-shape/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-time",
+    "version": "3.1.1",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-time/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-time-format",
+    "version": "4.1.1",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-time-format/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-timer",
+    "version": "3.0.2",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-timer/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-transition",
+    "version": "3.0.2",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-transition/LICENSE"
+    ]
+  },
+  {
+    "name": "d3-zoom",
+    "version": "3.0.1",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/d3-zoom/LICENSE"
+    ]
+  },
+  {
+    "name": "data-urls",
+    "version": "6.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/data-urls/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "whatwg-mimetype",
+    "version": "5.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/data-urls/nested/whatwg-mimetype/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "debug",
+    "version": "4.4.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/debug/LICENSE"
+    ]
+  },
+  {
+    "name": "decimal.js",
+    "version": "10.6.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/decimal.js/LICENCE.md"
+    ]
+  },
+  {
+    "name": "decimal.js-light",
+    "version": "2.5.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/decimal.js-light/LICENCE.md"
+    ]
+  },
+  {
+    "name": "deep-is",
+    "version": "0.1.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/deep-is/LICENSE"
+    ]
+  },
+  {
+    "name": "dequal",
+    "version": "2.0.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/dequal/license"
+    ]
+  },
+  {
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/detect-libc/LICENSE"
+    ]
+  },
+  {
+    "name": "detect-node-es",
+    "version": "1.1.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/detect-node-es/LICENSE"
+    ]
+  },
+  {
+    "name": "dom-accessibility-api",
+    "version": "0.5.16",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/dom-accessibility-api/LICENSE.md"
+    ]
+  },
+  {
+    "name": "electron-to-chromium",
+    "version": "1.5.494",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/electron-to-chromium/LICENSE"
+    ]
+  },
+  {
+    "name": "enhanced-resolve",
+    "version": "5.27.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/enhanced-resolve/LICENSE"
+    ]
+  },
+  {
+    "name": "entities",
+    "version": "9.0.0",
+    "declared_license": "BSD-2-Clause",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/entities/LICENSE"
+    ]
+  },
+  {
+    "name": "es-module-lexer",
+    "version": "2.3.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/es-module-lexer/LICENSE"
+    ]
+  },
+  {
+    "name": "es-toolkit",
+    "version": "1.53.2",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/es-toolkit/LICENSE",
+      "licenses/frontend/es-toolkit/NOTICE"
+    ]
+  },
+  {
+    "name": "esbuild",
+    "version": "0.28.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/esbuild/LICENSE.md"
+    ]
+  },
+  {
+    "name": "escalade",
+    "version": "3.2.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/escalade/license"
+    ]
+  },
+  {
+    "name": "escape-string-regexp",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/escape-string-regexp/license"
+    ]
+  },
+  {
+    "name": "eslint",
+    "version": "9.39.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/eslint/LICENSE"
+    ]
+  },
+  {
+    "name": "eslint-plugin-react-hooks",
+    "version": "7.1.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/eslint-plugin-react-hooks/LICENSE"
+    ]
+  },
+  {
+    "name": "eslint-plugin-react-refresh",
+    "version": "0.4.26",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/eslint-plugin-react-refresh/LICENSE"
+    ]
+  },
+  {
+    "name": "eslint-scope",
+    "version": "8.4.0",
+    "declared_license": "BSD-2-Clause",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/eslint-scope/LICENSE"
+    ]
+  },
+  {
+    "name": "eslint-visitor-keys",
+    "version": "4.2.1",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/eslint-visitor-keys/LICENSE"
+    ]
+  },
+  {
+    "name": "espree",
+    "version": "10.4.0",
+    "declared_license": "BSD-2-Clause",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/espree/LICENSE"
+    ]
+  },
+  {
+    "name": "esquery",
+    "version": "1.7.0",
+    "declared_license": "BSD-3-Clause",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/esquery/license.txt"
+    ]
+  },
+  {
+    "name": "esrecurse",
+    "version": "4.3.0",
+    "declared_license": "BSD-2-Clause",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/estools/esrecurse.git"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/esrecurse/package.json",
+      "licenses/frontend/esrecurse/README.md",
+      "licenses/frontend/esrecurse/README.md"
+    ]
+  },
+  {
+    "name": "estraverse",
+    "version": "5.3.0",
+    "declared_license": "BSD-2-Clause",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/estraverse/LICENSE.BSD"
+    ]
+  },
+  {
+    "name": "estree-walker",
+    "version": "3.0.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/estree-walker/LICENSE"
+    ]
+  },
+  {
+    "name": "esutils",
+    "version": "2.0.3",
+    "declared_license": "BSD-2-Clause",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/esutils/LICENSE.BSD"
+    ]
+  },
+  {
+    "name": "eventemitter3",
+    "version": "5.0.4",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/eventemitter3/LICENSE"
+    ]
+  },
+  {
+    "name": "expect-type",
+    "version": "1.4.0",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/expect-type/LICENSE"
+    ]
+  },
+  {
+    "name": "fast-deep-equal",
+    "version": "3.1.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/fast-deep-equal/LICENSE"
+    ]
+  },
+  {
+    "name": "fast-json-stable-stringify",
+    "version": "2.1.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/fast-json-stable-stringify/LICENSE"
+    ]
+  },
+  {
+    "name": "fast-levenshtein",
+    "version": "2.0.6",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/fast-levenshtein/LICENSE.md"
+    ]
+  },
+  {
+    "name": "fdir",
+    "version": "6.5.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/fdir/LICENSE"
+    ]
+  },
+  {
+    "name": "file-entry-cache",
+    "version": "8.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/file-entry-cache/LICENSE"
+    ]
+  },
+  {
+    "name": "find-up",
+    "version": "5.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/find-up/license"
+    ]
+  },
+  {
+    "name": "flat-cache",
+    "version": "4.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/flat-cache/LICENSE"
+    ]
+  },
+  {
+    "name": "flatted",
+    "version": "3.4.4",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/flatted/LICENSE"
+    ]
+  },
+  {
+    "name": "gensync",
+    "version": "1.0.0-beta.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/gensync/LICENSE"
+    ]
+  },
+  {
+    "name": "get-nonce",
+    "version": "1.0.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/get-nonce/LICENSE"
+    ]
+  },
+  {
+    "name": "glob-parent",
+    "version": "6.0.2",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/glob-parent/LICENSE"
+    ]
+  },
+  {
+    "name": "globals",
+    "version": "16.5.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/globals/license"
+    ]
+  },
+  {
+    "name": "graceful-fs",
+    "version": "4.2.12",
+    "declared_license": "BlueOak-1.0.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/graceful-fs/LICENSE.md"
+    ]
+  },
+  {
+    "name": "has-flag",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/has-flag/license"
+    ]
+  },
+  {
+    "name": "hermes-estree",
+    "version": "0.25.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/hermes-estree/LICENSE"
+    ]
+  },
+  {
+    "name": "hermes-parser",
+    "version": "0.25.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/hermes-parser/LICENSE"
+    ]
+  },
+  {
+    "name": "html-encoding-sniffer",
+    "version": "6.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/html-encoding-sniffer/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "http-proxy-agent",
+    "version": "7.0.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/http-proxy-agent/LICENSE"
+    ]
+  },
+  {
+    "name": "https-proxy-agent",
+    "version": "7.0.6",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/https-proxy-agent/LICENSE"
+    ]
+  },
+  {
+    "name": "ignore",
+    "version": "5.3.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/ignore/LICENSE-MIT"
+    ]
+  },
+  {
+    "name": "immer",
+    "version": "11.2.10",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/immer/LICENSE"
+    ]
+  },
+  {
+    "name": "import-fresh",
+    "version": "3.3.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/import-fresh/license"
+    ]
+  },
+  {
+    "name": "imurmurhash",
+    "version": "0.1.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jensyt/imurmurhash-js"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/imurmurhash/package.json",
+      "licenses/frontend/imurmurhash/README.md",
+      "licenses/frontend/imurmurhash/README.md"
+    ]
+  },
+  {
+    "name": "indent-string",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/indent-string/license"
+    ]
+  },
+  {
+    "name": "internmap",
+    "version": "2.0.3",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/internmap/LICENSE"
+    ]
+  },
+  {
+    "name": "is-extglob",
+    "version": "2.1.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/is-extglob/LICENSE"
+    ]
+  },
+  {
+    "name": "is-glob",
+    "version": "4.0.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/is-glob/LICENSE"
+    ]
+  },
+  {
+    "name": "is-potential-custom-element-name",
+    "version": "1.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/is-potential-custom-element-name/LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "name": "isexe",
+    "version": "2.0.0",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/isexe/LICENSE"
+    ]
+  },
+  {
+    "name": "jiti",
+    "version": "2.7.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/jiti/LICENSE"
+    ]
+  },
+  {
+    "name": "js-tokens",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/js-tokens/LICENSE"
+    ]
+  },
+  {
+    "name": "js-yaml",
+    "version": "4.3.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/js-yaml/LICENSE"
+    ]
+  },
+  {
+    "name": "jsdom",
+    "version": "27.4.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/jsdom/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "jsesc",
+    "version": "3.1.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/jsesc/LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "name": "json-buffer",
+    "version": "3.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/json-buffer/LICENSE"
+    ]
+  },
+  {
+    "name": "json-schema-traverse",
+    "version": "0.4.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/json-schema-traverse/LICENSE"
+    ]
+  },
+  {
+    "name": "json-stable-stringify-without-jsonify",
+    "version": "1.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/json-stable-stringify-without-jsonify/LICENSE"
+    ]
+  },
+  {
+    "name": "json5",
+    "version": "2.2.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/json5/LICENSE.md"
+    ]
+  },
+  {
+    "name": "keyv",
+    "version": "4.5.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/jaredwray/keyv.git"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/keyv/package.json",
+      "licenses/frontend/keyv/README.md",
+      "licenses/frontend/keyv/README.md"
+    ]
+  },
+  {
+    "name": "levn",
+    "version": "0.4.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/levn/LICENSE"
+    ]
+  },
+  {
+    "name": "lightningcss",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/lightningcss/LICENSE"
+    ]
+  },
+  {
+    "name": "lightningcss-win32-x64-msvc",
+    "version": "1.33.0",
+    "declared_license": "MPL-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/lightningcss-win32-x64-msvc/LICENSE"
+    ]
+  },
+  {
+    "name": "locate-path",
+    "version": "6.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/locate-path/license"
+    ]
+  },
+  {
+    "name": "lodash.merge",
+    "version": "4.6.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/lodash.merge/LICENSE"
+    ]
+  },
+  {
+    "name": "lru-cache",
+    "version": "5.1.1",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/lru-cache/LICENSE"
+    ]
+  },
+  {
+    "name": "lucide-react",
+    "version": "0.577.0",
+    "declared_license": "ISC",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/lucide-react/LICENSE"
+    ]
+  },
+  {
+    "name": "lz-string",
+    "version": "1.5.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/lz-string/LICENSE"
+    ]
+  },
+  {
+    "name": "magic-string",
+    "version": "1.4.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/magic-string/LICENSE"
+    ]
+  },
+  {
+    "name": "mdn-data",
+    "version": "2.27.1",
+    "declared_license": "CC0-1.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/mdn-data/LICENSE"
+    ]
+  },
+  {
+    "name": "min-indent",
+    "version": "1.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/min-indent/license"
+    ]
+  },
+  {
+    "name": "minimatch",
+    "version": "3.1.5",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/minimatch/LICENSE"
+    ]
+  },
+  {
+    "name": "ms",
+    "version": "2.1.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/ms/license.md"
+    ]
+  },
+  {
+    "name": "nanoid",
+    "version": "3.3.20",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/nanoid/LICENSE"
+    ]
+  },
+  {
+    "name": "natural-compare",
+    "version": "1.4.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": "git://github.com/litejs/natural-compare-lite.git",
+    "metadata_evidence_files": [
+      "licenses/frontend/natural-compare/package.json",
+      "licenses/frontend/natural-compare/README.md",
+      "licenses/frontend/natural-compare/README.md"
+    ]
+  },
+  {
+    "name": "node-releases",
+    "version": "2.0.66",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/node-releases/LICENSE"
+    ]
+  },
+  {
+    "name": "obug",
+    "version": "2.2.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/obug/LICENSE"
+    ]
+  },
+  {
+    "name": "optionator",
+    "version": "0.9.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/optionator/LICENSE"
+    ]
+  },
+  {
+    "name": "p-limit",
+    "version": "3.1.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/p-limit/license"
+    ]
+  },
+  {
+    "name": "p-locate",
+    "version": "5.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/p-locate/license"
+    ]
+  },
+  {
+    "name": "parent-module",
+    "version": "1.0.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/parent-module/license"
+    ]
+  },
+  {
+    "name": "parse5",
+    "version": "8.1.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/parse5/LICENSE"
+    ]
+  },
+  {
+    "name": "path-exists",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/path-exists/license"
+    ]
+  },
+  {
+    "name": "path-key",
+    "version": "3.1.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/path-key/license"
+    ]
+  },
+  {
+    "name": "pathe",
+    "version": "2.0.3",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/pathe/LICENSE"
+    ]
+  },
+  {
+    "name": "picocolors",
+    "version": "1.1.1",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/picocolors/LICENSE"
+    ]
+  },
+  {
+    "name": "picomatch",
+    "version": "4.0.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/picomatch/LICENSE"
+    ]
+  },
+  {
+    "name": "playwright",
+    "version": "1.65.1",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/playwright/LICENSE",
+      "licenses/frontend/playwright/NOTICE"
+    ]
+  },
+  {
+    "name": "playwright-core",
+    "version": "1.65.1",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/playwright-core/LICENSE",
+      "licenses/frontend/playwright-core/NOTICE"
+    ]
+  },
+  {
+    "name": "postcss",
+    "version": "8.5.33",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/postcss/LICENSE"
+    ]
+  },
+  {
+    "name": "prelude-ls",
+    "version": "1.2.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/prelude-ls/LICENSE"
+    ]
+  },
+  {
+    "name": "pretty-format",
+    "version": "27.5.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/pretty-format/LICENSE"
+    ]
+  },
+  {
+    "name": "ansi-styles",
+    "version": "5.2.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/pretty-format/nested/ansi-styles/license"
+    ]
+  },
+  {
+    "name": "react-is",
+    "version": "17.0.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/pretty-format/nested/react-is/LICENSE"
+    ]
+  },
+  {
+    "name": "punycode",
+    "version": "2.3.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/punycode/LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "name": "react",
+    "version": "19.3.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/react/LICENSE"
+    ]
+  },
+  {
+    "name": "react-dom",
+    "version": "19.3.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/react-dom/LICENSE"
+    ]
+  },
+  {
+    "name": "react-is",
+    "version": "19.3.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/react-is/LICENSE"
+    ]
+  },
+  {
+    "name": "react-redux",
+    "version": "9.3.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/react-redux/LICENSE.md"
+    ]
+  },
+  {
+    "name": "react-refresh",
+    "version": "0.18.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/react-refresh/LICENSE"
+    ]
+  },
+  {
+    "name": "react-remove-scroll",
+    "version": "2.7.2",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/react-remove-scroll/LICENSE"
+    ]
+  },
+  {
+    "name": "react-remove-scroll-bar",
+    "version": "2.3.8",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": "https://github.com/theKashey/react-remove-scroll-bar",
+    "metadata_evidence_files": [
+      "licenses/frontend/react-remove-scroll-bar/package.json",
+      "licenses/frontend/react-remove-scroll-bar/README.md",
+      "licenses/frontend/react-remove-scroll-bar/README.md"
+    ]
+  },
+  {
+    "name": "react-router",
+    "version": "7.18.7",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/react-router/LICENSE.md"
+    ]
+  },
+  {
+    "name": "react-router-dom",
+    "version": "7.18.7",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/react-router-dom/LICENSE.md"
+    ]
+  },
+  {
+    "name": "react-style-singleton",
+    "version": "2.2.3",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/react-style-singleton/LICENSE"
+    ]
+  },
+  {
+    "name": "recharts",
+    "version": "3.11.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/recharts/LICENSE"
+    ]
+  },
+  {
+    "name": "redent",
+    "version": "3.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/redent/license"
+    ]
+  },
+  {
+    "name": "redux",
+    "version": "5.0.1",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/redux/LICENSE.md"
+    ]
+  },
+  {
+    "name": "redux-thunk",
+    "version": "3.1.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/redux-thunk/LICENSE.md"
+    ]
+  },
+  {
+    "name": "require-from-string",
+    "version": "2.0.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/require-from-string/license"
+    ]
+  },
+  {
+    "name": "reselect",
+    "version": "5.2.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/reselect/LICENSE"
+    ]
+  },
+  {
+    "name": "resolve-from",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/resolve-from/license"
+    ]
+  },
+  {
+    "name": "rollup",
+    "version": "4.68.8",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/rollup/LICENSE.md"
+    ]
+  },
+  {
+    "name": "saxes",
+    "version": "6.0.0",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": "https://github.com/lddubeau/saxes.git",
+    "metadata_evidence_files": [
+      "licenses/frontend/saxes/package.json",
+      "licenses/frontend/saxes/README.md",
+      "licenses/frontend/saxes/README.md"
+    ]
+  },
+  {
+    "name": "scheduler",
+    "version": "0.28.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/scheduler/LICENSE"
+    ]
+  },
+  {
+    "name": "semver",
+    "version": "6.3.2",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/semver/LICENSE"
+    ]
+  },
+  {
+    "name": "set-cookie-parser",
+    "version": "2.7.3",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/set-cookie-parser/LICENSE"
+    ]
+  },
+  {
+    "name": "shebang-command",
+    "version": "2.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/shebang-command/license"
+    ]
+  },
+  {
+    "name": "shebang-regex",
+    "version": "3.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/shebang-regex/license"
+    ]
+  },
+  {
+    "name": "siginfo",
+    "version": "2.0.0",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/siginfo/LICENSE"
+    ]
+  },
+  {
+    "name": "source-map-js",
+    "version": "1.2.4",
+    "declared_license": "BSD-3-Clause",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/source-map-js/LICENSE"
+    ]
+  },
+  {
+    "name": "stackback",
+    "version": "0.0.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [],
+    "license_evidence": "Installed package.json license declaration; separate license file absent in distribution",
+    "repository": {
+      "type": "git",
+      "url": "git://github.com/shtylman/node-stackback.git"
+    },
+    "metadata_evidence_files": [
+      "licenses/frontend/stackback/package.json",
+      "licenses/frontend/stackback/README.md",
+      "licenses/frontend/stackback/README.md"
+    ]
+  },
+  {
+    "name": "std-env",
+    "version": "4.3.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/std-env/LICENCE"
+    ]
+  },
+  {
+    "name": "strip-indent",
+    "version": "3.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/strip-indent/license"
+    ]
+  },
+  {
+    "name": "strip-json-comments",
+    "version": "3.1.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/strip-json-comments/license"
+    ]
+  },
+  {
+    "name": "supports-color",
+    "version": "7.2.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/supports-color/license"
+    ]
+  },
+  {
+    "name": "symbol-tree",
+    "version": "3.2.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/symbol-tree/LICENSE"
+    ]
+  },
+  {
+    "name": "tailwindcss",
+    "version": "4.3.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/tailwindcss/LICENSE"
+    ]
+  },
+  {
+    "name": "tapable",
+    "version": "2.3.4",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/tapable/LICENSE"
+    ]
+  },
+  {
+    "name": "tiny-invariant",
+    "version": "1.3.3",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/tiny-invariant/LICENSE"
+    ]
+  },
+  {
+    "name": "tinybench",
+    "version": "2.9.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/tinybench/LICENSE"
+    ]
+  },
+  {
+    "name": "tinyexec",
+    "version": "1.4.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/tinyexec/LICENSE"
+    ]
+  },
+  {
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/tinyglobby/LICENSE"
+    ]
+  },
+  {
+    "name": "tinyrainbow",
+    "version": "3.2.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/tinyrainbow/LICENCE"
+    ]
+  },
+  {
+    "name": "tldts",
+    "version": "7.6.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/tldts/LICENSE"
+    ]
+  },
+  {
+    "name": "tldts-core",
+    "version": "7.6.1",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/tldts-core/LICENSE"
+    ]
+  },
+  {
+    "name": "tough-cookie",
+    "version": "6.1.0",
+    "declared_license": "BSD-3-Clause",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/tough-cookie/LICENSE"
+    ]
+  },
+  {
+    "name": "tr46",
+    "version": "6.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/tr46/LICENSE.md"
+    ]
+  },
+  {
+    "name": "ts-api-utils",
+    "version": "2.5.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/ts-api-utils/LICENSE.md"
+    ]
+  },
+  {
+    "name": "tslib",
+    "version": "2.9.1",
+    "declared_license": "0BSD",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/tslib/CopyrightNotice.txt",
+      "licenses/frontend/tslib/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "type-check",
+    "version": "0.4.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/type-check/LICENSE"
+    ]
+  },
+  {
+    "name": "typescript",
+    "version": "5.9.3",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/typescript/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "typescript-eslint",
+    "version": "8.74.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/typescript-eslint/LICENSE"
+    ]
+  },
+  {
+    "name": "undici-types",
+    "version": "6.21.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/undici-types/LICENSE"
+    ]
+  },
+  {
+    "name": "update-browserslist-db",
+    "version": "1.4.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/update-browserslist-db/LICENSE"
+    ]
+  },
+  {
+    "name": "uri-js",
+    "version": "4.4.1",
+    "declared_license": "BSD-2-Clause",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/uri-js/LICENSE"
+    ]
+  },
+  {
+    "name": "use-callback-ref",
+    "version": "1.3.3",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/use-callback-ref/LICENSE"
+    ]
+  },
+  {
+    "name": "use-sidecar",
+    "version": "1.1.3",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/use-sidecar/LICENSE"
+    ]
+  },
+  {
+    "name": "use-sync-external-store",
+    "version": "1.7.0",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/use-sync-external-store/LICENSE"
+    ]
+  },
+  {
+    "name": "victory-vendor",
+    "version": "37.4.1",
+    "declared_license": "MIT AND ISC AND BSD-3-Clause",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/victory-vendor/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "vite",
+    "version": "7.3.8",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/vite/LICENSE.md"
+    ]
+  },
+  {
+    "name": "vitest",
+    "version": "4.1.12",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/vitest/LICENSE.md"
+    ]
+  },
+  {
+    "name": "magic-string",
+    "version": "0.30.21",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/vitest/nested/magic-string/LICENSE"
+    ]
+  },
+  {
+    "name": "w3c-xmlserializer",
+    "version": "5.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/w3c-xmlserializer/LICENSE.md"
+    ]
+  },
+  {
+    "name": "webidl-conversions",
+    "version": "8.0.1",
+    "declared_license": "BSD-2-Clause",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/webidl-conversions/LICENSE.md"
+    ]
+  },
+  {
+    "name": "whatwg-mimetype",
+    "version": "4.0.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/whatwg-mimetype/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "whatwg-url",
+    "version": "15.1.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/whatwg-url/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "which",
+    "version": "2.0.2",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/which/LICENSE"
+    ]
+  },
+  {
+    "name": "why-is-node-running",
+    "version": "2.3.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/why-is-node-running/LICENSE"
+    ]
+  },
+  {
+    "name": "word-wrap",
+    "version": "1.2.5",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/word-wrap/LICENSE"
+    ]
+  },
+  {
+    "name": "ws",
+    "version": "8.23.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/ws/LICENSE"
+    ]
+  },
+  {
+    "name": "xml-name-validator",
+    "version": "5.0.0",
+    "declared_license": "Apache-2.0",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/xml-name-validator/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "xmlchars",
+    "version": "2.2.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/xmlchars/LICENSE"
+    ]
+  },
+  {
+    "name": "yallist",
+    "version": "3.1.1",
+    "declared_license": "ISC",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/yallist/LICENSE"
+    ]
+  },
+  {
+    "name": "yocto-queue",
+    "version": "0.1.0",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/yocto-queue/license"
+    ]
+  },
+  {
+    "name": "zod",
+    "version": "4.6.7",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/zod/LICENSE"
+    ]
+  },
+  {
+    "name": "zod-validation-error",
+    "version": "4.0.2",
+    "declared_license": "MIT",
+    "dev": true,
+    "notice_files": [
+      "licenses/frontend/zod-validation-error/LICENSE"
+    ]
+  },
+  {
+    "name": "zustand",
+    "version": "4.5.7",
+    "declared_license": "MIT",
+    "dev": false,
+    "notice_files": [
+      "licenses/frontend/zustand/LICENSE"
+    ]
+  }
+]

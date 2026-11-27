@@ -1,0 +1,5 @@
+# SYNTHETIC formal verification
+
+REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.
+
+REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.

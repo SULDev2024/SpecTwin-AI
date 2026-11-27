@@ -1,0 +1,19 @@
+import type {ReactNode} from 'react';
+import {useEffect,useState} from 'react';
+import {Maximize2, Minimize2, ShieldCheck} from 'lucide-react';
+import type {Bundle, Model} from '../api/client';
+import {Badge, CopyId, Details, Notice, TextLink} from '../components/ui';
+import {useStudio} from './messages';
+import {syntheticData} from '../view';
+import './studios.css';
+
+export function StudioFrame({title,description,children,data}:{title:string;description?:string;children:ReactNode;data:Bundle}){
+ const {s}=useStudio();const [expanded,setExpanded]=useState(false);
+ useEffect(()=>{if(!expanded)return;const close=(event:KeyboardEvent)=>{if(event.key==='Escape')setExpanded(false);};window.addEventListener('keydown',close);return()=>window.removeEventListener('keydown',close);},[expanded]);
+ return <section className={`studio ${expanded?'studio-expanded':''}`} aria-label={title}><header className="studio-header"><div><div className="studio-kicker"><ShieldCheck size={13}/>{s('studio')} · {syntheticData(data)?'SYNTHETIC':s('recorded')}</div><h2>{title}</h2>{description&&<p>{description}</p>}</div><button className="button secondary" onClick={()=>setExpanded(!expanded)} aria-expanded={expanded}>{expanded?<Minimize2 size={16}/>:<Maximize2 size={16}/>}<span>{s(expanded?'collapse':'expand')}</span></button></header>{children}</section>;
+}
+export function Missing({text}:{text?:string}){const {s}=useStudio();return <Notice>{text||s('missing')}</Notice>;}
+export function SourcePanel({sources,data}:{sources?:Model<'SourceReference'>[];data:Bundle}){const {s}=useStudio();return <div className="source-evidence">{(sources||[]).map((source,i)=><article key={`${source.source_id}-${i}`}><CopyId value={source.source_id}/><blockquote className="evidence-quote">{source.quote}</blockquote><Details label={s('scope')} value={source.location}/>{source.document_id===data.document?.content.document_id?<TextLink to={`/documents/${source.document_id}?block=${source.block_id}`}>{s('source')}</TextLink>:<Missing text={s('sourceMismatch')}/>}</article>)}</div>;}
+export function ArtifactLinks({data,requirements=[],findingId}:{data:Bundle;requirements?:string[];findingId?:string}){const {s}=useStudio();return <nav className="artifact-links" aria-label={s('related')}>{data.graph?.nodes.some(n=>requirements.includes(String(n.payload?.requirement_id||'')))&&<TextLink to={`/graphs/${data.graph.graph_id}?node=${data.graph.nodes.find(n=>requirements.includes(String(n.payload?.requirement_id||'')))!.node_id}`}>{s('graph')}</TextLink>}{findingId&&<TextLink to={`/findings/${findingId}`}>{s('finding')}</TextLink>}{data.passports?.filter(p=>p.finding_id===findingId||p.finding.requirement_ids.some(r=>requirements.includes(r))).map(p=><TextLink key={p.passport_id} to={`/evidence/${p.passport_id}`}>{s('passport')}</TextLink>)}{data.corrections?.filter(w=>w.finding.finding_id===findingId||w.proposal.requirement_ids.some(r=>requirements.includes(r))).map(w=><TextLink key={w.correction_id} to={`/corrections/${w.correction_id}`}>{s('correction')}</TextLink>)}{data.verifications?.filter(v=>v.rules.some(r=>requirements.includes(r.requirement_id))).map(v=><TextLink key={v.verification_id} to={`/verifications/${v.verification_id}`}>{s('formal')}</TextLink>)}{data.simulations?.filter(v=>v.scenario.rule_request.rules?.some(r=>requirements.includes(r.requirement_id))).map(v=><TextLink key={v.simulation_id} to={`/simulations/${v.simulation_id}`}>{s('simulation')}</TextLink>)}<TextLink to="/reports">{s('reports')}</TextLink></nav>;}
+export function Value({value}:{value:unknown}){return <code>{value===null||value===undefined?'—':typeof value==='object'?JSON.stringify(value):String(value)}</code>;}
+export function Status({value}:{value:string|null|undefined}){return <Badge value={value||'unavailable'}/>;}

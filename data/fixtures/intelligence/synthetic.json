@@ -1,0 +1,212 @@
+{
+  "provenance": "synthetic_fixture",
+  "document_fingerprint": "f917954dcd652b1fdf689435a17a84892153128263f6338b6dd4daebf3605b1f",
+  "responses": {
+    "extraction": {
+      "requirements": [
+        {
+          "key": "R1",
+          "original_identifier": "REQ-1",
+          "statement": "REQ-1 The service must reject spending above 100 KZT.",
+          "category": "business_rule",
+          "interpretation": "explicit",
+          "actor": "service",
+          "preconditions": [],
+          "expected_behavior": "REQ-1 The service must reject spending above 100 KZT.",
+          "constraints": [],
+          "related_keys": [],
+          "uncertainty": [],
+          "evidence": [
+            {
+              "source_id": "src_3629ef33e86a70d502825cdaf2d3e653",
+              "quote": "REQ-1 The service must reject spending above 100 KZT.\n",
+              "match": "exact"
+            }
+          ]
+        },
+        {
+          "key": "R2",
+          "original_identifier": "AC-1",
+          "statement": "AC-1 The service must accept spending of 150 KZT.",
+          "category": "acceptance_criterion",
+          "interpretation": "explicit",
+          "actor": "service",
+          "preconditions": [],
+          "expected_behavior": "AC-1 The service must accept spending of 150 KZT.",
+          "constraints": [],
+          "related_keys": [],
+          "uncertainty": [],
+          "evidence": [
+            {
+              "source_id": "src_b9dc5ac20dd0b93f926ed88be3c9ae51",
+              "quote": "AC-1 The service must accept spending of 150 KZT.\n",
+              "match": "exact"
+            }
+          ]
+        }
+      ],
+      "descriptive_source_ids": [],
+      "limitations": [
+        "Synthetic replay, not live inference."
+      ]
+    },
+    "individual": {
+      "assessments": [
+        {
+          "requirement_id": "semantic_9cc7a429d6f864af7bd21097d384086c",
+          "criteria": [
+            {
+              "criterion": "clarity",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "unambiguity",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "completeness",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "consistency",
+              "outcome": "not_assessable",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "verifiability",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "feasibility",
+              "outcome": "not_assessable",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "necessity",
+              "outcome": "not_assessable",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "singularity",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "traceability",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "implementation_independence",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            }
+          ]
+        },
+        {
+          "requirement_id": "semantic_659f2104c2210f8fb675b4519d3ac288",
+          "criteria": [
+            {
+              "criterion": "clarity",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "unambiguity",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "completeness",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "consistency",
+              "outcome": "not_assessable",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "verifiability",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "feasibility",
+              "outcome": "not_assessable",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "necessity",
+              "outcome": "not_assessable",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "singularity",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "traceability",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            },
+            {
+              "criterion": "implementation_independence",
+              "outcome": "satisfied",
+              "reason": "Synthetic fixture assertion; no live model judgment."
+            }
+          ]
+        }
+      ],
+      "findings": [],
+      "limitations": [
+        "Synthetic replay, not live inference."
+      ]
+    },
+    "global": {
+      "findings": [
+        {
+          "category": "contradiction",
+          "criterion": "consistency",
+          "requirement_ids": [
+            "semantic_9cc7a429d6f864af7bd21097d384086c",
+            "semantic_659f2104c2210f8fb675b4519d3ac288"
+          ],
+          "severity": "high",
+          "explanation": "Синтетический пример конфликтующих порогов.",
+          "impact": "Синтетический пример неоднозначного решения о приёме операции.",
+          "related_behavior": "synthetic spending acceptance",
+          "evidence": [
+            {
+              "source_id": "src_3629ef33e86a70d502825cdaf2d3e653",
+              "quote": "REQ-1 The service must reject spending above 100 KZT.\n",
+              "match": "exact"
+            },
+            {
+              "source_id": "src_b9dc5ac20dd0b93f926ed88be3c9ae51",
+              "quote": "AC-1 The service must accept spending of 150 KZT.\n",
+              "match": "exact"
+            }
+          ],
+          "recommendation": {
+            "kind": "clarification",
+            "text": "Уточнить правило порога."
+          }
+        }
+      ],
+      "reviewed_section_ids": [
+        "sec_2328516bd00fa32615e7b4707d555d54",
+        "sec_b01c8b2295586e262bde8a464cebf77f"
+      ],
+      "limitations": [
+        "Synthetic replay, not live inference."
+      ],
+      "clarification_questions": []
+    }
+  }
+}

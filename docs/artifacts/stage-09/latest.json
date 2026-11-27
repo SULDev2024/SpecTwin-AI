@@ -1,0 +1,9 @@
+{
+  "run_id": "f06e282210af4114bfe5a5cedf26fb8e",
+  "artifacts": "demo/synthetic/corrections",
+  "synthetic_cases": 16,
+  "live_gemini_requests": 0,
+  "preserved_files": 702,
+  "stage3b_resolved": false,
+  "stage10_started": false
+}

@@ -1,0 +1,603 @@
+{
+  "metadata": {
+    "original_filename": "synthetic-limits.md",
+    "file_size": 131,
+    "processed_at": "2026-11-25T21:31:46.307493Z",
+    "duration_seconds": 0.012126
+  },
+  "content": {
+    "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+    "fingerprint": "8619f8da7e5a835a076b6a7958fb047b99c2d04fa11b0c20c8b418034bf41973",
+    "file_format": "md",
+    "parser_version": "2.0.0",
+    "settings": {
+      "max_file_bytes": 10485760,
+      "max_pages": 200,
+      "max_blocks": 20000,
+      "max_characters": 2000000,
+      "max_cells": 20000,
+      "max_archive_members": 1000,
+      "max_archive_bytes": 31457280,
+      "max_compression_ratio": 200,
+      "max_processing_seconds": 30.0,
+      "chunk_characters": 2400,
+      "overlap_characters": 160,
+      "text_encoding": "auto",
+      "pdf_min_text_characters": 10,
+      "detect_pdf_tables": true
+    },
+    "encoding": "utf-8",
+    "status": "complete",
+    "blocks": [
+      {
+        "block_id": "blk_b6ed297255b9aaed3c2e375c48b87ef7",
+        "kind": "heading",
+        "original_text": "# SYNTHETIC investigation fixture\n",
+        "normalized_text": "# SYNTHETIC investigation fixture",
+        "source": {
+          "source_id": "src_cf4c1c596fc430a98275123c30f3dce7",
+          "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+          "block_id": "blk_b6ed297255b9aaed3c2e375c48b87ef7",
+          "start": 0,
+          "end": 34,
+          "quote": "# SYNTHETIC investigation fixture\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+            "heading_path": [
+              "SYNTHETIC investigation fixture"
+            ],
+            "line_start": 1,
+            "line_end": 1,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": 1,
+        "heading_title": "SYNTHETIC investigation fixture",
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_d74b3069e9173acb8c518bc1f2a760ab",
+        "kind": "unclassified",
+        "original_text": "\n",
+        "normalized_text": "",
+        "source": {
+          "source_id": "src_0e9017d77a5f2d61c6cd8211d0a9396b",
+          "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+          "block_id": "blk_d74b3069e9173acb8c518bc1f2a760ab",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+            "heading_path": [
+              "SYNTHETIC investigation fixture"
+            ],
+            "line_start": 2,
+            "line_end": 2,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+        "kind": "paragraph",
+        "original_text": "REQ-A Reject values above 100 units.\n",
+        "normalized_text": "REQ-A Reject values above 100 units.",
+        "source": {
+          "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+          "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+          "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+          "start": 0,
+          "end": 37,
+          "quote": "REQ-A Reject values above 100 units.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+            "heading_path": [
+              "SYNTHETIC investigation fixture"
+            ],
+            "line_start": 3,
+            "line_end": 3,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_2170a96f4ad2a82eb01a33a552d1fc64",
+        "kind": "unclassified",
+        "original_text": "\n",
+        "normalized_text": "",
+        "source": {
+          "source_id": "src_68853c99051bce4acfa82949fcc69329",
+          "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+          "block_id": "blk_2170a96f4ad2a82eb01a33a552d1fc64",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+            "heading_path": [
+              "SYNTHETIC investigation fixture"
+            ],
+            "line_start": 4,
+            "line_end": 4,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_24972c642f966e32accaa6330a18d974",
+        "kind": "heading",
+        "original_text": "## Separate section\n",
+        "normalized_text": "## Separate section",
+        "source": {
+          "source_id": "src_c1a2b653a60d0082dfd7d5b6fe534497",
+          "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+          "block_id": "blk_24972c642f966e32accaa6330a18d974",
+          "start": 0,
+          "end": 20,
+          "quote": "## Separate section\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+            "heading_path": [
+              "SYNTHETIC investigation fixture",
+              "Separate section"
+            ],
+            "line_start": 5,
+            "line_end": 5,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": 2,
+        "heading_title": "Separate section",
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_e13b8bbbdd9ba58cc1aab7a66e58d33c",
+        "kind": "unclassified",
+        "original_text": "\n",
+        "normalized_text": "",
+        "source": {
+          "source_id": "src_5a8c1953b295c4858be32bfdd5c65f2a",
+          "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+          "block_id": "blk_e13b8bbbdd9ba58cc1aab7a66e58d33c",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+            "heading_path": [
+              "SYNTHETIC investigation fixture",
+              "Separate section"
+            ],
+            "line_start": 6,
+            "line_end": 6,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+        "kind": "paragraph",
+        "original_text": "REQ-B Accept values up to 200 units.\n",
+        "normalized_text": "REQ-B Accept values up to 200 units.",
+        "source": {
+          "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+          "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+          "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+          "start": 0,
+          "end": 37,
+          "quote": "REQ-B Accept values up to 200 units.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+            "heading_path": [
+              "SYNTHETIC investigation fixture",
+              "Separate section"
+            ],
+            "line_start": 7,
+            "line_end": 7,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      }
+    ],
+    "sections": [
+      {
+        "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+        "title": "SYNTHETIC investigation fixture",
+        "level": 1,
+        "parent_id": null,
+        "heading_path": [
+          "SYNTHETIC investigation fixture"
+        ],
+        "heading_source": {
+          "source_id": "src_cf4c1c596fc430a98275123c30f3dce7",
+          "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+          "block_id": "blk_b6ed297255b9aaed3c2e375c48b87ef7",
+          "start": 0,
+          "end": 34,
+          "quote": "# SYNTHETIC investigation fixture\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+            "heading_path": [
+              "SYNTHETIC investigation fixture"
+            ],
+            "line_start": 1,
+            "line_end": 1,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "block_ids": [
+          "blk_b6ed297255b9aaed3c2e375c48b87ef7",
+          "blk_d74b3069e9173acb8c518bc1f2a760ab",
+          "blk_ac1af125bc3d354f730187e1260611b2",
+          "blk_2170a96f4ad2a82eb01a33a552d1fc64",
+          "blk_24972c642f966e32accaa6330a18d974",
+          "blk_e13b8bbbdd9ba58cc1aab7a66e58d33c",
+          "blk_9f6f35f27d06ed4f683a32793143965d"
+        ]
+      },
+      {
+        "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+        "title": "Separate section",
+        "level": 2,
+        "parent_id": "sec_504658c8f064c97a022f5950895f2f56",
+        "heading_path": [
+          "SYNTHETIC investigation fixture",
+          "Separate section"
+        ],
+        "heading_source": {
+          "source_id": "src_c1a2b653a60d0082dfd7d5b6fe534497",
+          "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+          "block_id": "blk_24972c642f966e32accaa6330a18d974",
+          "start": 0,
+          "end": 20,
+          "quote": "## Separate section\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+            "heading_path": [
+              "SYNTHETIC investigation fixture",
+              "Separate section"
+            ],
+            "line_start": 5,
+            "line_end": 5,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "block_ids": [
+          "blk_24972c642f966e32accaa6330a18d974",
+          "blk_e13b8bbbdd9ba58cc1aab7a66e58d33c",
+          "blk_9f6f35f27d06ed4f683a32793143965d"
+        ]
+      }
+    ],
+    "pages": [],
+    "tables": [],
+    "requirements": [],
+    "chunks": [
+      {
+        "chunk_id": "chunk_d1f1326e71d9d7598d5362db99b12184",
+        "original_text": "# SYNTHETIC investigation fixture\n\n\n\nREQ-A Reject values above 100 units.\n\n\n",
+        "normalized_text": "# SYNTHETIC investigation fixture\n\nREQ-A Reject values above 100 units.\n",
+        "heading_path": [
+          "SYNTHETIC investigation fixture"
+        ],
+        "sources": [
+          {
+            "source_id": "src_cf4c1c596fc430a98275123c30f3dce7",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_b6ed297255b9aaed3c2e375c48b87ef7",
+            "start": 0,
+            "end": 34,
+            "quote": "# SYNTHETIC investigation fixture\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+              "heading_path": [
+                "SYNTHETIC investigation fixture"
+              ],
+              "line_start": 1,
+              "line_end": 1,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_0e9017d77a5f2d61c6cd8211d0a9396b",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_d74b3069e9173acb8c518bc1f2a760ab",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+              "heading_path": [
+                "SYNTHETIC investigation fixture"
+              ],
+              "line_start": 2,
+              "line_end": 2,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-A Reject values above 100 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+              "heading_path": [
+                "SYNTHETIC investigation fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_68853c99051bce4acfa82949fcc69329",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_2170a96f4ad2a82eb01a33a552d1fc64",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+              "heading_path": [
+                "SYNTHETIC investigation fixture"
+              ],
+              "line_start": 4,
+              "line_end": 4,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "approximate_tokens": 26,
+        "overlap_characters": 0
+      },
+      {
+        "chunk_id": "chunk_7040f7401274325118883b93d3bce254",
+        "original_text": "## Separate section\n\n\n\nREQ-B Accept values up to 200 units.\n",
+        "normalized_text": "## Separate section\n\nREQ-B Accept values up to 200 units.",
+        "heading_path": [
+          "SYNTHETIC investigation fixture",
+          "Separate section"
+        ],
+        "sources": [
+          {
+            "source_id": "src_c1a2b653a60d0082dfd7d5b6fe534497",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_24972c642f966e32accaa6330a18d974",
+            "start": 0,
+            "end": 20,
+            "quote": "## Separate section\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+              "heading_path": [
+                "SYNTHETIC investigation fixture",
+                "Separate section"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_5a8c1953b295c4858be32bfdd5c65f2a",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_e13b8bbbdd9ba58cc1aab7a66e58d33c",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+              "heading_path": [
+                "SYNTHETIC investigation fixture",
+                "Separate section"
+              ],
+              "line_start": 6,
+              "line_end": 6,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-B Accept values up to 200 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+              "heading_path": [
+                "SYNTHETIC investigation fixture",
+                "Separate section"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "approximate_tokens": 20,
+        "overlap_characters": 0
+      }
+    ],
+    "warnings": [
+      {
+        "code": "MARKDOWN_LITERAL_EVIDENCE",
+        "message": "Raw Markdown is retained; markup is not rendered and links are not followed.",
+        "location": null,
+        "affects_completeness": false
+      }
+    ],
+    "statistics": {
+      "pages": 0,
+      "blocks": 7,
+      "sections": 2,
+      "tables": 0,
+      "characters": 131,
+      "normalized_characters": 124,
+      "words": 20,
+      "explicit_candidates": 0,
+      "unique_explicit_ids": 0,
+      "heuristic_candidates": 0,
+      "unclassified_blocks": 7,
+      "chunks": 2,
+      "approximate_tokens": 44
+    },
+    "manifest": {
+      "sections": [
+        {
+          "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+          "title": "SYNTHETIC investigation fixture",
+          "level": 1,
+          "parent_id": null
+        },
+        {
+          "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+          "title": "Separate section",
+          "level": 2,
+          "parent_id": "sec_504658c8f064c97a022f5950895f2f56"
+        }
+      ],
+      "explicit_ids": [],
+      "candidate_locations": [],
+      "table_locations": [],
+      "chunk_ids": [
+        "chunk_d1f1326e71d9d7598d5362db99b12184",
+        "chunk_7040f7401274325118883b93d3bce254"
+      ],
+      "statistics": {
+        "pages": 0,
+        "blocks": 7,
+        "sections": 2,
+        "tables": 0,
+        "characters": 131,
+        "normalized_characters": 124,
+        "words": 20,
+        "explicit_candidates": 0,
+        "unique_explicit_ids": 0,
+        "heuristic_candidates": 0,
+        "unclassified_blocks": 7,
+        "chunks": 2,
+        "approximate_tokens": 44
+      }
+    }
+  }
+}

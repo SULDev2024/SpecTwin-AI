@@ -1,0 +1,562 @@
+[
+  {
+    "run_id": "evidence_run_f7e6d982d2b4482280834e6bfecde8dd",
+    "request": {
+      "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+      "document_fingerprint": "2109ce688ac76e4a26f43cebede42f213d342a7df15cc3b20508a37c7ce3eadc",
+      "analysis_id": null,
+      "investigation_id": null,
+      "graph_id": null,
+      "verification_ids": [],
+      "simulation_ids": [
+        "simulation_9def8c31b0d5b44a9bf0c46f3e65425b"
+      ],
+      "candidates": [
+        {
+          "finding": {
+            "finding_id": "finding_e3d0ac056133f0a09473c1e898c13cb9",
+            "category": "contradiction",
+            "criterion": "consistency",
+            "requirement_ids": [
+              "req_11c04ad2028427cd1b642249b2e8e9f3",
+              "req_f388276f9d36a9a87b645a90c5e50e2b"
+            ],
+            "severity": "high",
+            "explanation": "SYNTHETIC candidate: the supplied rules require incompatible outcomes.",
+            "impact": "Potential implementation disagreement; no measured financial loss.",
+            "related_behavior": "Synthetic rule interpretation; not official sample analysis.",
+            "evidence": [
+              {
+                "citation_method": "model_quote",
+                "cited_source_id": "src_5541e3f44f7684d0514ca5f096a89a90",
+                "reference": {
+                  "source_id": "src_5541e3f44f7684d0514ca5f096a89a90",
+                  "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+                  "block_id": "blk_6c2e1771e7a07058a6a131cc2ff45364",
+                  "start": 0,
+                  "end": 259,
+                  "quote": "REQ-1: For an active card, when spending reaches the threshold and count is below 1, send true; otherwise send false. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+                  "location": {
+                    "page": null,
+                    "section_id": "sec_9189f23d83d408b6a4ca8c583480e0af",
+                    "heading_path": [
+                      "SYNTHETIC simulation policy"
+                    ],
+                    "line_start": 3,
+                    "line_end": 3,
+                    "paragraph": null,
+                    "table": null,
+                    "row": null,
+                    "cell": null,
+                    "bbox": null
+                  }
+                },
+                "cited_quote": "REQ-1: For an active card, when spending reaches the threshold and count is below 1, send true; otherwise send false. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+                "match": "exact",
+                "source_valid": true,
+                "semantic_support": "not_independently_verified"
+              },
+              {
+                "citation_method": "model_quote",
+                "cited_source_id": "src_0c19e2adb1c83757f73790b99f47296f",
+                "reference": {
+                  "source_id": "src_0c19e2adb1c83757f73790b99f47296f",
+                  "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+                  "block_id": "blk_f3f1e21eaffa3081296b527ae519876e",
+                  "start": 0,
+                  "end": 253,
+                  "quote": "REQ-2: When the condition is false send false; a conflicting alternative forbids send when count is at least 1. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+                  "location": {
+                    "page": null,
+                    "section_id": "sec_9189f23d83d408b6a4ca8c583480e0af",
+                    "heading_path": [
+                      "SYNTHETIC simulation policy"
+                    ],
+                    "line_start": 5,
+                    "line_end": 5,
+                    "paragraph": null,
+                    "table": null,
+                    "row": null,
+                    "cell": null,
+                    "bbox": null
+                  }
+                },
+                "cited_quote": "REQ-2: When the condition is false send false; a conflicting alternative forbids send when count is at least 1. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+                "match": "exact",
+                "source_valid": true,
+                "semantic_support": "not_independently_verified"
+              }
+            ],
+            "recommendation": {
+              "kind": "clarification",
+              "text": "Confirm the synthetic rule interpretation."
+            },
+            "verification_status": "source_validated_semantics_unverified",
+            "provenance": [
+              "synthetic_fixture"
+            ]
+          },
+          "claims": [
+            {
+              "claim_id": "claim_49a5eb4806b91b6796dcfa307f6b63d3",
+              "kind": "simulated_outcome",
+              "text": "The supplied mandatory formal outcomes are incompatible at a common trigger.",
+              "requirement_ids": [
+                "req_11c04ad2028427cd1b642249b2e8e9f3",
+                "req_f388276f9d36a9a87b645a90c5e50e2b"
+              ],
+              "source_ids": [
+                "src_5541e3f44f7684d0514ca5f096a89a90",
+                "src_0c19e2adb1c83757f73790b99f47296f"
+              ],
+              "assertion": "modeled_conflict",
+              "assumptions": []
+            }
+          ],
+          "alternatives": [],
+          "semantic_assessments": [],
+          "assessment_provenance": null,
+          "author": null
+        }
+      ],
+      "mode": "fixture",
+      "provenance": "synthetic_fixture",
+      "author": null,
+      "authorize_live": false,
+      "max_requests": 0,
+      "batch_size": 20,
+      "max_context_characters": 30000,
+      "max_wall_seconds": 10.0,
+      "output_language": "en",
+      "bypass_cache": false
+    },
+    "input_identity": "evidence_input_af38f3ece154a289b4c357679333db97",
+    "context_hashes": {
+      "document": "a04cc333157b6290f29d9f4759ab9154fd7975003ce9c07772c6d97884f8bc1c",
+      "diagnostics": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "simulation_9def8c31b0d5b44a9bf0c46f3e65425b": "feff59efe71977690987a71dde206d5c391e25dc749c40b6ddb8065623c5f21b"
+    },
+    "status": "completed",
+    "passports": [
+      {
+        "passport_id": "passport_5f49a75831da86dbbe2a2b34240ada83",
+        "run_id": "evidence_run_f7e6d982d2b4482280834e6bfecde8dd",
+        "finding_id": "finding_e3d0ac056133f0a09473c1e898c13cb9",
+        "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+        "document_fingerprint": "2109ce688ac76e4a26f43cebede42f213d342a7df15cc3b20508a37c7ce3eadc",
+        "analysis_id": null,
+        "investigation_id": null,
+        "graph_id": null,
+        "finding": {
+          "finding_id": "finding_e3d0ac056133f0a09473c1e898c13cb9",
+          "category": "contradiction",
+          "criterion": "consistency",
+          "requirement_ids": [
+            "req_11c04ad2028427cd1b642249b2e8e9f3",
+            "req_f388276f9d36a9a87b645a90c5e50e2b"
+          ],
+          "severity": "high",
+          "explanation": "SYNTHETIC candidate: the supplied rules require incompatible outcomes.",
+          "impact": "Potential implementation disagreement; no measured financial loss.",
+          "related_behavior": "Synthetic rule interpretation; not official sample analysis.",
+          "evidence": [
+            {
+              "citation_method": "model_quote",
+              "cited_source_id": "src_5541e3f44f7684d0514ca5f096a89a90",
+              "reference": {
+                "source_id": "src_5541e3f44f7684d0514ca5f096a89a90",
+                "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+                "block_id": "blk_6c2e1771e7a07058a6a131cc2ff45364",
+                "start": 0,
+                "end": 259,
+                "quote": "REQ-1: For an active card, when spending reaches the threshold and count is below 1, send true; otherwise send false. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_9189f23d83d408b6a4ca8c583480e0af",
+                  "heading_path": [
+                    "SYNTHETIC simulation policy"
+                  ],
+                  "line_start": 3,
+                  "line_end": 3,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-1: For an active card, when spending reaches the threshold and count is below 1, send true; otherwise send false. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            },
+            {
+              "citation_method": "model_quote",
+              "cited_source_id": "src_0c19e2adb1c83757f73790b99f47296f",
+              "reference": {
+                "source_id": "src_0c19e2adb1c83757f73790b99f47296f",
+                "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+                "block_id": "blk_f3f1e21eaffa3081296b527ae519876e",
+                "start": 0,
+                "end": 253,
+                "quote": "REQ-2: When the condition is false send false; a conflicting alternative forbids send when count is at least 1. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_9189f23d83d408b6a4ca8c583480e0af",
+                  "heading_path": [
+                    "SYNTHETIC simulation policy"
+                  ],
+                  "line_start": 5,
+                  "line_end": 5,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-2: When the condition is false send false; a conflicting alternative forbids send when count is at least 1. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            }
+          ],
+          "recommendation": {
+            "kind": "clarification",
+            "text": "Confirm the synthetic rule interpretation."
+          },
+          "verification_status": "source_validated_semantics_unverified",
+          "provenance": [
+            "synthetic_fixture"
+          ]
+        },
+        "claims": [
+          {
+            "claim_id": "claim_49a5eb4806b91b6796dcfa307f6b63d3",
+            "kind": "simulated_outcome",
+            "text": "The supplied mandatory formal outcomes are incompatible at a common trigger.",
+            "requirement_ids": [
+              "req_11c04ad2028427cd1b642249b2e8e9f3",
+              "req_f388276f9d36a9a87b645a90c5e50e2b"
+            ],
+            "source_ids": [
+              "src_5541e3f44f7684d0514ca5f096a89a90",
+              "src_0c19e2adb1c83757f73790b99f47296f"
+            ],
+            "assertion": "modeled_conflict",
+            "assumptions": []
+          }
+        ],
+        "sources": [
+          {
+            "reference": {
+              "source_id": "src_5541e3f44f7684d0514ca5f096a89a90",
+              "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+              "block_id": "blk_6c2e1771e7a07058a6a131cc2ff45364",
+              "start": 0,
+              "end": 259,
+              "quote": "REQ-1: For an active card, when spending reaches the threshold and count is below 1, send true; otherwise send false. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+              "location": {
+                "page": null,
+                "section_id": "sec_9189f23d83d408b6a4ca8c583480e0af",
+                "heading_path": [
+                  "SYNTHETIC simulation policy"
+                ],
+                "line_start": 3,
+                "line_end": 3,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "cell": null,
+                "bbox": null
+              }
+            },
+            "match": "exact",
+            "cited_quote": "REQ-1: For an active card, when spending reaches the threshold and count is below 1, send true; otherwise send false. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n"
+          },
+          {
+            "reference": {
+              "source_id": "src_0c19e2adb1c83757f73790b99f47296f",
+              "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+              "block_id": "blk_f3f1e21eaffa3081296b527ae519876e",
+              "start": 0,
+              "end": 253,
+              "quote": "REQ-2: When the condition is false send false; a conflicting alternative forbids send when count is at least 1. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+              "location": {
+                "page": null,
+                "section_id": "sec_9189f23d83d408b6a4ca8c583480e0af",
+                "heading_path": [
+                  "SYNTHETIC simulation policy"
+                ],
+                "line_start": 5,
+                "line_end": 5,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "cell": null,
+                "bbox": null
+              }
+            },
+            "match": "exact",
+            "cited_quote": "REQ-2: When the condition is false send false; a conflicting alternative forbids send when count is at least 1. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n"
+          }
+        ],
+        "checks": [
+          {
+            "method": "source_integrity",
+            "applicable_claim_ids": [
+              "claim_49a5eb4806b91b6796dcfa307f6b63d3"
+            ],
+            "check_id": "evidence_check_0a2245db658d3234ebc9f7790e49aa08",
+            "status": "passed",
+            "summary": "Source references validated; semantic correctness unverified",
+            "source_ids": [
+              "src_5541e3f44f7684d0514ca5f096a89a90",
+              "src_0c19e2adb1c83757f73790b99f47296f"
+            ],
+            "artifact_id": null
+          },
+          {
+            "method": "knowledge_graph",
+            "applicable_claim_ids": [],
+            "check_id": "evidence_check_71dd7bcca1a9fd6e6d30514fd8ae2c3c",
+            "status": "unavailable",
+            "summary": "No knowledge graph was supplied.",
+            "source_ids": [],
+            "artifact_id": null
+          },
+          {
+            "method": "semantic",
+            "applicable_claim_ids": [
+              "claim_49a5eb4806b91b6796dcfa307f6b63d3"
+            ],
+            "check_id": "evidence_check_df2ded0bc08dd78cbc5c238474fa243d",
+            "status": "not_run",
+            "summary": "Independent semantic review unavailable/not run.",
+            "source_ids": [],
+            "artifact_id": null
+          },
+          {
+            "method": "behavioral",
+            "applicable_claim_ids": [
+              "claim_49a5eb4806b91b6796dcfa307f6b63d3"
+            ],
+            "check_id": "evidence_check_2c0990266a40dbf74ba319d3e507ceaf",
+            "status": "supported",
+            "summary": "Actual modeled conflict; reachability=not_assessed; provenance=synthetic; not a bank incident.",
+            "source_ids": [],
+            "artifact_id": "simulation_9def8c31b0d5b44a9bf0c46f3e65425b"
+          },
+          {
+            "method": "mathematical",
+            "applicable_claim_ids": [],
+            "check_id": "evidence_check_d664530595284219d0a1919ff2d7fa87",
+            "status": "unavailable",
+            "summary": "No compatible formal verification artifact.",
+            "source_ids": [],
+            "artifact_id": null
+          }
+        ],
+        "semantic_assessments": [],
+        "evidence": [
+          {
+            "item_id": "simulation_9def8c31b0d5b44a9bf0c46f3e65425b",
+            "method": "simpy",
+            "artifact_id": "simulation_9def8c31b0d5b44a9bf0c46f3e65425b",
+            "claim_ids": [
+              "claim_49a5eb4806b91b6796dcfa307f6b63d3"
+            ],
+            "summary": "blocked_by_unresolved_conflict",
+            "details": {
+              "reachability": "not_assessed",
+              "provenance": {
+                "kind": "synthetic",
+                "description": "Synthetic scenario; no bank behavior or model accuracy claim.",
+                "author": null,
+                "bank_approval_claimed": false
+              },
+              "input_identity": "simulation_input_efcd581f165bbc235f35a8e3eac3a054",
+              "scenario_id": "scenario_4844182b11800c3fd759912963f5e49f",
+              "observed_conflicts": 1,
+              "executed_events": 2,
+              "witness_index": null,
+              "limitations": [
+                "Modeled execution only; not actual bank production behavior.",
+                "Source validity and simulation do not prove natural-language interpretation.",
+                "Accounting, event order and clock policies are explicit scenario declarations.",
+                "No exhaustive document or behavioral coverage is claimed."
+              ]
+            },
+            "assumptions": [
+              "Synthetic choices: spending uses the declared processing period; refunds, declines, duplicates, resets and counters follow the supplied policy. These are scenario assumptions, not universal banking behavior."
+            ]
+          }
+        ],
+        "alternatives": [],
+        "disagreements": [],
+        "challenger": {
+          "method": "deterministic_extended_stage4",
+          "objections": [],
+          "duplicate_of": null,
+          "summary": "Deterministic extension of Stage 4 source challenger; no fabricated agent dialogue.",
+          "independent_model_diversity": false
+        },
+        "decision": {
+          "status": "behaviorally_reproduced_in_a_modeled_scenario",
+          "reasons": [
+            "Per-claim decisions retained; no single method verifies unrelated claims."
+          ],
+          "claim_statuses": {
+            "claim_49a5eb4806b91b6796dcfa307f6b63d3": "behaviorally_reproduced_in_a_modeled_scenario"
+          },
+          "dimensions": {
+            "source_integrity": "validated",
+            "semantic_support": "not_run",
+            "formalization_quality": "unavailable",
+            "mathematical_verification": "unavailable",
+            "behavioral_verification": "supported",
+            "human_approval": "not_approved"
+          },
+          "strength": [
+            "source_integrity_validated",
+            "behaviorally_reproduced_within_scenario"
+          ],
+          "human_approval": "not_approved"
+        },
+        "human_review": [
+          {
+            "review_id": "human_review_5f49a75831da86dbbe2a2b34240ada83",
+            "finding_id": "finding_e3d0ac056133f0a09473c1e898c13cb9",
+            "requirement_ids": [
+              "req_11c04ad2028427cd1b642249b2e8e9f3",
+              "req_f388276f9d36a9a87b645a90c5e50e2b"
+            ],
+            "source_ids": [
+              "src_5541e3f44f7684d0514ca5f096a89a90",
+              "src_0c19e2adb1c83757f73790b99f47296f"
+            ],
+            "unresolved_question": "Confirm the source interpretation, scope, exceptions and any business assumptions.",
+            "alternatives": [],
+            "potential_consequences": "Potential implementation disagreement; no measured financial loss.",
+            "required_decision": "An authorized business reviewer must resolve the stated uncertainty; no automatic approval.",
+            "current_status": "behaviorally_reproduced_in_a_modeled_scenario",
+            "business_approval_granted": false
+          }
+        ],
+        "assumptions": [
+          "Synthetic choices: spending uses the declared processing period; refunds, declines, duplicates, resets and counters follow the supplied policy. These are scenario assumptions, not universal banking behavior."
+        ],
+        "limitations": [
+          {
+            "code": "semantic_boundary",
+            "message": "Sources/models do not prove the correctness of natural-language interpretation."
+          },
+          {
+            "code": "approval_boundary",
+            "message": "Human review attribution is a declaration, not authenticated bank approval."
+          }
+        ],
+        "provenance": {
+          "mode": "fixture",
+          "semantic_method": "not_run",
+          "original_finding_provenance": [
+            "synthetic_fixture"
+          ],
+          "supplied_author": null,
+          "independent_inference": false,
+          "model_diversity_claimed": false,
+          "schema_version": "8.0.0"
+        },
+        "related_graph_nodes": [],
+        "evidence_paths": [],
+        "severity_review": {
+          "original_severity": "high",
+          "retained_severity": "high",
+          "rationale": "Retained proposal; evidence strength does not raise severity. Business impact unmeasured.",
+          "business_impact": "Potential implementation disagreement; no measured financial loss.",
+          "quantified_loss_established": false,
+          "remediation_priority": "requires_business_review"
+        },
+        "input_identity": "evidence_input_af38f3ece154a289b4c357679333db97",
+        "schema_version": "8.0.0",
+        "created_at": "2026-11-26T12:31:14.505867Z"
+      }
+    ],
+    "events": [
+      {
+        "sequence": 1,
+        "node": "candidate_intake",
+        "status": "completed",
+        "at": "2026-11-26T12:31:14.502327+00:00"
+      },
+      {
+        "sequence": 2,
+        "node": "source_integrity",
+        "status": "completed",
+        "at": "2026-11-26T12:31:14.503367+00:00"
+      },
+      {
+        "sequence": 3,
+        "node": "artifact_retrieval",
+        "status": "completed",
+        "at": "2026-11-26T12:31:14.504357+00:00"
+      },
+      {
+        "sequence": 4,
+        "node": "semantic_review",
+        "status": "not_run",
+        "at": "2026-11-26T12:31:14.505867+00:00"
+      },
+      {
+        "sequence": 5,
+        "node": "challenger",
+        "status": "completed",
+        "at": "2026-11-26T12:31:14.505867+00:00"
+      },
+      {
+        "sequence": 6,
+        "node": "adjudication_and_passports",
+        "status": "completed",
+        "at": "2026-11-26T12:31:14.505867+00:00"
+      },
+      {
+        "sequence": 7,
+        "node": "finalize",
+        "status": "completed",
+        "at": "2026-11-26T12:31:14.505867+00:00"
+      },
+      {
+        "sequence": 8,
+        "node": "persist",
+        "status": "completed",
+        "at": "2026-11-26T12:31:14.507415+00:00"
+      }
+    ],
+    "coverage": {
+      "total_candidates": 1,
+      "assessed_findings": 1,
+      "unprocessed_finding_ids": [],
+      "source_valid_findings": 1,
+      "semantic_reviewed_claims": 0,
+      "semantic_not_run_claims": 1,
+      "by_decision": {
+        "behaviorally_reproduced_in_a_modeled_scenario": 1
+      },
+      "exhaustive_verification": false
+    },
+    "metrics": {
+      "finding_count": 1,
+      "check_count": 5,
+      "verification_seconds": 0.018309999999473803,
+      "passport_seconds": 0.00013639999815495685,
+      "persistence_seconds": 0.0,
+      "semantic_requests": [],
+      "actual_live_requests": 0
+    },
+    "limitations": [
+      "No exhaustive verification or measured semantic accuracy; no bank-production claim."
+    ],
+    "schema_version": "8.0.0",
+    "created_at": "2026-11-26T12:31:14.505867Z"
+  }
+]

@@ -1,0 +1,687 @@
+{
+  "metadata": {
+    "original_filename": "synthetic-intelligence.md",
+    "file_size": 140,
+    "processed_at": "2026-11-25T19:53:41.188429Z",
+    "duration_seconds": 0.005214
+  },
+  "content": {
+    "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+    "fingerprint": "f917954dcd652b1fdf689435a17a84892153128263f6338b6dd4daebf3605b1f",
+    "file_format": "md",
+    "parser_version": "2.0.0",
+    "settings": {
+      "max_file_bytes": 10485760,
+      "max_pages": 200,
+      "max_blocks": 20000,
+      "max_characters": 2000000,
+      "max_cells": 20000,
+      "max_archive_members": 1000,
+      "max_archive_bytes": 31457280,
+      "max_compression_ratio": 200,
+      "max_processing_seconds": 30.0,
+      "chunk_characters": 2400,
+      "overlap_characters": 160,
+      "text_encoding": "auto",
+      "pdf_min_text_characters": 10,
+      "detect_pdf_tables": true
+    },
+    "encoding": "utf-8",
+    "status": "complete",
+    "blocks": [
+      {
+        "block_id": "blk_3dd75bc1b144c8923e1a8621108df847",
+        "kind": "heading",
+        "original_text": "# Synthetic limits\n",
+        "normalized_text": "# Synthetic limits",
+        "source": {
+          "source_id": "src_26077b7c078c336fa0f900d2900dc63c",
+          "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+          "block_id": "blk_3dd75bc1b144c8923e1a8621108df847",
+          "start": 0,
+          "end": 19,
+          "quote": "# Synthetic limits\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+            "heading_path": [
+              "Synthetic limits"
+            ],
+            "line_start": 1,
+            "line_end": 1,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": 1,
+        "heading_title": "Synthetic limits",
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_f61fcc9c8ff79a49d892805fd16d05d7",
+        "kind": "unclassified",
+        "original_text": "\n",
+        "normalized_text": "",
+        "source": {
+          "source_id": "src_5d1c542d00c5e9889ac0c74f78f47e95",
+          "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+          "block_id": "blk_f61fcc9c8ff79a49d892805fd16d05d7",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+            "heading_path": [
+              "Synthetic limits"
+            ],
+            "line_start": 2,
+            "line_end": 2,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_fb4462887ed2d7fe28bbdcd786602e14",
+        "kind": "paragraph",
+        "original_text": "REQ-1 The service must reject spending above 100 KZT.\n",
+        "normalized_text": "REQ-1 The service must reject spending above 100 KZT.",
+        "source": {
+          "source_id": "src_3629ef33e86a70d502825cdaf2d3e653",
+          "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+          "block_id": "blk_fb4462887ed2d7fe28bbdcd786602e14",
+          "start": 0,
+          "end": 54,
+          "quote": "REQ-1 The service must reject spending above 100 KZT.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+            "heading_path": [
+              "Synthetic limits"
+            ],
+            "line_start": 3,
+            "line_end": 3,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_b32f05a851234947ca6c4692bc8e6324",
+        "kind": "unclassified",
+        "original_text": "\n",
+        "normalized_text": "",
+        "source": {
+          "source_id": "src_7a1811e9557f8475e5b808bff9c544f6",
+          "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+          "block_id": "blk_b32f05a851234947ca6c4692bc8e6324",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+            "heading_path": [
+              "Synthetic limits"
+            ],
+            "line_start": 4,
+            "line_end": 4,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_84525838b03adcf924e8add67805617f",
+        "kind": "heading",
+        "original_text": "## Acceptance\n",
+        "normalized_text": "## Acceptance",
+        "source": {
+          "source_id": "src_67cad691822744c55e950ffba490a97c",
+          "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+          "block_id": "blk_84525838b03adcf924e8add67805617f",
+          "start": 0,
+          "end": 14,
+          "quote": "## Acceptance\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_b01c8b2295586e262bde8a464cebf77f",
+            "heading_path": [
+              "Synthetic limits",
+              "Acceptance"
+            ],
+            "line_start": 5,
+            "line_end": 5,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": 2,
+        "heading_title": "Acceptance",
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_7be8d0d3eb55c8ff676ccc98a7334be3",
+        "kind": "unclassified",
+        "original_text": "\n",
+        "normalized_text": "",
+        "source": {
+          "source_id": "src_6e614cf74010b1fd3833fe089c8839ff",
+          "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+          "block_id": "blk_7be8d0d3eb55c8ff676ccc98a7334be3",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_b01c8b2295586e262bde8a464cebf77f",
+            "heading_path": [
+              "Synthetic limits",
+              "Acceptance"
+            ],
+            "line_start": 6,
+            "line_end": 6,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      },
+      {
+        "block_id": "blk_d330e91a5737c49a71079222f2fc2693",
+        "kind": "paragraph",
+        "original_text": "AC-1 The service must accept spending of 150 KZT.\n",
+        "normalized_text": "AC-1 The service must accept spending of 150 KZT.",
+        "source": {
+          "source_id": "src_b9dc5ac20dd0b93f926ed88be3c9ae51",
+          "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+          "block_id": "blk_d330e91a5737c49a71079222f2fc2693",
+          "start": 0,
+          "end": 50,
+          "quote": "AC-1 The service must accept spending of 150 KZT.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_b01c8b2295586e262bde8a464cebf77f",
+            "heading_path": [
+              "Synthetic limits",
+              "Acceptance"
+            ],
+            "line_start": 7,
+            "line_end": 7,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "heading_level": null,
+        "heading_title": null,
+        "list_level": null,
+        "list_ordered": null,
+        "list_group": null,
+        "inline_code": []
+      }
+    ],
+    "sections": [
+      {
+        "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+        "title": "Synthetic limits",
+        "level": 1,
+        "parent_id": null,
+        "heading_path": [
+          "Synthetic limits"
+        ],
+        "heading_source": {
+          "source_id": "src_26077b7c078c336fa0f900d2900dc63c",
+          "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+          "block_id": "blk_3dd75bc1b144c8923e1a8621108df847",
+          "start": 0,
+          "end": 19,
+          "quote": "# Synthetic limits\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+            "heading_path": [
+              "Synthetic limits"
+            ],
+            "line_start": 1,
+            "line_end": 1,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "block_ids": [
+          "blk_3dd75bc1b144c8923e1a8621108df847",
+          "blk_f61fcc9c8ff79a49d892805fd16d05d7",
+          "blk_fb4462887ed2d7fe28bbdcd786602e14",
+          "blk_b32f05a851234947ca6c4692bc8e6324",
+          "blk_84525838b03adcf924e8add67805617f",
+          "blk_7be8d0d3eb55c8ff676ccc98a7334be3",
+          "blk_d330e91a5737c49a71079222f2fc2693"
+        ]
+      },
+      {
+        "section_id": "sec_b01c8b2295586e262bde8a464cebf77f",
+        "title": "Acceptance",
+        "level": 2,
+        "parent_id": "sec_2328516bd00fa32615e7b4707d555d54",
+        "heading_path": [
+          "Synthetic limits",
+          "Acceptance"
+        ],
+        "heading_source": {
+          "source_id": "src_67cad691822744c55e950ffba490a97c",
+          "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+          "block_id": "blk_84525838b03adcf924e8add67805617f",
+          "start": 0,
+          "end": 14,
+          "quote": "## Acceptance\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_b01c8b2295586e262bde8a464cebf77f",
+            "heading_path": [
+              "Synthetic limits",
+              "Acceptance"
+            ],
+            "line_start": 5,
+            "line_end": 5,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        },
+        "block_ids": [
+          "blk_84525838b03adcf924e8add67805617f",
+          "blk_7be8d0d3eb55c8ff676ccc98a7334be3",
+          "blk_d330e91a5737c49a71079222f2fc2693"
+        ]
+      }
+    ],
+    "pages": [],
+    "tables": [],
+    "requirements": [
+      {
+        "candidate_id": "req_6fae2f67763bce561b5bed03b7246587",
+        "classification": "explicit_identifier",
+        "explicit_id": "REQ-1",
+        "detection_rule": "explicit_prefix_identifier",
+        "original_text": "REQ-1 The service must reject spending above 100 KZT.\n",
+        "normalized_text": "REQ-1 The service must reject spending above 100 KZT.",
+        "sources": [
+          {
+            "source_id": "src_3629ef33e86a70d502825cdaf2d3e653",
+            "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+            "block_id": "blk_fb4462887ed2d7fe28bbdcd786602e14",
+            "start": 0,
+            "end": 54,
+            "quote": "REQ-1 The service must reject spending above 100 KZT.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+              "heading_path": [
+                "Synthetic limits"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ]
+      },
+      {
+        "candidate_id": "req_ee4818969155a0588e87cf1e0226bcb2",
+        "classification": "explicit_identifier",
+        "explicit_id": "AC-1",
+        "detection_rule": "explicit_prefix_identifier",
+        "original_text": "AC-1 The service must accept spending of 150 KZT.\n",
+        "normalized_text": "AC-1 The service must accept spending of 150 KZT.",
+        "sources": [
+          {
+            "source_id": "src_b9dc5ac20dd0b93f926ed88be3c9ae51",
+            "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+            "block_id": "blk_d330e91a5737c49a71079222f2fc2693",
+            "start": 0,
+            "end": 50,
+            "quote": "AC-1 The service must accept spending of 150 KZT.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_b01c8b2295586e262bde8a464cebf77f",
+              "heading_path": [
+                "Synthetic limits",
+                "Acceptance"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ]
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "chunk_b550212e1cd65d06e469a66211ec1576",
+        "original_text": "# Synthetic limits\n\n\n\nREQ-1 The service must reject spending above 100 KZT.\n\n\n",
+        "normalized_text": "# Synthetic limits\n\nREQ-1 The service must reject spending above 100 KZT.\n",
+        "heading_path": [
+          "Synthetic limits"
+        ],
+        "sources": [
+          {
+            "source_id": "src_26077b7c078c336fa0f900d2900dc63c",
+            "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+            "block_id": "blk_3dd75bc1b144c8923e1a8621108df847",
+            "start": 0,
+            "end": 19,
+            "quote": "# Synthetic limits\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+              "heading_path": [
+                "Synthetic limits"
+              ],
+              "line_start": 1,
+              "line_end": 1,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_5d1c542d00c5e9889ac0c74f78f47e95",
+            "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+            "block_id": "blk_f61fcc9c8ff79a49d892805fd16d05d7",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+              "heading_path": [
+                "Synthetic limits"
+              ],
+              "line_start": 2,
+              "line_end": 2,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_3629ef33e86a70d502825cdaf2d3e653",
+            "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+            "block_id": "blk_fb4462887ed2d7fe28bbdcd786602e14",
+            "start": 0,
+            "end": 54,
+            "quote": "REQ-1 The service must reject spending above 100 KZT.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+              "heading_path": [
+                "Synthetic limits"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_7a1811e9557f8475e5b808bff9c544f6",
+            "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+            "block_id": "blk_b32f05a851234947ca6c4692bc8e6324",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+              "heading_path": [
+                "Synthetic limits"
+              ],
+              "line_start": 4,
+              "line_end": 4,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "approximate_tokens": 26,
+        "overlap_characters": 0
+      },
+      {
+        "chunk_id": "chunk_46df9c088eca55e081b754f133146f1b",
+        "original_text": "## Acceptance\n\n\n\nAC-1 The service must accept spending of 150 KZT.\n",
+        "normalized_text": "## Acceptance\n\nAC-1 The service must accept spending of 150 KZT.",
+        "heading_path": [
+          "Synthetic limits",
+          "Acceptance"
+        ],
+        "sources": [
+          {
+            "source_id": "src_67cad691822744c55e950ffba490a97c",
+            "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+            "block_id": "blk_84525838b03adcf924e8add67805617f",
+            "start": 0,
+            "end": 14,
+            "quote": "## Acceptance\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_b01c8b2295586e262bde8a464cebf77f",
+              "heading_path": [
+                "Synthetic limits",
+                "Acceptance"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_6e614cf74010b1fd3833fe089c8839ff",
+            "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+            "block_id": "blk_7be8d0d3eb55c8ff676ccc98a7334be3",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_b01c8b2295586e262bde8a464cebf77f",
+              "heading_path": [
+                "Synthetic limits",
+                "Acceptance"
+              ],
+              "line_start": 6,
+              "line_end": 6,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_b9dc5ac20dd0b93f926ed88be3c9ae51",
+            "document_id": "doc_8b04e94018b8ada038e46a265a806bde",
+            "block_id": "blk_d330e91a5737c49a71079222f2fc2693",
+            "start": 0,
+            "end": 50,
+            "quote": "AC-1 The service must accept spending of 150 KZT.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_b01c8b2295586e262bde8a464cebf77f",
+              "heading_path": [
+                "Synthetic limits",
+                "Acceptance"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "approximate_tokens": 23,
+        "overlap_characters": 0
+      }
+    ],
+    "warnings": [
+      {
+        "code": "MARKDOWN_LITERAL_EVIDENCE",
+        "message": "Raw Markdown is retained; markup is not rendered and links are not followed.",
+        "location": null,
+        "affects_completeness": false
+      }
+    ],
+    "statistics": {
+      "pages": 0,
+      "blocks": 7,
+      "sections": 2,
+      "tables": 0,
+      "characters": 140,
+      "normalized_characters": 133,
+      "words": 23,
+      "explicit_candidates": 2,
+      "unique_explicit_ids": 2,
+      "heuristic_candidates": 0,
+      "unclassified_blocks": 5,
+      "chunks": 2,
+      "approximate_tokens": 47
+    },
+    "manifest": {
+      "sections": [
+        {
+          "section_id": "sec_2328516bd00fa32615e7b4707d555d54",
+          "title": "Synthetic limits",
+          "level": 1,
+          "parent_id": null
+        },
+        {
+          "section_id": "sec_b01c8b2295586e262bde8a464cebf77f",
+          "title": "Acceptance",
+          "level": 2,
+          "parent_id": "sec_2328516bd00fa32615e7b4707d555d54"
+        }
+      ],
+      "explicit_ids": [
+        "REQ-1",
+        "AC-1"
+      ],
+      "candidate_locations": [
+        {
+          "candidate_id": "req_6fae2f67763bce561b5bed03b7246587",
+          "classification": "explicit_identifier",
+          "source_ids": [
+            "src_3629ef33e86a70d502825cdaf2d3e653"
+          ]
+        },
+        {
+          "candidate_id": "req_ee4818969155a0588e87cf1e0226bcb2",
+          "classification": "explicit_identifier",
+          "source_ids": [
+            "src_b9dc5ac20dd0b93f926ed88be3c9ae51"
+          ]
+        }
+      ],
+      "table_locations": [],
+      "chunk_ids": [
+        "chunk_b550212e1cd65d06e469a66211ec1576",
+        "chunk_46df9c088eca55e081b754f133146f1b"
+      ],
+      "statistics": {
+        "pages": 0,
+        "blocks": 7,
+        "sections": 2,
+        "tables": 0,
+        "characters": 140,
+        "normalized_characters": 133,
+        "words": 23,
+        "explicit_candidates": 2,
+        "unique_explicit_ids": 2,
+        "heuristic_candidates": 0,
+        "unclassified_blocks": 5,
+        "chunks": 2,
+        "approximate_tokens": 47
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "generation_id": "generation_6e1a8423f2d846caa83717d11b5bac11",
+  "report_id": "report_c584e5518fc98bd8261873d5b4dddb1e",
+  "input_fingerprint": "2109ce688ac76e4a26f43cebede42f213d342a7df15cc3b20508a37c7ce3eadc",
+  "execution_mode": "synthetic",
+  "started_at": "2026-11-26T13:24:58.197400Z",
+  "completed_at": "2026-11-26T13:25:05.553272Z",
+  "completed_stages": [
+    "persisted_analysis_retrieved",
+    "graph_built_offline",
+    "report_collection",
+    "report_aggregation",
+    "render_pdf",
+    "render_json",
+    "render_html",
+    "render_docx",
+    "render_md"
+  ],
+  "partial_stages": [
+    "analysis"
+  ],
+  "failed_stages": [],
+  "skipped_stages": {
+    "investigation": "Совместимое сохраненное расследование не передано; новые роли не вызывали модель."
+  },
+  "artifact_identifiers": {
+    "analysis": [
+      "analysis_f5b22dbc85164ee6a5e3f40062fc59aa"
+    ],
+    "graph": [
+      "graph_091295e6e78f49e89ae2f3782294f416"
+    ],
+    "verifications": [
+      "verification_5c8f5277ffdce25c3676f614cefdb2ea"
+    ],
+    "simulations": [
+      "simulation_9def8c31b0d5b44a9bf0c46f3e65425b"
+    ],
+    "passports": [
+      "passport_5f49a75831da86dbbe2a2b34240ada83"
+    ],
+    "corrections": [
+      "correction_e669063c0b434a36ba1c6d9685c0c07e"
+    ]
+  },
+  "actual_provider_attempts": 0,
+  "current_report_token_usage": 0,
+  "output_files": [
+    {
+      "format": "pdf",
+      "filename": "report.pdf",
+      "sha256": "dcb09ed15f4b551e6d163fbcb4392a163b71945b46905a57d02e51db7f4284a9",
+      "bytes": 101415
+    },
+    {
+      "format": "json",
+      "filename": "report.json",
+      "sha256": "3dcb301b67731ff3a3d342e26c80748d44c371406c8fe580072444e6e5c96836",
+      "bytes": 564688
+    },
+    {
+      "format": "html",
+      "filename": "report.html",
+      "sha256": "f405bbacbe79a2493b64c08f691f2ef79d0fe0a0ef65bcb6121f911a290ee55b",
+      "bytes": 88920
+    },
+    {
+      "format": "docx",
+      "filename": "report.docx",
+      "sha256": "0606c57721a7e398a40be67be120c93753905113479fd54367d8256e92779b1c",
+      "bytes": 71166
+    },
+    {
+      "format": "md",
+      "filename": "report.md",
+      "sha256": "69310551c1a362ceae0e45a3c25e381e7e0e4f6ebf99e5f191af9e2a36495c0c",
+      "bytes": 45088
+    }
+  ],
+  "coverage": {
+    "total_source_blocks": 5,
+    "supplied_source_blocks": 3,
+    "unassessed_source_blocks": 2,
+    "supplied_block_ids": [
+      "blk_63005cb24d2ee1968012b2e238d1aad8",
+      "blk_6c2e1771e7a07058a6a131cc2ff45364",
+      "blk_f3f1e21eaffa3081296b527ae519876e"
+    ],
+    "semantic_requirements": 2,
+    "individually_assessed": 2,
+    "reviewed_section_ids": [],
+    "unassessed_section_ids": [
+      "sec_9189f23d83d408b6a4ca8c583480e0af"
+    ],
+    "consistency_complete": false,
+    "passport_count": 1,
+    "executable_rules": 2,
+    "executed_simulations": 1,
+    "interpretation": "Включение текста в контекст не доказывает полноту семантической проверки."
+  },
+  "status": "partial",
+  "report_status": "generated",
+  "errors": [],
+  "metrics": {
+    "aggregation_seconds": 0.12070759999915026,
+    "render_seconds": {
+      "pdf": 4.769233700000768,
+      "json": 0.017465799999627052,
+      "html": 0.00872950000120909,
+      "docx": 1.2832733000032022,
+      "md": 0.009685900000476977
+    },
+    "file_bytes": {
+      "pdf": 101415,
+      "json": 564688,
+      "html": 88920,
+      "docx": 71166,
+      "md": 45088
+    },
+    "pdf_pages": 13,
+    "current_provider_attempts": 0,
+    "historical_inference": [],
+    "peak_python_bytes": null
+  }
+}

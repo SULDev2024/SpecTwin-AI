@@ -1,0 +1,2620 @@
+{
+  "provenance": "synthetic_fixture",
+  "actual_external_provider_calls": 0,
+  "investigation": {
+    "investigation_id": "investigation_3bb0b9a3d1a74d9faca688948069c434",
+    "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+    "document_fingerprint": "8619f8da7e5a835a076b6a7958fb047b99c2d04fa11b0c20c8b418034bf41973",
+    "configuration": {
+      "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+      "mode": "fixture",
+      "authorize_live": false,
+      "output_language": "ru",
+      "max_requests": 3,
+      "fixture_name": "limits",
+      "resume_id": null,
+      "inference_strategy": "shared"
+    },
+    "compatibility_hash": "0028bec8b898273e094163d983dc5500c145a1c37c60b79a2499c185620a2ee3",
+    "schema_version": "4.0.0",
+    "revision": 29,
+    "status": "completed",
+    "analysis": {
+      "finding_inference_ids": {
+        "finding_caa2f8a28a72ca421d5d2a9c956df94c": [
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ]
+      },
+      "context_manifest": {
+        "version": "context-3a.1",
+        "included": [
+          {
+            "id": "S1",
+            "block_id": "blk_b6ed297255b9aaed3c2e375c48b87ef7",
+            "source_id": "src_cf4c1c596fc430a98275123c30f3dce7",
+            "start": 0,
+            "end": 34
+          },
+          {
+            "id": "S3",
+            "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+            "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+            "start": 0,
+            "end": 37
+          },
+          {
+            "id": "S5",
+            "block_id": "blk_24972c642f966e32accaa6330a18d974",
+            "source_id": "src_c1a2b653a60d0082dfd7d5b6fe534497",
+            "start": 0,
+            "end": 20
+          },
+          {
+            "id": "S7",
+            "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+            "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+            "start": 0,
+            "end": 37
+          }
+        ],
+        "excluded": [
+          {
+            "block_id": "blk_d74b3069e9173acb8c518bc1f2a760ab",
+            "reason": "whitespace_only"
+          },
+          {
+            "block_id": "blk_2170a96f4ad2a82eb01a33a552d1fc64",
+            "reason": "whitespace_only"
+          },
+          {
+            "block_id": "blk_e13b8bbbdd9ba58cc1aab7a66e58d33c",
+            "reason": "whitespace_only"
+          }
+        ],
+        "represented": [],
+        "total_blocks": 7,
+        "overlap_copies": 0,
+        "policy": "Original nonblank blocks once; no chunks, normalization or summaries.",
+        "unfinished_batches": [],
+        "unfinished_stages": [],
+        "manifest_scope": "prepared_context_not_confirmed_model_review",
+        "planned_extraction_batches": [
+          [
+            "S1",
+            "S3",
+            "S5",
+            "S7"
+          ]
+        ],
+        "completed_extraction_batches": [
+          [
+            "S1",
+            "S3",
+            "S5",
+            "S7"
+          ]
+        ]
+      },
+      "batch_checkpoints": {
+        "b6d9eddd64f5dd0187c995297efe29eab8c7160571fe7e060d92eb6aa200d60b": {
+          "stage": "compact_extraction",
+          "provenance": "fixture_replay",
+          "response": {
+            "requirements": [
+              {
+                "original_id": "REQ-A",
+                "source_ids": [
+                  "S3"
+                ],
+                "statement": "REQ-A Reject values above 100 units.",
+                "category": "business_rule",
+                "origin": "explicit",
+                "uncertainty": []
+              },
+              {
+                "original_id": "REQ-B",
+                "source_ids": [
+                  "S7"
+                ],
+                "statement": "REQ-B Accept values up to 200 units.",
+                "category": "business_rule",
+                "origin": "explicit",
+                "uncertainty": []
+              }
+            ],
+            "descriptive_source_ids": [],
+            "limitations": [
+              "SYNTHETIC manually authored response; not Gemini analysis."
+            ]
+          },
+          "checksum": "32506c41754e335ea732cc32e88d8daa496a0dfbeded41d38a601b05201b2a1c"
+        },
+        "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac": {
+          "stage": "compact_individual",
+          "provenance": "fixture_replay",
+          "response": {
+            "assessments": [
+              {
+                "requirement_id": "R1",
+                "outcomes": [
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable"
+                ],
+                "issue_reasons": {}
+              },
+              {
+                "requirement_id": "R2",
+                "outcomes": [
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable",
+                  "not_assessable"
+                ],
+                "issue_reasons": {}
+              }
+            ],
+            "findings": [
+              {
+                "category": "contradiction",
+                "criterion": "consistency",
+                "requirement_ids": [
+                  "R1",
+                  "R2"
+                ],
+                "severity": "medium",
+                "explanation": "SYNTHETIC candidate for orchestration testing.",
+                "impact": "SYNTHETIC implementation uncertainty.",
+                "related_behavior": "limits",
+                "evidence": [
+                  {
+                    "source_id": "S3",
+                    "quote": "REQ-A Reject values above 100 units.\n",
+                    "match": "exact"
+                  },
+                  {
+                    "source_id": "S7",
+                    "quote": "REQ-B Accept values up to 200 units.\n",
+                    "match": "exact"
+                  }
+                ],
+                "recommendation": {
+                  "kind": "clarification",
+                  "text": "SYNTHETIC clarification proposal."
+                }
+              }
+            ],
+            "limitations": [
+              "SYNTHETIC software fixture."
+            ]
+          },
+          "checksum": "a0c546f5742d5045d764c4bb8b2a5d7c2bccd077c63a6440d1eac077b83c86d4"
+        },
+        "97997750f16ffd321bd11f667c216d7f4758ad995085aee6c483e9d3c196b8a4": {
+          "stage": "compact_global",
+          "provenance": "fixture_replay",
+          "response": {
+            "findings": [],
+            "reviewed_section_ids": [
+              "H1",
+              "H2"
+            ],
+            "limitations": [
+              "SYNTHETIC software fixture."
+            ],
+            "clarification_questions": []
+          },
+          "checksum": "f455259d5120e230e6f69d898a8c28b12eed0dbd834b4a7b582127b84ad32427"
+        }
+      },
+      "analysis_id": "analysis_f44869c91b0b464c971d1670c921b6c8",
+      "request": {
+        "transport_profile": "compact",
+        "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+        "mode": "fixture",
+        "authorize_live": false,
+        "output_language": "ru",
+        "max_requests": 3,
+        "bypass_cache": false,
+        "combine_reviews": false,
+        "resume_id": null,
+        "fixture_name": "limits"
+      },
+      "status": "completed",
+      "document_fingerprint": "8619f8da7e5a835a076b6a7958fb047b99c2d04fa11b0c20c8b418034bf41973",
+      "parser_version": "2.0.0",
+      "schema_version": "3.0.2",
+      "model": "gemini-2.5-flash",
+      "created_at": "2026-11-25T21:31:46.423998Z",
+      "updated_at": "2026-11-25T21:31:47.540461Z",
+      "prompt_metadata": {
+        "compact_extraction": {
+          "version": "prompt-3a.1",
+          "hash": "526fea0b5046465158825ef2b4f3c29c1c9c50276bab265070fbceefc8c2a9d7"
+        },
+        "compact_individual": {
+          "version": "prompt-3a.1",
+          "hash": "de5619dd592c96c428015ebbb06f0814c84f1a7abe4887766df6f2781150ebc4"
+        },
+        "compact_global": {
+          "version": "prompt-3a.1",
+          "hash": "bc41a8cabec985620f29050948ba33c28ea98b17b60947bcddf786db553dffce"
+        }
+      },
+      "execution_provenance": [
+        "fixture_replay"
+      ],
+      "requirements": [
+        {
+          "requirement_id": "semantic_269b518c63379f53dd2c56e636aab622",
+          "original_identifier": "REQ-A",
+          "original_source_text": "REQ-A Reject values above 100 units.\n",
+          "statement": "REQ-A Reject values above 100 units.",
+          "category": "business_rule",
+          "interpretation": "explicit",
+          "actor": null,
+          "preconditions": [],
+          "expected_behavior": null,
+          "constraints": [],
+          "related_requirement_ids": [],
+          "uncertainty": [],
+          "evidence": [
+            {
+              "citation_method": "local_source_resolution",
+              "cited_source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+              "reference": {
+                "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+                "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+                "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+                "start": 0,
+                "end": 37,
+                "quote": "REQ-A Reject values above 100 units.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+                  "heading_path": [
+                    "SYNTHETIC investigation fixture"
+                  ],
+                  "line_start": 3,
+                  "line_end": 3,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-A Reject values above 100 units.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            }
+          ],
+          "extraction_method": "fixture_replay"
+        },
+        {
+          "requirement_id": "semantic_f89650b21d7cb7e1361434e755dc068e",
+          "original_identifier": "REQ-B",
+          "original_source_text": "REQ-B Accept values up to 200 units.\n",
+          "statement": "REQ-B Accept values up to 200 units.",
+          "category": "business_rule",
+          "interpretation": "explicit",
+          "actor": null,
+          "preconditions": [],
+          "expected_behavior": null,
+          "constraints": [],
+          "related_requirement_ids": [],
+          "uncertainty": [],
+          "evidence": [
+            {
+              "citation_method": "local_source_resolution",
+              "cited_source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+              "reference": {
+                "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+                "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+                "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+                "start": 0,
+                "end": 37,
+                "quote": "REQ-B Accept values up to 200 units.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+                  "heading_path": [
+                    "SYNTHETIC investigation fixture",
+                    "Separate section"
+                  ],
+                  "line_start": 7,
+                  "line_end": 7,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-B Accept values up to 200 units.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            }
+          ],
+          "extraction_method": "fixture_replay"
+        }
+      ],
+      "assessments": [
+        {
+          "requirement_id": "semantic_269b518c63379f53dd2c56e636aab622",
+          "criteria": [
+            {
+              "criterion": "clarity",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "unambiguity",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "completeness",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "consistency",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "verifiability",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "feasibility",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "necessity",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "singularity",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "traceability",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "implementation_independence",
+              "outcome": "not_assessable",
+              "reason": ""
+            }
+          ]
+        },
+        {
+          "requirement_id": "semantic_f89650b21d7cb7e1361434e755dc068e",
+          "criteria": [
+            {
+              "criterion": "clarity",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "unambiguity",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "completeness",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "consistency",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "verifiability",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "feasibility",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "necessity",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "singularity",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "traceability",
+              "outcome": "not_assessable",
+              "reason": ""
+            },
+            {
+              "criterion": "implementation_independence",
+              "outcome": "not_assessable",
+              "reason": ""
+            }
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "finding_id": "finding_caa2f8a28a72ca421d5d2a9c956df94c",
+          "category": "contradiction",
+          "criterion": "consistency",
+          "requirement_ids": [
+            "semantic_269b518c63379f53dd2c56e636aab622",
+            "semantic_f89650b21d7cb7e1361434e755dc068e"
+          ],
+          "severity": "medium",
+          "explanation": "SYNTHETIC candidate for orchestration testing.",
+          "impact": "SYNTHETIC implementation uncertainty.",
+          "related_behavior": "limits",
+          "evidence": [
+            {
+              "citation_method": "model_quote",
+              "cited_source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+              "reference": {
+                "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+                "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+                "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+                "start": 0,
+                "end": 37,
+                "quote": "REQ-A Reject values above 100 units.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+                  "heading_path": [
+                    "SYNTHETIC investigation fixture"
+                  ],
+                  "line_start": 3,
+                  "line_end": 3,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-A Reject values above 100 units.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            },
+            {
+              "citation_method": "model_quote",
+              "cited_source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+              "reference": {
+                "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+                "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+                "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+                "start": 0,
+                "end": 37,
+                "quote": "REQ-B Accept values up to 200 units.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+                  "heading_path": [
+                    "SYNTHETIC investigation fixture",
+                    "Separate section"
+                  ],
+                  "line_start": 7,
+                  "line_end": 7,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-B Accept values up to 200 units.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            }
+          ],
+          "recommendation": {
+            "kind": "clarification",
+            "text": "SYNTHETIC clarification proposal."
+          },
+          "verification_status": "source_validated_semantics_unverified",
+          "provenance": [
+            "individual"
+          ]
+        }
+      ],
+      "clarification_questions": [],
+      "rejected": [],
+      "coverage": {
+        "total_source_blocks": 7,
+        "extraction_source_block_ids": [
+          "blk_b6ed297255b9aaed3c2e375c48b87ef7",
+          "blk_ac1af125bc3d354f730187e1260611b2",
+          "blk_24972c642f966e32accaa6330a18d974",
+          "blk_9f6f35f27d06ed4f683a32793143965d"
+        ],
+        "extraction_source_ids": [
+          "src_cf4c1c596fc430a98275123c30f3dce7",
+          "src_3b592c11d2f79e200c1ed91abfdd7e45",
+          "src_c1a2b653a60d0082dfd7d5b6fe534497",
+          "src_2a1909d7281f9016c1c5f8707f1fda40"
+        ],
+        "descriptive_source_ids": [],
+        "extracted_requirements": 2,
+        "individually_assessed_requirement_ids": [
+          "semantic_269b518c63379f53dd2c56e636aab622",
+          "semantic_f89650b21d7cb7e1361434e755dc068e"
+        ],
+        "global_section_ids": [
+          "sec_504658c8f064c97a022f5950895f2f56",
+          "sec_da84c98b34a710818c8cb75bd1c08ede"
+        ],
+        "global_source_ids": [
+          "src_cf4c1c596fc430a98275123c30f3dce7",
+          "src_3b592c11d2f79e200c1ed91abfdd7e45",
+          "src_c1a2b653a60d0082dfd7d5b6fe534497",
+          "src_2a1909d7281f9016c1c5f8707f1fda40"
+        ],
+        "global_strategy": "compact_full_original_sources_and_inventory",
+        "all_relationships_exhaustively_checked": false,
+        "skipped_or_unsupported": [],
+        "invalid_evidence_references": 0,
+        "accepted_findings": 1,
+        "rejected_findings": 0,
+        "partial_reasons": []
+      },
+      "metrics": {
+        "requests": [
+          {
+            "finish_reasons": [],
+            "request_id": "92ec6a860e3542e59e935cd351c5eb9d",
+            "stage": "compact_extraction",
+            "model": "gemini-2.5-flash",
+            "provenance": "fixture_replay",
+            "cache_key": "b6d9eddd64f5dd0187c995297efe29eab8c7160571fe7e060d92eb6aa200d60b",
+            "cache_status": "not_applicable",
+            "status": "success",
+            "http_status": null,
+            "returned_model": null,
+            "error_category": null,
+            "provider_status": null,
+            "message": null,
+            "latency_seconds": 0.001,
+            "input_tokens": null,
+            "output_tokens": null,
+            "thinking_tokens": null,
+            "total_tokens": null,
+            "estimated_input_tokens": 912,
+            "retry_after_seconds": null,
+            "timestamp": "2026-11-25T21:31:46.697594Z"
+          },
+          {
+            "finish_reasons": [],
+            "request_id": "0bef802c31674b97adca52e25984028e",
+            "stage": "compact_individual",
+            "model": "gemini-2.5-flash",
+            "provenance": "fixture_replay",
+            "cache_key": "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac",
+            "cache_status": "not_applicable",
+            "status": "success",
+            "http_status": null,
+            "returned_model": null,
+            "error_category": null,
+            "provider_status": null,
+            "message": null,
+            "latency_seconds": 0.002,
+            "input_tokens": null,
+            "output_tokens": null,
+            "thinking_tokens": null,
+            "total_tokens": null,
+            "estimated_input_tokens": 1757,
+            "retry_after_seconds": null,
+            "timestamp": "2026-11-25T21:31:46.835901Z"
+          },
+          {
+            "finish_reasons": [],
+            "request_id": "52ed2bd3db0341b78ecfd34202f52479",
+            "stage": "compact_global",
+            "model": "gemini-2.5-flash",
+            "provenance": "fixture_replay",
+            "cache_key": "97997750f16ffd321bd11f667c216d7f4758ad995085aee6c483e9d3c196b8a4",
+            "cache_status": "not_applicable",
+            "status": "success",
+            "http_status": null,
+            "returned_model": null,
+            "error_category": null,
+            "provider_status": null,
+            "message": null,
+            "latency_seconds": 0.0,
+            "input_tokens": null,
+            "output_tokens": null,
+            "thinking_tokens": null,
+            "total_tokens": null,
+            "estimated_input_tokens": 1729,
+            "retry_after_seconds": null,
+            "timestamp": "2026-11-25T21:31:46.947520Z"
+          }
+        ],
+        "live_attempts": 0,
+        "cache_hits": 0,
+        "cache_misses": 0,
+        "fixture_replays": 3,
+        "blocked_requests": 0,
+        "reported_total_tokens": 0,
+        "token_usage_complete": true
+      },
+      "completed_steps": [
+        "extraction",
+        "individual",
+        "global"
+      ],
+      "limitations": [
+        "Compact extraction resolves full cited source spans locally; actors, separate constraints and relationships are not independently extracted. Semantic support remains unverified.",
+        "SYNTHETIC manually authored response; not Gemini analysis.",
+        "SYNTHETIC software fixture.",
+        "SYNTHETIC software fixture."
+      ]
+    },
+    "classifications": {
+      "semantic_269b518c63379f53dd2c56e636aab622": "business_rule",
+      "semantic_f89650b21d7cb7e1361434e755dc068e": "business_rule"
+    },
+    "candidate_findings": [
+      {
+        "finding": {
+          "finding_id": "finding_caa2f8a28a72ca421d5d2a9c956df94c",
+          "category": "contradiction",
+          "criterion": "consistency",
+          "requirement_ids": [
+            "semantic_269b518c63379f53dd2c56e636aab622",
+            "semantic_f89650b21d7cb7e1361434e755dc068e"
+          ],
+          "severity": "medium",
+          "explanation": "SYNTHETIC candidate for orchestration testing.",
+          "impact": "SYNTHETIC implementation uncertainty.",
+          "related_behavior": "limits",
+          "evidence": [
+            {
+              "citation_method": "model_quote",
+              "cited_source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+              "reference": {
+                "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+                "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+                "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+                "start": 0,
+                "end": 37,
+                "quote": "REQ-A Reject values above 100 units.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+                  "heading_path": [
+                    "SYNTHETIC investigation fixture"
+                  ],
+                  "line_start": 3,
+                  "line_end": 3,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-A Reject values above 100 units.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            },
+            {
+              "citation_method": "model_quote",
+              "cited_source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+              "reference": {
+                "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+                "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+                "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+                "start": 0,
+                "end": 37,
+                "quote": "REQ-B Accept values up to 200 units.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+                  "heading_path": [
+                    "SYNTHETIC investigation fixture",
+                    "Separate section"
+                  ],
+                  "line_start": 7,
+                  "line_end": 7,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-B Accept values up to 200 units.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            }
+          ],
+          "recommendation": {
+            "kind": "clarification",
+            "text": "SYNTHETIC clarification proposal."
+          },
+          "verification_status": "source_validated_semantics_unverified",
+          "provenance": [
+            "individual"
+          ]
+        },
+        "originating_roles": [
+          "logic_consistency"
+        ],
+        "shared_inference_ids": [
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ],
+        "request_ids": [
+          "0bef802c31674b97adca52e25984028e"
+        ],
+        "source_validation": "pending",
+        "semantic_verification": "not_independently_verified"
+      },
+      {
+        "finding": {
+          "finding_id": "finding_caa2f8a28a72ca421d5d2a9c956df94c",
+          "category": "contradiction",
+          "criterion": "consistency",
+          "requirement_ids": [
+            "semantic_269b518c63379f53dd2c56e636aab622",
+            "semantic_f89650b21d7cb7e1361434e755dc068e"
+          ],
+          "severity": "medium",
+          "explanation": "SYNTHETIC candidate for orchestration testing.",
+          "impact": "SYNTHETIC implementation uncertainty.",
+          "related_behavior": "limits",
+          "evidence": [
+            {
+              "citation_method": "model_quote",
+              "cited_source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+              "reference": {
+                "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+                "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+                "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+                "start": 0,
+                "end": 37,
+                "quote": "REQ-A Reject values above 100 units.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+                  "heading_path": [
+                    "SYNTHETIC investigation fixture"
+                  ],
+                  "line_start": 3,
+                  "line_end": 3,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-A Reject values above 100 units.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            },
+            {
+              "citation_method": "model_quote",
+              "cited_source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+              "reference": {
+                "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+                "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+                "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+                "start": 0,
+                "end": 37,
+                "quote": "REQ-B Accept values up to 200 units.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+                  "heading_path": [
+                    "SYNTHETIC investigation fixture",
+                    "Separate section"
+                  ],
+                  "line_start": 7,
+                  "line_end": 7,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-B Accept values up to 200 units.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            }
+          ],
+          "recommendation": {
+            "kind": "clarification",
+            "text": "SYNTHETIC clarification proposal."
+          },
+          "verification_status": "source_validated_semantics_unverified",
+          "provenance": [
+            "individual"
+          ]
+        },
+        "originating_roles": [
+          "requirements_standards"
+        ],
+        "shared_inference_ids": [
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ],
+        "request_ids": [
+          "0bef802c31674b97adca52e25984028e"
+        ],
+        "source_validation": "pending",
+        "semantic_verification": "not_independently_verified"
+      }
+    ],
+    "accepted_findings": [
+      {
+        "finding": {
+          "finding_id": "finding_caa2f8a28a72ca421d5d2a9c956df94c",
+          "category": "contradiction",
+          "criterion": "consistency",
+          "requirement_ids": [
+            "semantic_269b518c63379f53dd2c56e636aab622",
+            "semantic_f89650b21d7cb7e1361434e755dc068e"
+          ],
+          "severity": "medium",
+          "explanation": "SYNTHETIC candidate for orchestration testing.",
+          "impact": "SYNTHETIC implementation uncertainty.",
+          "related_behavior": "limits",
+          "evidence": [
+            {
+              "citation_method": "model_quote",
+              "cited_source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+              "reference": {
+                "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+                "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+                "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+                "start": 0,
+                "end": 37,
+                "quote": "REQ-A Reject values above 100 units.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+                  "heading_path": [
+                    "SYNTHETIC investigation fixture"
+                  ],
+                  "line_start": 3,
+                  "line_end": 3,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-A Reject values above 100 units.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            },
+            {
+              "citation_method": "model_quote",
+              "cited_source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+              "reference": {
+                "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+                "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+                "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+                "start": 0,
+                "end": 37,
+                "quote": "REQ-B Accept values up to 200 units.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+                  "heading_path": [
+                    "SYNTHETIC investigation fixture",
+                    "Separate section"
+                  ],
+                  "line_start": 7,
+                  "line_end": 7,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              },
+              "cited_quote": "REQ-B Accept values up to 200 units.\n",
+              "match": "exact",
+              "source_valid": true,
+              "semantic_support": "not_independently_verified"
+            }
+          ],
+          "recommendation": {
+            "kind": "clarification",
+            "text": "SYNTHETIC clarification proposal."
+          },
+          "verification_status": "source_validated_semantics_unverified",
+          "provenance": [
+            "individual"
+          ]
+        },
+        "originating_roles": [
+          "logic_consistency",
+          "requirements_standards"
+        ],
+        "shared_inference_ids": [
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ],
+        "request_ids": [
+          "0bef802c31674b97adca52e25984028e"
+        ],
+        "source_validation": "valid",
+        "semantic_verification": "not_independently_verified"
+      }
+    ],
+    "rejected_findings": [],
+    "evidence_outcomes": [
+      {
+        "item_id": "semantic_269b518c63379f53dd2c56e636aab622",
+        "valid": true,
+        "reason": "Source ownership and reconstruction validated; semantics unverified",
+        "source_ids": [
+          "src_3b592c11d2f79e200c1ed91abfdd7e45"
+        ],
+        "semantic_verification": "not_performed"
+      },
+      {
+        "item_id": "semantic_f89650b21d7cb7e1361434e755dc068e",
+        "valid": true,
+        "reason": "Source ownership and reconstruction validated; semantics unverified",
+        "source_ids": [
+          "src_2a1909d7281f9016c1c5f8707f1fda40"
+        ],
+        "semantic_verification": "not_performed"
+      },
+      {
+        "item_id": "finding_caa2f8a28a72ca421d5d2a9c956df94c",
+        "valid": true,
+        "reason": "Source references validated; semantic correctness unverified",
+        "source_ids": [
+          "src_3b592c11d2f79e200c1ed91abfdd7e45",
+          "src_2a1909d7281f9016c1c5f8707f1fda40"
+        ],
+        "semantic_verification": "not_performed"
+      },
+      {
+        "item_id": "finding_caa2f8a28a72ca421d5d2a9c956df94c",
+        "valid": true,
+        "reason": "Source references validated; semantic correctness unverified",
+        "source_ids": [
+          "src_3b592c11d2f79e200c1ed91abfdd7e45",
+          "src_2a1909d7281f9016c1c5f8707f1fda40"
+        ],
+        "semantic_verification": "not_performed"
+      }
+    ],
+    "agents": [
+      {
+        "role": "requirement_extraction",
+        "responsibilities": [
+          "Extract and classify explicit/inferred source-supported requirements"
+        ],
+        "execution_method": "shared_phase",
+        "criteria": [],
+        "categories": []
+      },
+      {
+        "role": "business_analyst",
+        "responsibilities": [
+          "Business conditions, actors, responsibilities and incomplete outcomes"
+        ],
+        "execution_method": "shared_response_projection",
+        "criteria": [
+          "clarity",
+          "completeness",
+          "necessity"
+        ],
+        "categories": [
+          "functional",
+          "business_rule"
+        ]
+      },
+      {
+        "role": "logic_consistency",
+        "responsibilities": [
+          "Potential contradictions, numerical/time rules and cross-section outcomes"
+        ],
+        "execution_method": "shared_response_projection",
+        "criteria": [
+          "consistency",
+          "unambiguity"
+        ],
+        "categories": [
+          "business_rule"
+        ]
+      },
+      {
+        "role": "quality_assurance",
+        "responsibilities": [
+          "Testability, acceptance coverage, expected outcomes and test mismatches"
+        ],
+        "execution_method": "shared_response_projection",
+        "criteria": [
+          "verifiability",
+          "completeness"
+        ],
+        "categories": [
+          "acceptance_criterion",
+          "non_functional"
+        ]
+      },
+      {
+        "role": "technical_architecture",
+        "responsibilities": [
+          "API methods/contracts, data definitions and integration consistency"
+        ],
+        "execution_method": "shared_response_projection",
+        "criteria": [
+          "consistency",
+          "completeness",
+          "implementation_independence"
+        ],
+        "categories": [
+          "api",
+          "data",
+          "interface",
+          "security",
+          "operational"
+        ]
+      },
+      {
+        "role": "requirements_standards",
+        "responsibilities": [
+          "Applicable quality taxonomy; no ISO certification or external assumptions"
+        ],
+        "execution_method": "shared_response_projection",
+        "criteria": [
+          "clarity",
+          "unambiguity",
+          "completeness",
+          "consistency",
+          "verifiability",
+          "feasibility",
+          "necessity",
+          "singularity",
+          "traceability",
+          "implementation_independence"
+        ],
+        "categories": []
+      },
+      {
+        "role": "challenger",
+        "responsibilities": [
+          "Validate identities, evidence, quotations, shape and completeness"
+        ],
+        "execution_method": "deterministic",
+        "criteria": [],
+        "categories": []
+      },
+      {
+        "role": "coordinator",
+        "responsibilities": [
+          "Consolidate conservatively; preserve provenance and unresolved disagreements"
+        ],
+        "execution_method": "deterministic",
+        "criteria": [],
+        "categories": []
+      }
+    ],
+    "executions": [
+      {
+        "execution_id": "79f67234b083482e817d73849d9a334d",
+        "role": null,
+        "node": "initialize",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:46.547446Z",
+        "completed_at": "2026-11-25T21:31:46.571414Z",
+        "duration_seconds": 0.022493399999802932,
+        "method": "deterministic",
+        "limitations": []
+      },
+      {
+        "execution_id": "300c9f92ad0c48b684cccee32e625c7d",
+        "role": null,
+        "node": "prepare",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:46.608551Z",
+        "completed_at": "2026-11-25T21:31:46.625108Z",
+        "duration_seconds": 0.019768099999055266,
+        "method": "deterministic",
+        "limitations": []
+      },
+      {
+        "execution_id": "866da34e7f9443d184dbd65a7b748e20",
+        "role": "requirement_extraction",
+        "node": "extraction",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:46.662028Z",
+        "completed_at": "2026-11-25T21:31:46.747780Z",
+        "duration_seconds": 0.08604320000085863,
+        "method": "shared_phase",
+        "limitations": []
+      },
+      {
+        "execution_id": "f09f7ae543324be4a303d135184d95bc",
+        "role": null,
+        "node": "individual",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:46.784630Z",
+        "completed_at": "2026-11-25T21:31:46.874449Z",
+        "duration_seconds": 0.09078349999981583,
+        "method": "shared_phase",
+        "limitations": []
+      },
+      {
+        "execution_id": "bd128c801fdb4125af1c7dacc47cfb61",
+        "role": null,
+        "node": "global",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:46.910352Z",
+        "completed_at": "2026-11-25T21:31:46.974423Z",
+        "duration_seconds": 0.06576800000038929,
+        "method": "shared_phase",
+        "limitations": []
+      },
+      {
+        "execution_id": "8c23f85ee65b4042b15210c2f062f8bd",
+        "role": "business_analyst",
+        "node": "business_analyst",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:47.006914Z",
+        "completed_at": "2026-11-25T21:31:47.023490Z",
+        "duration_seconds": 0.018728700000792742,
+        "method": "shared_response_projection",
+        "limitations": []
+      },
+      {
+        "execution_id": "ff3b34c590014deb86cd6ce55e4e5986",
+        "role": "logic_consistency",
+        "node": "logic_consistency",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:47.064586Z",
+        "completed_at": "2026-11-25T21:31:47.083826Z",
+        "duration_seconds": 0.019354000000021188,
+        "method": "shared_response_projection",
+        "limitations": []
+      },
+      {
+        "execution_id": "2f387a1778ca4e71a5674391d868d51d",
+        "role": "quality_assurance",
+        "node": "quality_assurance",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:47.115815Z",
+        "completed_at": "2026-11-25T21:31:47.140148Z",
+        "duration_seconds": 0.020763299999089213,
+        "method": "shared_response_projection",
+        "limitations": []
+      },
+      {
+        "execution_id": "13ea6bca8b1c40c4b881950171ea7bdb",
+        "role": "technical_architecture",
+        "node": "technical_architecture",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:47.181873Z",
+        "completed_at": "2026-11-25T21:31:47.200423Z",
+        "duration_seconds": 0.023329999999987194,
+        "method": "shared_response_projection",
+        "limitations": []
+      },
+      {
+        "execution_id": "84536e43e2384b4f8e80a6c117658f40",
+        "role": "requirements_standards",
+        "node": "requirements_standards",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:47.242262Z",
+        "completed_at": "2026-11-25T21:31:47.264710Z",
+        "duration_seconds": 0.021519800000532996,
+        "method": "shared_response_projection",
+        "limitations": []
+      },
+      {
+        "execution_id": "ee4090bd6cba49ed9fbc6e2bf2cb48b7",
+        "role": "challenger",
+        "node": "challenger",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:47.309970Z",
+        "completed_at": "2026-11-25T21:31:47.339159Z",
+        "duration_seconds": 0.03159540000342531,
+        "method": "deterministic",
+        "limitations": []
+      },
+      {
+        "execution_id": "690d2ee01ace43f0bea5c76a9bab5b99",
+        "role": "coordinator",
+        "node": "coordinator",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:47.393784Z",
+        "completed_at": "2026-11-25T21:31:47.416552Z",
+        "duration_seconds": 0.024136199997883523,
+        "method": "deterministic",
+        "limitations": []
+      },
+      {
+        "execution_id": "39f02df440064d009c80329e2e154f7c",
+        "role": null,
+        "node": "finalize",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:47.452844Z",
+        "completed_at": "2026-11-25T21:31:47.474514Z",
+        "duration_seconds": 0.024118799999996554,
+        "method": "deterministic",
+        "limitations": []
+      },
+      {
+        "execution_id": "2f8b718fbec640fd9b96659170b168c7",
+        "role": null,
+        "node": "persist",
+        "status": "completed",
+        "started_at": "2026-11-25T21:31:47.520666Z",
+        "completed_at": "2026-11-25T21:31:47.540461Z",
+        "duration_seconds": 0.020344299999123905,
+        "method": "deterministic",
+        "limitations": []
+      }
+    ],
+    "contributions": [
+      {
+        "contribution_id": "contribution_edd7e475ed71124be038818e8d5bbd05",
+        "role": "requirement_extraction",
+        "requirement_ids": [
+          "semantic_269b518c63379f53dd2c56e636aab622",
+          "semantic_f89650b21d7cb7e1361434e755dc068e"
+        ],
+        "sources": [
+          {
+            "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-A Reject values above 100 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+              "heading_path": [
+                "SYNTHETIC investigation fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-B Accept values up to 200 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+              "heading_path": [
+                "SYNTHETIC investigation fixture",
+                "Separate section"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "assessments": [],
+        "finding_ids": [],
+        "execution_method": "shared_phase",
+        "input_provenance": [
+          "fixture_replay"
+        ],
+        "shared_inference_ids": [
+          "b6d9eddd64f5dd0187c995297efe29eab8c7160571fe7e060d92eb6aa200d60b"
+        ],
+        "started_at": "2026-11-25T21:31:46.747780Z",
+        "completed_at": "2026-11-25T21:31:46.747780Z",
+        "duration_seconds": 0.0,
+        "validation_status": "completed",
+        "limitations": [
+          "Shared response projection; not an independent opinion or semantic proof."
+        ]
+      },
+      {
+        "contribution_id": "contribution_fe6704163f35e725ae8393c3c29932ef",
+        "role": "business_analyst",
+        "requirement_ids": [
+          "semantic_269b518c63379f53dd2c56e636aab622",
+          "semantic_f89650b21d7cb7e1361434e755dc068e"
+        ],
+        "sources": [
+          {
+            "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-A Reject values above 100 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+              "heading_path": [
+                "SYNTHETIC investigation fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-B Accept values up to 200 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+              "heading_path": [
+                "SYNTHETIC investigation fixture",
+                "Separate section"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "assessments": [
+          {
+            "requirement_id": "semantic_269b518c63379f53dd2c56e636aab622",
+            "criteria": [
+              {
+                "criterion": "clarity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "completeness",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "necessity",
+                "outcome": "not_assessable",
+                "reason": ""
+              }
+            ]
+          },
+          {
+            "requirement_id": "semantic_f89650b21d7cb7e1361434e755dc068e",
+            "criteria": [
+              {
+                "criterion": "clarity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "completeness",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "necessity",
+                "outcome": "not_assessable",
+                "reason": ""
+              }
+            ]
+          }
+        ],
+        "finding_ids": [],
+        "execution_method": "shared_response_projection",
+        "input_provenance": [
+          "fixture_replay"
+        ],
+        "shared_inference_ids": [
+          "97997750f16ffd321bd11f667c216d7f4758ad995085aee6c483e9d3c196b8a4",
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ],
+        "started_at": "2026-11-25T21:31:47.023490Z",
+        "completed_at": "2026-11-25T21:31:47.023490Z",
+        "duration_seconds": 0.0,
+        "validation_status": "completed",
+        "limitations": [
+          "Shared response projection; not an independent opinion or semantic proof."
+        ]
+      },
+      {
+        "contribution_id": "contribution_a6e52a2d36662997455872cf73f9e50e",
+        "role": "logic_consistency",
+        "requirement_ids": [
+          "semantic_269b518c63379f53dd2c56e636aab622",
+          "semantic_f89650b21d7cb7e1361434e755dc068e"
+        ],
+        "sources": [
+          {
+            "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-A Reject values above 100 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+              "heading_path": [
+                "SYNTHETIC investigation fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-B Accept values up to 200 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+              "heading_path": [
+                "SYNTHETIC investigation fixture",
+                "Separate section"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "assessments": [
+          {
+            "requirement_id": "semantic_269b518c63379f53dd2c56e636aab622",
+            "criteria": [
+              {
+                "criterion": "unambiguity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "consistency",
+                "outcome": "not_assessable",
+                "reason": ""
+              }
+            ]
+          },
+          {
+            "requirement_id": "semantic_f89650b21d7cb7e1361434e755dc068e",
+            "criteria": [
+              {
+                "criterion": "unambiguity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "consistency",
+                "outcome": "not_assessable",
+                "reason": ""
+              }
+            ]
+          }
+        ],
+        "finding_ids": [
+          "finding_caa2f8a28a72ca421d5d2a9c956df94c"
+        ],
+        "execution_method": "shared_response_projection",
+        "input_provenance": [
+          "fixture_replay"
+        ],
+        "shared_inference_ids": [
+          "97997750f16ffd321bd11f667c216d7f4758ad995085aee6c483e9d3c196b8a4",
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ],
+        "started_at": "2026-11-25T21:31:47.083826Z",
+        "completed_at": "2026-11-25T21:31:47.083826Z",
+        "duration_seconds": 0.0,
+        "validation_status": "completed",
+        "limitations": [
+          "Shared response projection; not an independent opinion or semantic proof."
+        ]
+      },
+      {
+        "contribution_id": "contribution_f9f98614d19ecdafb19ad910f1679f9a",
+        "role": "quality_assurance",
+        "requirement_ids": [],
+        "sources": [],
+        "assessments": [],
+        "finding_ids": [],
+        "execution_method": "shared_response_projection",
+        "input_provenance": [
+          "fixture_replay"
+        ],
+        "shared_inference_ids": [
+          "97997750f16ffd321bd11f667c216d7f4758ad995085aee6c483e9d3c196b8a4",
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ],
+        "started_at": "2026-11-25T21:31:47.140148Z",
+        "completed_at": "2026-11-25T21:31:47.140148Z",
+        "duration_seconds": 0.0,
+        "validation_status": "completed",
+        "limitations": [
+          "Shared response projection; not an independent opinion or semantic proof."
+        ]
+      },
+      {
+        "contribution_id": "contribution_28c4c5a62660dde1899c88873b6643dd",
+        "role": "technical_architecture",
+        "requirement_ids": [],
+        "sources": [],
+        "assessments": [],
+        "finding_ids": [],
+        "execution_method": "shared_response_projection",
+        "input_provenance": [
+          "fixture_replay"
+        ],
+        "shared_inference_ids": [
+          "97997750f16ffd321bd11f667c216d7f4758ad995085aee6c483e9d3c196b8a4",
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ],
+        "started_at": "2026-11-25T21:31:47.200423Z",
+        "completed_at": "2026-11-25T21:31:47.200423Z",
+        "duration_seconds": 0.0,
+        "validation_status": "completed",
+        "limitations": [
+          "Shared response projection; not an independent opinion or semantic proof."
+        ]
+      },
+      {
+        "contribution_id": "contribution_233d5b6d5c8edf197b7ac9e410ebfad5",
+        "role": "requirements_standards",
+        "requirement_ids": [
+          "semantic_269b518c63379f53dd2c56e636aab622",
+          "semantic_f89650b21d7cb7e1361434e755dc068e"
+        ],
+        "sources": [
+          {
+            "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-A Reject values above 100 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+              "heading_path": [
+                "SYNTHETIC investigation fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-B Accept values up to 200 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+              "heading_path": [
+                "SYNTHETIC investigation fixture",
+                "Separate section"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "assessments": [
+          {
+            "requirement_id": "semantic_269b518c63379f53dd2c56e636aab622",
+            "criteria": [
+              {
+                "criterion": "clarity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "unambiguity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "completeness",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "consistency",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "verifiability",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "feasibility",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "necessity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "singularity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "traceability",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "implementation_independence",
+                "outcome": "not_assessable",
+                "reason": ""
+              }
+            ]
+          },
+          {
+            "requirement_id": "semantic_f89650b21d7cb7e1361434e755dc068e",
+            "criteria": [
+              {
+                "criterion": "clarity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "unambiguity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "completeness",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "consistency",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "verifiability",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "feasibility",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "necessity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "singularity",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "traceability",
+                "outcome": "not_assessable",
+                "reason": ""
+              },
+              {
+                "criterion": "implementation_independence",
+                "outcome": "not_assessable",
+                "reason": ""
+              }
+            ]
+          }
+        ],
+        "finding_ids": [
+          "finding_caa2f8a28a72ca421d5d2a9c956df94c"
+        ],
+        "execution_method": "shared_response_projection",
+        "input_provenance": [
+          "fixture_replay"
+        ],
+        "shared_inference_ids": [
+          "97997750f16ffd321bd11f667c216d7f4758ad995085aee6c483e9d3c196b8a4",
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ],
+        "started_at": "2026-11-25T21:31:47.264710Z",
+        "completed_at": "2026-11-25T21:31:47.264710Z",
+        "duration_seconds": 0.0,
+        "validation_status": "completed",
+        "limitations": [
+          "Shared response projection; not an independent opinion or semantic proof."
+        ]
+      },
+      {
+        "contribution_id": "contribution_d97fd84d8fe6a7698b4c8c146fad9e87",
+        "role": "challenger",
+        "requirement_ids": [
+          "semantic_269b518c63379f53dd2c56e636aab622",
+          "semantic_f89650b21d7cb7e1361434e755dc068e"
+        ],
+        "sources": [
+          {
+            "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-A Reject values above 100 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+              "heading_path": [
+                "SYNTHETIC investigation fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-B Accept values up to 200 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+              "heading_path": [
+                "SYNTHETIC investigation fixture",
+                "Separate section"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "assessments": [],
+        "finding_ids": [
+          "finding_caa2f8a28a72ca421d5d2a9c956df94c",
+          "finding_caa2f8a28a72ca421d5d2a9c956df94c"
+        ],
+        "execution_method": "deterministic",
+        "input_provenance": [],
+        "shared_inference_ids": [],
+        "started_at": "2026-11-25T21:31:47.339159Z",
+        "completed_at": "2026-11-25T21:31:47.339159Z",
+        "duration_seconds": 0.0,
+        "validation_status": "completed",
+        "limitations": [
+          "Shared response projection; not an independent opinion or semantic proof."
+        ]
+      },
+      {
+        "contribution_id": "contribution_271cedd109ef7e2bc279e86bbed5c0ae",
+        "role": "coordinator",
+        "requirement_ids": [
+          "semantic_269b518c63379f53dd2c56e636aab622",
+          "semantic_f89650b21d7cb7e1361434e755dc068e"
+        ],
+        "sources": [
+          {
+            "source_id": "src_3b592c11d2f79e200c1ed91abfdd7e45",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_ac1af125bc3d354f730187e1260611b2",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-A Reject values above 100 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_504658c8f064c97a022f5950895f2f56",
+              "heading_path": [
+                "SYNTHETIC investigation fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_2a1909d7281f9016c1c5f8707f1fda40",
+            "document_id": "doc_3c03398a7606050790b7b46f313f0b4d",
+            "block_id": "blk_9f6f35f27d06ed4f683a32793143965d",
+            "start": 0,
+            "end": 37,
+            "quote": "REQ-B Accept values up to 200 units.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_da84c98b34a710818c8cb75bd1c08ede",
+              "heading_path": [
+                "SYNTHETIC investigation fixture",
+                "Separate section"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "assessments": [],
+        "finding_ids": [
+          "finding_caa2f8a28a72ca421d5d2a9c956df94c"
+        ],
+        "execution_method": "deterministic",
+        "input_provenance": [],
+        "shared_inference_ids": [],
+        "started_at": "2026-11-25T21:31:47.416552Z",
+        "completed_at": "2026-11-25T21:31:47.416552Z",
+        "duration_seconds": 0.0,
+        "validation_status": "completed",
+        "limitations": [
+          "Shared response projection; not an independent opinion or semantic proof."
+        ]
+      }
+    ],
+    "disagreements": [],
+    "completed_nodes": [
+      "initialize",
+      "prepare",
+      "extraction",
+      "individual",
+      "global",
+      "business_analyst",
+      "logic_consistency",
+      "quality_assurance",
+      "technical_architecture",
+      "requirements_standards",
+      "challenger",
+      "coordinator",
+      "finalize",
+      "persist"
+    ],
+    "pending_nodes": [
+      "blocked_dependents"
+    ],
+    "phase_status": {
+      "extraction": "completed",
+      "individual": "completed",
+      "global": "completed"
+    },
+    "request_budget": 3,
+    "usage": {
+      "requests": [
+        {
+          "finish_reasons": [],
+          "request_id": "92ec6a860e3542e59e935cd351c5eb9d",
+          "stage": "compact_extraction",
+          "model": "gemini-2.5-flash",
+          "provenance": "fixture_replay",
+          "cache_key": "b6d9eddd64f5dd0187c995297efe29eab8c7160571fe7e060d92eb6aa200d60b",
+          "cache_status": "not_applicable",
+          "status": "success",
+          "http_status": null,
+          "returned_model": null,
+          "error_category": null,
+          "provider_status": null,
+          "message": null,
+          "latency_seconds": 0.001,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "total_tokens": null,
+          "estimated_input_tokens": 912,
+          "retry_after_seconds": null,
+          "timestamp": "2026-11-25T21:31:46.697594Z"
+        },
+        {
+          "finish_reasons": [],
+          "request_id": "0bef802c31674b97adca52e25984028e",
+          "stage": "compact_individual",
+          "model": "gemini-2.5-flash",
+          "provenance": "fixture_replay",
+          "cache_key": "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac",
+          "cache_status": "not_applicable",
+          "status": "success",
+          "http_status": null,
+          "returned_model": null,
+          "error_category": null,
+          "provider_status": null,
+          "message": null,
+          "latency_seconds": 0.002,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "total_tokens": null,
+          "estimated_input_tokens": 1757,
+          "retry_after_seconds": null,
+          "timestamp": "2026-11-25T21:31:46.835901Z"
+        },
+        {
+          "finish_reasons": [],
+          "request_id": "52ed2bd3db0341b78ecfd34202f52479",
+          "stage": "compact_global",
+          "model": "gemini-2.5-flash",
+          "provenance": "fixture_replay",
+          "cache_key": "97997750f16ffd321bd11f667c216d7f4758ad995085aee6c483e9d3c196b8a4",
+          "cache_status": "not_applicable",
+          "status": "success",
+          "http_status": null,
+          "returned_model": null,
+          "error_category": null,
+          "provider_status": null,
+          "message": null,
+          "latency_seconds": 0.0,
+          "input_tokens": null,
+          "output_tokens": null,
+          "thinking_tokens": null,
+          "total_tokens": null,
+          "estimated_input_tokens": 1729,
+          "retry_after_seconds": null,
+          "timestamp": "2026-11-25T21:31:46.947520Z"
+        }
+      ],
+      "live_attempts": 0,
+      "cache_hits": 0,
+      "cache_misses": 0,
+      "fixture_replays": 3,
+      "blocked_requests": 0,
+      "reported_total_tokens": 0,
+      "token_usage_complete": true
+    },
+    "coverage": {
+      "analysis": {
+        "total_source_blocks": 7,
+        "extraction_source_block_ids": [
+          "blk_b6ed297255b9aaed3c2e375c48b87ef7",
+          "blk_ac1af125bc3d354f730187e1260611b2",
+          "blk_24972c642f966e32accaa6330a18d974",
+          "blk_9f6f35f27d06ed4f683a32793143965d"
+        ],
+        "extraction_source_ids": [
+          "src_cf4c1c596fc430a98275123c30f3dce7",
+          "src_3b592c11d2f79e200c1ed91abfdd7e45",
+          "src_c1a2b653a60d0082dfd7d5b6fe534497",
+          "src_2a1909d7281f9016c1c5f8707f1fda40"
+        ],
+        "descriptive_source_ids": [],
+        "extracted_requirements": 2,
+        "individually_assessed_requirement_ids": [
+          "semantic_269b518c63379f53dd2c56e636aab622",
+          "semantic_f89650b21d7cb7e1361434e755dc068e"
+        ],
+        "global_section_ids": [
+          "sec_504658c8f064c97a022f5950895f2f56",
+          "sec_da84c98b34a710818c8cb75bd1c08ede"
+        ],
+        "global_source_ids": [
+          "src_cf4c1c596fc430a98275123c30f3dce7",
+          "src_3b592c11d2f79e200c1ed91abfdd7e45",
+          "src_c1a2b653a60d0082dfd7d5b6fe534497",
+          "src_2a1909d7281f9016c1c5f8707f1fda40"
+        ],
+        "global_strategy": "compact_full_original_sources_and_inventory",
+        "all_relationships_exhaustively_checked": false,
+        "skipped_or_unsupported": [],
+        "invalid_evidence_references": 0,
+        "accepted_findings": 1,
+        "rejected_findings": 0,
+        "partial_reasons": []
+      },
+      "executed_nodes": [
+        "initialize",
+        "prepare",
+        "extraction",
+        "individual",
+        "global",
+        "business_analyst",
+        "logic_consistency",
+        "quality_assurance",
+        "technical_architecture",
+        "requirements_standards",
+        "challenger",
+        "coordinator",
+        "finalize",
+        "persist"
+      ],
+      "completed_roles": [
+        "requirement_extraction",
+        "business_analyst",
+        "logic_consistency",
+        "quality_assurance",
+        "technical_architecture",
+        "requirements_standards",
+        "challenger",
+        "coordinator"
+      ],
+      "blocked_roles": [],
+      "prepared_source_ids": [
+        "src_cf4c1c596fc430a98275123c30f3dce7",
+        "src_3b592c11d2f79e200c1ed91abfdd7e45",
+        "src_c1a2b653a60d0082dfd7d5b6fe534497",
+        "src_2a1909d7281f9016c1c5f8707f1fda40"
+      ],
+      "independent_model_opinions": 0,
+      "exhaustive_defect_detection": false
+    },
+    "errors": {},
+    "warnings": [],
+    "execution_provenance": [
+      "fixture_replay"
+    ],
+    "events": [
+      {
+        "event_id": "52538e4179e148ffa4b552e18c102d9c",
+        "sequence": 1,
+        "timestamp": "2026-11-25T21:31:46.547446Z",
+        "kind": "node_started",
+        "node": "initialize",
+        "role": null,
+        "summary": "Executing initialize",
+        "inference_ids": []
+      },
+      {
+        "event_id": "6894734f5b854bee855ce5170383a06f",
+        "sequence": 2,
+        "timestamp": "2026-11-25T21:31:46.571414Z",
+        "kind": "investigation_started",
+        "node": "initialize",
+        "role": null,
+        "summary": "Invoking real LangGraph workflow; no artificial progress.",
+        "inference_ids": []
+      },
+      {
+        "event_id": "7bb2d974eec34d4696909cb3601e65bc",
+        "sequence": 3,
+        "timestamp": "2026-11-25T21:31:46.571414Z",
+        "kind": "node_completed",
+        "node": "initialize",
+        "role": null,
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "2b6a5d2f072646cbb8277f4897b17a76",
+        "sequence": 4,
+        "timestamp": "2026-11-25T21:31:46.608551Z",
+        "kind": "node_started",
+        "node": "prepare",
+        "role": null,
+        "summary": "Executing prepare",
+        "inference_ids": []
+      },
+      {
+        "event_id": "c7f0722ba82d4dd89a33b8341b2d2314",
+        "sequence": 5,
+        "timestamp": "2026-11-25T21:31:46.625108Z",
+        "kind": "route_selected",
+        "node": "prepare",
+        "role": null,
+        "summary": "Document ready; semantic extraction eligible.",
+        "inference_ids": []
+      },
+      {
+        "event_id": "1887edfdbcbe4646adfe797bd5136c91",
+        "sequence": 6,
+        "timestamp": "2026-11-25T21:31:46.625108Z",
+        "kind": "route_selected",
+        "node": "prepare",
+        "role": null,
+        "summary": "Conditional edge selected: ready",
+        "inference_ids": []
+      },
+      {
+        "event_id": "c0d0af28588b477ca66db91125b9e3b4",
+        "sequence": 7,
+        "timestamp": "2026-11-25T21:31:46.625108Z",
+        "kind": "node_completed",
+        "node": "prepare",
+        "role": null,
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "c57cf8d7c6e14f0fb9255e3a77809afc",
+        "sequence": 8,
+        "timestamp": "2026-11-25T21:31:46.662028Z",
+        "kind": "agent_started",
+        "node": "extraction",
+        "role": "requirement_extraction",
+        "summary": "Executing extraction",
+        "inference_ids": []
+      },
+      {
+        "event_id": "bd4d8ccf47034acebfa1bfc4ac737a76",
+        "sequence": 9,
+        "timestamp": "2026-11-25T21:31:46.679132Z",
+        "kind": "shared_inference_started",
+        "node": "extraction",
+        "role": null,
+        "summary": "Resolving shared phase through checkpoints/cache, fixture or authorized provider.",
+        "inference_ids": []
+      },
+      {
+        "event_id": "d32715d4248a4f978341b340202131f9",
+        "sequence": 10,
+        "timestamp": "2026-11-25T21:31:46.744416Z",
+        "kind": "shared_inference_completed",
+        "node": "extraction",
+        "role": null,
+        "summary": "fixture_replay: success",
+        "inference_ids": [
+          "b6d9eddd64f5dd0187c995297efe29eab8c7160571fe7e060d92eb6aa200d60b"
+        ]
+      },
+      {
+        "event_id": "daf6495e4a8a4f2ab350adb5aeaac46e",
+        "sequence": 11,
+        "timestamp": "2026-11-25T21:31:46.747780Z",
+        "kind": "route_selected",
+        "node": "extraction",
+        "role": null,
+        "summary": "Validated phase; dependent work eligible.",
+        "inference_ids": []
+      },
+      {
+        "event_id": "8ceb7f24f59a4243a8a891ee94490dac",
+        "sequence": 12,
+        "timestamp": "2026-11-25T21:31:46.747780Z",
+        "kind": "route_selected",
+        "node": "extraction",
+        "role": null,
+        "summary": "Conditional edge selected: ready",
+        "inference_ids": []
+      },
+      {
+        "event_id": "316689d731cc4f16a9a7646abd4209aa",
+        "sequence": 13,
+        "timestamp": "2026-11-25T21:31:46.747780Z",
+        "kind": "agent_completed",
+        "node": "extraction",
+        "role": "requirement_extraction",
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "53b4d3c3cd4a4bca8af1359feb451833",
+        "sequence": 14,
+        "timestamp": "2026-11-25T21:31:46.784630Z",
+        "kind": "node_started",
+        "node": "individual",
+        "role": null,
+        "summary": "Executing individual",
+        "inference_ids": []
+      },
+      {
+        "event_id": "918003c8092343488a8328f60569ebd7",
+        "sequence": 15,
+        "timestamp": "2026-11-25T21:31:46.809683Z",
+        "kind": "shared_inference_started",
+        "node": "individual",
+        "role": null,
+        "summary": "Resolving shared phase through checkpoints/cache, fixture or authorized provider.",
+        "inference_ids": []
+      },
+      {
+        "event_id": "488ae684b67945fd86a27951c2b02def",
+        "sequence": 16,
+        "timestamp": "2026-11-25T21:31:46.874449Z",
+        "kind": "shared_inference_completed",
+        "node": "individual",
+        "role": null,
+        "summary": "fixture_replay: success",
+        "inference_ids": [
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ]
+      },
+      {
+        "event_id": "8fc32636228c49c091ffd483cdd93998",
+        "sequence": 17,
+        "timestamp": "2026-11-25T21:31:46.874449Z",
+        "kind": "route_selected",
+        "node": "individual",
+        "role": null,
+        "summary": "Validated phase; dependent work eligible.",
+        "inference_ids": []
+      },
+      {
+        "event_id": "6e7c19fb16b9404d9ab396ae3f9aab31",
+        "sequence": 18,
+        "timestamp": "2026-11-25T21:31:46.876973Z",
+        "kind": "route_selected",
+        "node": "individual",
+        "role": null,
+        "summary": "Conditional edge selected: ready",
+        "inference_ids": []
+      },
+      {
+        "event_id": "77a1c2d046d04d5aa9e2cd4ac25e02d1",
+        "sequence": 19,
+        "timestamp": "2026-11-25T21:31:46.876973Z",
+        "kind": "node_completed",
+        "node": "individual",
+        "role": null,
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "1e03cb7043754049b8d923de8e56d266",
+        "sequence": 20,
+        "timestamp": "2026-11-25T21:31:46.910352Z",
+        "kind": "node_started",
+        "node": "global",
+        "role": null,
+        "summary": "Executing global",
+        "inference_ids": []
+      },
+      {
+        "event_id": "9e44e364d5c24b43bc8f78fce027ab0d",
+        "sequence": 21,
+        "timestamp": "2026-11-25T21:31:46.927482Z",
+        "kind": "shared_inference_started",
+        "node": "global",
+        "role": null,
+        "summary": "Resolving shared phase through checkpoints/cache, fixture or authorized provider.",
+        "inference_ids": []
+      },
+      {
+        "event_id": "ea27b65cb9414b98aec7b798fae05245",
+        "sequence": 22,
+        "timestamp": "2026-11-25T21:31:46.974423Z",
+        "kind": "shared_inference_completed",
+        "node": "global",
+        "role": null,
+        "summary": "fixture_replay: success",
+        "inference_ids": [
+          "97997750f16ffd321bd11f667c216d7f4758ad995085aee6c483e9d3c196b8a4"
+        ]
+      },
+      {
+        "event_id": "af476cc537734a7cb960078df8de5a1e",
+        "sequence": 23,
+        "timestamp": "2026-11-25T21:31:46.974423Z",
+        "kind": "route_selected",
+        "node": "global",
+        "role": null,
+        "summary": "Validated phase; dependent work eligible.",
+        "inference_ids": []
+      },
+      {
+        "event_id": "4cb11b76d2054ab493410bd5cb8e717b",
+        "sequence": 24,
+        "timestamp": "2026-11-25T21:31:46.974423Z",
+        "kind": "node_completed",
+        "node": "global",
+        "role": null,
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "c726f448ad2b4c4bb7776acc5f5add3c",
+        "sequence": 25,
+        "timestamp": "2026-11-25T21:31:47.006914Z",
+        "kind": "agent_started",
+        "node": "business_analyst",
+        "role": "business_analyst",
+        "summary": "Executing business_analyst",
+        "inference_ids": []
+      },
+      {
+        "event_id": "e80770a214e040b8ac2551a6574ea655",
+        "sequence": 26,
+        "timestamp": "2026-11-25T21:31:47.023490Z",
+        "kind": "agent_completed",
+        "node": "business_analyst",
+        "role": "business_analyst",
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "5e2bc1c674ad46c190ea7b7c0d14cade",
+        "sequence": 27,
+        "timestamp": "2026-11-25T21:31:47.064586Z",
+        "kind": "agent_started",
+        "node": "logic_consistency",
+        "role": "logic_consistency",
+        "summary": "Executing logic_consistency",
+        "inference_ids": []
+      },
+      {
+        "event_id": "d8723aa9b566415294037a96fc516d84",
+        "sequence": 28,
+        "timestamp": "2026-11-25T21:31:47.083826Z",
+        "kind": "agent_completed",
+        "node": "logic_consistency",
+        "role": "logic_consistency",
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "ded6d5c874284096835b7b50211769a9",
+        "sequence": 29,
+        "timestamp": "2026-11-25T21:31:47.115815Z",
+        "kind": "agent_started",
+        "node": "quality_assurance",
+        "role": "quality_assurance",
+        "summary": "Executing quality_assurance",
+        "inference_ids": []
+      },
+      {
+        "event_id": "830c5e67f875419790849e0bd4f9c295",
+        "sequence": 30,
+        "timestamp": "2026-11-25T21:31:47.140148Z",
+        "kind": "agent_completed",
+        "node": "quality_assurance",
+        "role": "quality_assurance",
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "a7b9f89c9b5c4a2a86e4cab046de6040",
+        "sequence": 31,
+        "timestamp": "2026-11-25T21:31:47.181873Z",
+        "kind": "agent_started",
+        "node": "technical_architecture",
+        "role": "technical_architecture",
+        "summary": "Executing technical_architecture",
+        "inference_ids": []
+      },
+      {
+        "event_id": "c5c698bef9b844ee9d026d8aabbb4a07",
+        "sequence": 32,
+        "timestamp": "2026-11-25T21:31:47.200423Z",
+        "kind": "agent_completed",
+        "node": "technical_architecture",
+        "role": "technical_architecture",
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "7acceb00c62b4ba08fc300187acb6b47",
+        "sequence": 33,
+        "timestamp": "2026-11-25T21:31:47.242262Z",
+        "kind": "agent_started",
+        "node": "requirements_standards",
+        "role": "requirements_standards",
+        "summary": "Executing requirements_standards",
+        "inference_ids": []
+      },
+      {
+        "event_id": "125d9679b96540c9b4ba03ad622c78f5",
+        "sequence": 34,
+        "timestamp": "2026-11-25T21:31:47.264710Z",
+        "kind": "agent_completed",
+        "node": "requirements_standards",
+        "role": "requirements_standards",
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "025e06a134f44ebb902fbc61ab1ce2ca",
+        "sequence": 35,
+        "timestamp": "2026-11-25T21:31:47.309970Z",
+        "kind": "agent_started",
+        "node": "challenger",
+        "role": "challenger",
+        "summary": "Executing challenger",
+        "inference_ids": []
+      },
+      {
+        "event_id": "da33d1ec0b584779be4aa7674d5f7f60",
+        "sequence": 36,
+        "timestamp": "2026-11-25T21:31:47.339159Z",
+        "kind": "finding_accepted",
+        "node": "challenger",
+        "role": "challenger",
+        "summary": "Source-grounded potential finding; semantics unverified.",
+        "inference_ids": [
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ]
+      },
+      {
+        "event_id": "b112e106317b48c4a064498d6ac79363",
+        "sequence": 37,
+        "timestamp": "2026-11-25T21:31:47.339159Z",
+        "kind": "finding_accepted",
+        "node": "challenger",
+        "role": "challenger",
+        "summary": "Source-grounded potential finding; semantics unverified.",
+        "inference_ids": [
+          "fd97cf8ae86acf64f6c3f9d929a272b9dc053609c16d51ce2f860a0e67e1afac"
+        ]
+      },
+      {
+        "event_id": "006e0b7f17a9437792a86980ad227262",
+        "sequence": 38,
+        "timestamp": "2026-11-25T21:31:47.339159Z",
+        "kind": "agent_completed",
+        "node": "challenger",
+        "role": "challenger",
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "3ad29a7ae34046a3b55ac87889ece38f",
+        "sequence": 39,
+        "timestamp": "2026-11-25T21:31:47.393784Z",
+        "kind": "agent_started",
+        "node": "coordinator",
+        "role": "coordinator",
+        "summary": "Executing coordinator",
+        "inference_ids": []
+      },
+      {
+        "event_id": "4a45c27744c04991b47121ad9bb5a96b",
+        "sequence": 40,
+        "timestamp": "2026-11-25T21:31:47.416552Z",
+        "kind": "finding_deduplicated",
+        "node": "coordinator",
+        "role": "coordinator",
+        "summary": "Conservatively merged identical finding; role/request provenance retained.",
+        "inference_ids": []
+      },
+      {
+        "event_id": "3b99e29337334a80b292d096d4f2aa7f",
+        "sequence": 41,
+        "timestamp": "2026-11-25T21:31:47.416552Z",
+        "kind": "agent_completed",
+        "node": "coordinator",
+        "role": "coordinator",
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "adc8a113c5214e459a62bb522c8521ee",
+        "sequence": 42,
+        "timestamp": "2026-11-25T21:31:47.452844Z",
+        "kind": "node_started",
+        "node": "finalize",
+        "role": null,
+        "summary": "Executing finalize",
+        "inference_ids": []
+      },
+      {
+        "event_id": "cb2ef25776ef4481aafdaadaf8b00614",
+        "sequence": 43,
+        "timestamp": "2026-11-25T21:31:47.474514Z",
+        "kind": "investigation_completed",
+        "node": "finalize",
+        "role": null,
+        "summary": "Investigation ended with status completed; no semantic proof claimed.",
+        "inference_ids": []
+      },
+      {
+        "event_id": "d58bbce6ef7f405f823352f1b28ba312",
+        "sequence": 44,
+        "timestamp": "2026-11-25T21:31:47.474514Z",
+        "kind": "node_completed",
+        "node": "finalize",
+        "role": null,
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      },
+      {
+        "event_id": "e91b972a827d436ca0a6c20f973da461",
+        "sequence": 45,
+        "timestamp": "2026-11-25T21:31:47.520666Z",
+        "kind": "node_started",
+        "node": "persist",
+        "role": null,
+        "summary": "Executing persist",
+        "inference_ids": []
+      },
+      {
+        "event_id": "542a54549b294c68ab3dcf97c7eccbd3",
+        "sequence": 46,
+        "timestamp": "2026-11-25T21:31:47.540461Z",
+        "kind": "node_completed",
+        "node": "persist",
+        "role": null,
+        "summary": "Node finished with status completed",
+        "inference_ids": []
+      }
+    ],
+    "started_at": "2026-11-25T21:31:46.423998Z",
+    "updated_at": "2026-11-25T21:31:47.540461Z",
+    "execution_duration_seconds": 1.0395109000019147
+  }
+}

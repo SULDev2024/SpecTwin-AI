@@ -1,0 +1,2912 @@
+{
+  "graph_id": "graph_3c140cc76906e1f81a1b3438e5be1bee",
+  "metadata": {
+    "document_id": "doc_036ed130af91938f817594404212e8a9",
+    "document_fingerprint": "84ea4c7a285e8dc90aa8bf4cf1b36bf748afd1a6f7771309edc5438901d2d0e4",
+    "parser_version": "2.0.0",
+    "mode": "synthetic",
+    "schema_version": "5.0.0",
+    "rules_version": "5.0.0",
+    "graph_version": "67a3ddd92b87254877e0c849ee7d3cc9079eac628b9f9f0e37352d7722887d98",
+    "analysis_id": "analysis_55555555555555555555555555555555",
+    "investigation_id": null,
+    "limitations": [
+      "Source validity does not establish semantic correctness.",
+      "No formal verification; no exhaustive semantic extraction.",
+      "SYNTHETIC hand-authored contract; no Gemini reasoning measured."
+    ],
+    "input_provenance": {
+      "synthetic": true,
+      "rejected": []
+    }
+  },
+  "nodes": [
+    {
+      "node_id": "node_31616722adddd08a7302fc22288bc15b",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "FunctionalRequirement",
+      "label": "REQ-4",
+      "text": "REQ-4: The system shall retain an unrelated display preference.",
+      "original_identifier": "REQ-4",
+      "classification": "functional",
+      "sources": [
+        {
+          "source_id": "src_ccd2858c47f0cef4bcf714dc46012173",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_101176e0e2928402b491db90cf3d9ff2",
+          "start": 0,
+          "end": 63,
+          "quote": "REQ-4: The system shall retain an unrelated display preference.",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 13,
+            "line_end": 13,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {
+        "requirement_id": "synthetic-5",
+        "original_identifier": "REQ-4",
+        "original_source_text": "REQ-4: The system shall retain an unrelated display preference.",
+        "statement": "REQ-4: The system shall retain an unrelated display preference.",
+        "category": "functional",
+        "interpretation": "explicit",
+        "actor": null,
+        "preconditions": [],
+        "expected_behavior": null,
+        "constraints": [],
+        "related_requirement_ids": [],
+        "uncertainty": [],
+        "evidence": [
+          {
+            "citation_method": "model_quote",
+            "cited_source_id": "src_ccd2858c47f0cef4bcf714dc46012173",
+            "reference": {
+              "source_id": "src_ccd2858c47f0cef4bcf714dc46012173",
+              "document_id": "doc_036ed130af91938f817594404212e8a9",
+              "block_id": "blk_101176e0e2928402b491db90cf3d9ff2",
+              "start": 0,
+              "end": 63,
+              "quote": "REQ-4: The system shall retain an unrelated display preference.",
+              "location": {
+                "page": null,
+                "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+                "heading_path": [
+                  "SYNTHETIC semantic graph fixture"
+                ],
+                "line_start": 13,
+                "line_end": 13,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "cell": null,
+                "bbox": null
+              }
+            },
+            "cited_quote": "REQ-4: The system shall retain an unrelated display preference.",
+            "match": "exact",
+            "source_valid": true,
+            "semantic_support": "not_independently_verified"
+          }
+        ],
+        "extraction_method": "fixture_replay"
+      }
+    },
+    {
+      "node_id": "node_4061830070d538229abf2771f11d4199",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "REQ-3: API GET /settings implements REQ-2.\n",
+      "text": "REQ-3: API GET /settings implements REQ-2.\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_d14c017e51e3b2e9c61d57ee3e63bfc4",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_679d8c0d657c2c18282bf6a7c0048326",
+          "start": 0,
+          "end": 43,
+          "quote": "REQ-3: API GET /settings implements REQ-2.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 9,
+            "line_end": 9,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_44ecf4e26acdc6ffed6cd0f7464c532d",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "FunctionalRequirement",
+      "label": "REQ-1",
+      "text": "REQ-1: The system shall retain a selected setting.\n",
+      "original_identifier": "REQ-1",
+      "classification": "functional",
+      "sources": [
+        {
+          "source_id": "src_3ec14c925895973025d3f6731de99d85",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_f3b9c4bd2b19bbcc1f08d57638dcdd08",
+          "start": 0,
+          "end": 51,
+          "quote": "REQ-1: The system shall retain a selected setting.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 3,
+            "line_end": 3,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {
+        "requirement_id": "synthetic-0",
+        "original_identifier": "REQ-1",
+        "original_source_text": "REQ-1: The system shall retain a selected setting.\n",
+        "statement": "REQ-1: The system shall retain a selected setting.\n",
+        "category": "functional",
+        "interpretation": "explicit",
+        "actor": null,
+        "preconditions": [],
+        "expected_behavior": null,
+        "constraints": [],
+        "related_requirement_ids": [],
+        "uncertainty": [],
+        "evidence": [
+          {
+            "citation_method": "model_quote",
+            "cited_source_id": "src_3ec14c925895973025d3f6731de99d85",
+            "reference": {
+              "source_id": "src_3ec14c925895973025d3f6731de99d85",
+              "document_id": "doc_036ed130af91938f817594404212e8a9",
+              "block_id": "blk_f3b9c4bd2b19bbcc1f08d57638dcdd08",
+              "start": 0,
+              "end": 51,
+              "quote": "REQ-1: The system shall retain a selected setting.\n",
+              "location": {
+                "page": null,
+                "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+                "heading_path": [
+                  "SYNTHETIC semantic graph fixture"
+                ],
+                "line_start": 3,
+                "line_end": 3,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "cell": null,
+                "bbox": null
+              }
+            },
+            "cited_quote": "REQ-1: The system shall retain a selected setting.\n",
+            "match": "exact",
+            "source_valid": true,
+            "semantic_support": "not_independently_verified"
+          }
+        ],
+        "extraction_method": "fixture_replay"
+      }
+    },
+    {
+      "node_id": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Section",
+      "label": "SYNTHETIC semantic graph fixture",
+      "text": "",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_9903bbc0d1ad79457af32897f6f5058e",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_5350ae59e2a990212e6b09185d475122",
+          "start": 0,
+          "end": 35,
+          "quote": "# SYNTHETIC semantic graph fixture\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 1,
+            "line_end": 1,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_5df62db269d877f55bb0c370ed2682bd",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "# SYNTHETIC semantic graph fixture\n",
+      "text": "# SYNTHETIC semantic graph fixture\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_9903bbc0d1ad79457af32897f6f5058e",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_5350ae59e2a990212e6b09185d475122",
+          "start": 0,
+          "end": 35,
+          "quote": "# SYNTHETIC semantic graph fixture\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 1,
+            "line_end": 1,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_5f6d2d1c824df8f26899fcc62cf905bb",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "REQ-1: The system shall retain a selected setting.\n",
+      "text": "REQ-1: The system shall retain a selected setting.\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_3ec14c925895973025d3f6731de99d85",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_f3b9c4bd2b19bbcc1f08d57638dcdd08",
+          "start": 0,
+          "end": 51,
+          "quote": "REQ-1: The system shall retain a selected setting.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 3,
+            "line_end": 3,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_61db1ad19b38f8cbbdd599d1c99af573",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "\n",
+      "text": "\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_661f60e2089ad52b75cb6b69c7a4ca84",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_e53fa2803426e10af0eee8f7d8888d88",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 2,
+            "line_end": 2,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_7c29df70f35e81ca8fe5a7d3ae232868",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "\n",
+      "text": "\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_dd25314648b3a970d60d3edc0d3a3695",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_24e0431322a06c12f2c1622fc795f964",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 4,
+            "line_end": 4,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_81da79447a61422b4bfb6f874c1515fc",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "AcceptanceCriterion",
+      "label": "AC-1",
+      "text": "AC-1: tests REQ-2; the retained setting is returned.\n",
+      "original_identifier": "AC-1",
+      "classification": "acceptance_criterion",
+      "sources": [
+        {
+          "source_id": "src_5f10f56f937624762aef2e34972a1991",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_3870d549738a7a7db697609ae87c7a3a",
+          "start": 0,
+          "end": 53,
+          "quote": "AC-1: tests REQ-2; the retained setting is returned.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 7,
+            "line_end": 7,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {
+        "requirement_id": "synthetic-2",
+        "original_identifier": "AC-1",
+        "original_source_text": "AC-1: tests REQ-2; the retained setting is returned.\n",
+        "statement": "AC-1: tests REQ-2; the retained setting is returned.\n",
+        "category": "acceptance_criterion",
+        "interpretation": "explicit",
+        "actor": null,
+        "preconditions": [],
+        "expected_behavior": null,
+        "constraints": [],
+        "related_requirement_ids": [],
+        "uncertainty": [],
+        "evidence": [
+          {
+            "citation_method": "model_quote",
+            "cited_source_id": "src_5f10f56f937624762aef2e34972a1991",
+            "reference": {
+              "source_id": "src_5f10f56f937624762aef2e34972a1991",
+              "document_id": "doc_036ed130af91938f817594404212e8a9",
+              "block_id": "blk_3870d549738a7a7db697609ae87c7a3a",
+              "start": 0,
+              "end": 53,
+              "quote": "AC-1: tests REQ-2; the retained setting is returned.\n",
+              "location": {
+                "page": null,
+                "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+                "heading_path": [
+                  "SYNTHETIC semantic graph fixture"
+                ],
+                "line_start": 7,
+                "line_end": 7,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "cell": null,
+                "bbox": null
+              }
+            },
+            "cited_quote": "AC-1: tests REQ-2; the retained setting is returned.\n",
+            "match": "exact",
+            "source_valid": true,
+            "semantic_support": "not_independently_verified"
+          }
+        ],
+        "extraction_method": "fixture_replay"
+      }
+    },
+    {
+      "node_id": "node_87803906512fc16a52c0662e024f07c4",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "\n",
+      "text": "\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_0a5729649072bc0db7d600b956ec4faf",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_53c5ca62d40bfe9de426f2cf4a95da32",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 6,
+            "line_end": 6,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_89559d27de499d089b64703110cdba40",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "\n",
+      "text": "\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_21669938aeb0bb2029a6dbcaa4d71c87",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_1320ce7d9720a98dca24df4827974a80",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 12,
+            "line_end": 12,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_8a66433fe0f98365360c6146cdfc56a3",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "BR-1: The retention business rule constrains REQ-2.\n",
+      "text": "BR-1: The retention business rule constrains REQ-2.\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_dcb222219624202773f81054e99dbe11",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_d67bec7460dbfc374e4b2eba8d0eb146",
+          "start": 0,
+          "end": 52,
+          "quote": "BR-1: The retention business rule constrains REQ-2.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 11,
+            "line_end": 11,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_8a76026ca31e73bee878f251ca2d6e27",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "REQ-4: The system shall retain an unrelated display preference.",
+      "text": "REQ-4: The system shall retain an unrelated display preference.",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_ccd2858c47f0cef4bcf714dc46012173",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_101176e0e2928402b491db90cf3d9ff2",
+          "start": 0,
+          "end": 63,
+          "quote": "REQ-4: The system shall retain an unrelated display preference.",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 13,
+            "line_end": 13,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_900d5930a7db675340573c5b08f2a24f",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "FunctionalRequirement",
+      "label": "REQ-2",
+      "text": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+      "original_identifier": "REQ-2",
+      "classification": "functional",
+      "sources": [
+        {
+          "source_id": "src_be94cf2231c7bafdac7c8e5a8343c55c",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_d7ebe7f9262aa0a349dfa8d2eeebe91d",
+          "start": 0,
+          "end": 60,
+          "quote": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 5,
+            "line_end": 5,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {
+        "requirement_id": "synthetic-1",
+        "original_identifier": "REQ-2",
+        "original_source_text": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+        "statement": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+        "category": "functional",
+        "interpretation": "explicit",
+        "actor": null,
+        "preconditions": [],
+        "expected_behavior": null,
+        "constraints": [],
+        "related_requirement_ids": [],
+        "uncertainty": [],
+        "evidence": [
+          {
+            "citation_method": "model_quote",
+            "cited_source_id": "src_be94cf2231c7bafdac7c8e5a8343c55c",
+            "reference": {
+              "source_id": "src_be94cf2231c7bafdac7c8e5a8343c55c",
+              "document_id": "doc_036ed130af91938f817594404212e8a9",
+              "block_id": "blk_d7ebe7f9262aa0a349dfa8d2eeebe91d",
+              "start": 0,
+              "end": 60,
+              "quote": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+              "location": {
+                "page": null,
+                "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+                "heading_path": [
+                  "SYNTHETIC semantic graph fixture"
+                ],
+                "line_start": 5,
+                "line_end": 5,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "cell": null,
+                "bbox": null
+              }
+            },
+            "cited_quote": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+            "match": "exact",
+            "source_valid": true,
+            "semantic_support": "not_independently_verified"
+          }
+        ],
+        "extraction_method": "fixture_replay"
+      }
+    },
+    {
+      "node_id": "node_99ff95815d4507194973b8023589846c",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+      "text": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_be94cf2231c7bafdac7c8e5a8343c55c",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_d7ebe7f9262aa0a349dfa8d2eeebe91d",
+          "start": 0,
+          "end": 60,
+          "quote": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 5,
+            "line_end": 5,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_9c3ecd27dc5419de9512c4d19ea1bd8c",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "AC-1: tests REQ-2; the retained setting is returned.\n",
+      "text": "AC-1: tests REQ-2; the retained setting is returned.\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_5f10f56f937624762aef2e34972a1991",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_3870d549738a7a7db697609ae87c7a3a",
+          "start": 0,
+          "end": 53,
+          "quote": "AC-1: tests REQ-2; the retained setting is returned.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 7,
+            "line_end": 7,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_acb8045d2461086cc1ee93fa68c1b82f",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "APIContract",
+      "label": "REQ-3",
+      "text": "REQ-3: API GET /settings implements REQ-2.\n",
+      "original_identifier": "REQ-3",
+      "classification": "api",
+      "sources": [
+        {
+          "source_id": "src_d14c017e51e3b2e9c61d57ee3e63bfc4",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_679d8c0d657c2c18282bf6a7c0048326",
+          "start": 0,
+          "end": 43,
+          "quote": "REQ-3: API GET /settings implements REQ-2.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 9,
+            "line_end": 9,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {
+        "requirement_id": "synthetic-3",
+        "original_identifier": "REQ-3",
+        "original_source_text": "REQ-3: API GET /settings implements REQ-2.\n",
+        "statement": "REQ-3: API GET /settings implements REQ-2.\n",
+        "category": "api",
+        "interpretation": "explicit",
+        "actor": null,
+        "preconditions": [],
+        "expected_behavior": null,
+        "constraints": [],
+        "related_requirement_ids": [],
+        "uncertainty": [],
+        "evidence": [
+          {
+            "citation_method": "model_quote",
+            "cited_source_id": "src_d14c017e51e3b2e9c61d57ee3e63bfc4",
+            "reference": {
+              "source_id": "src_d14c017e51e3b2e9c61d57ee3e63bfc4",
+              "document_id": "doc_036ed130af91938f817594404212e8a9",
+              "block_id": "blk_679d8c0d657c2c18282bf6a7c0048326",
+              "start": 0,
+              "end": 43,
+              "quote": "REQ-3: API GET /settings implements REQ-2.\n",
+              "location": {
+                "page": null,
+                "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+                "heading_path": [
+                  "SYNTHETIC semantic graph fixture"
+                ],
+                "line_start": 9,
+                "line_end": 9,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "cell": null,
+                "bbox": null
+              }
+            },
+            "cited_quote": "REQ-3: API GET /settings implements REQ-2.\n",
+            "match": "exact",
+            "source_valid": true,
+            "semantic_support": "not_independently_verified"
+          }
+        ],
+        "extraction_method": "fixture_replay"
+      }
+    },
+    {
+      "node_id": "node_ba5c557784829cf1fef50baa620c791c",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "\n",
+      "text": "\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_8b7af45fe9cb16ec261ead589f123fee",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_aff37240514282b6436b63c9224acf41",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 8,
+            "line_end": 8,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_da4269cafdd56412a6ed3e96a811fec4",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Evidence",
+      "label": "\n",
+      "text": "\n",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [
+        {
+          "source_id": "src_e46a7842dcc75329c3a9442ed63404f9",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_a77b630bcb0cc4578b283dd2ca6a894a",
+          "start": 0,
+          "end": 1,
+          "quote": "\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 10,
+            "line_end": 10,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    },
+    {
+      "node_id": "node_e3cf4828b8a359b9b5679f2f7417b321",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "BusinessRule",
+      "label": "BR-1",
+      "text": "BR-1: The retention business rule constrains REQ-2.\n",
+      "original_identifier": "BR-1",
+      "classification": "business_rule",
+      "sources": [
+        {
+          "source_id": "src_dcb222219624202773f81054e99dbe11",
+          "document_id": "doc_036ed130af91938f817594404212e8a9",
+          "block_id": "blk_d67bec7460dbfc374e4b2eba8d0eb146",
+          "start": 0,
+          "end": 52,
+          "quote": "BR-1: The retention business rule constrains REQ-2.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+            "heading_path": [
+              "SYNTHETIC semantic graph fixture"
+            ],
+            "line_start": 11,
+            "line_end": 11,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {
+        "requirement_id": "synthetic-4",
+        "original_identifier": "BR-1",
+        "original_source_text": "BR-1: The retention business rule constrains REQ-2.\n",
+        "statement": "BR-1: The retention business rule constrains REQ-2.\n",
+        "category": "business_rule",
+        "interpretation": "explicit",
+        "actor": null,
+        "preconditions": [],
+        "expected_behavior": null,
+        "constraints": [],
+        "related_requirement_ids": [],
+        "uncertainty": [],
+        "evidence": [
+          {
+            "citation_method": "model_quote",
+            "cited_source_id": "src_dcb222219624202773f81054e99dbe11",
+            "reference": {
+              "source_id": "src_dcb222219624202773f81054e99dbe11",
+              "document_id": "doc_036ed130af91938f817594404212e8a9",
+              "block_id": "blk_d67bec7460dbfc374e4b2eba8d0eb146",
+              "start": 0,
+              "end": 52,
+              "quote": "BR-1: The retention business rule constrains REQ-2.\n",
+              "location": {
+                "page": null,
+                "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+                "heading_path": [
+                  "SYNTHETIC semantic graph fixture"
+                ],
+                "line_start": 11,
+                "line_end": 11,
+                "paragraph": null,
+                "table": null,
+                "row": null,
+                "cell": null,
+                "bbox": null
+              }
+            },
+            "cited_quote": "BR-1: The retention business rule constrains REQ-2.\n",
+            "match": "exact",
+            "source_valid": true,
+            "semantic_support": "not_independently_verified"
+          }
+        ],
+        "extraction_method": "fixture_replay"
+      }
+    },
+    {
+      "node_id": "node_ee60f846d1e224d6bc0101c7e1a0b457",
+      "document_id": "doc_036ed130af91938f817594404212e8a9",
+      "type": "Document",
+      "label": "Source document",
+      "text": "",
+      "original_identifier": null,
+      "classification": null,
+      "sources": [],
+      "origin": "synthetic",
+      "validation_status": "source_validated_semantics_unverified",
+      "analysis_id": "analysis_55555555555555555555555555555555",
+      "investigation_id": null,
+      "payload": {}
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge_01bf04d1b6074b12cd85344bc4b16f0d",
+      "source": "node_acb8045d2461086cc1ee93fa68c1b82f",
+      "target": "node_4061830070d538229abf2771f11d4199",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_d14c017e51e3b2e9c61d57ee3e63bfc4",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_679d8c0d657c2c18282bf6a7c0048326",
+            "start": 0,
+            "end": 43,
+            "quote": "REQ-3: API GET /settings implements REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 9,
+              "line_end": 9,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_0560fe589ebbd9a130e007c8e770c1e4",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_99ff95815d4507194973b8023589846c",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_be94cf2231c7bafdac7c8e5a8343c55c",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d7ebe7f9262aa0a349dfa8d2eeebe91d",
+            "start": 0,
+            "end": 60,
+            "quote": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_0c8a20358f096d17a1975c75f6657c99",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_5df62db269d877f55bb0c370ed2682bd",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_9903bbc0d1ad79457af32897f6f5058e",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_5350ae59e2a990212e6b09185d475122",
+            "start": 0,
+            "end": 35,
+            "quote": "# SYNTHETIC semantic graph fixture\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 1,
+              "line_end": 1,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_0e9a93928da623f353b71221d537de85",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_44ecf4e26acdc6ffed6cd0f7464c532d",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Requirement source location",
+        "sources": [
+          {
+            "source_id": "src_3ec14c925895973025d3f6731de99d85",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_f3b9c4bd2b19bbcc1f08d57638dcdd08",
+            "start": 0,
+            "end": 51,
+            "quote": "REQ-1: The system shall retain a selected setting.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_13d4e0d4a3b8929d42480184603f78af",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_7c29df70f35e81ca8fe5a7d3ae232868",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_dd25314648b3a970d60d3edc0d3a3695",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_24e0431322a06c12f2c1622fc795f964",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 4,
+              "line_end": 4,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_191956723d2c26dffd9740d0214cb1bd",
+      "source": "node_e3cf4828b8a359b9b5679f2f7417b321",
+      "target": "node_900d5930a7db675340573c5b08f2a24f",
+      "type": "REFERENCES",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Explicit identifier mention",
+        "sources": [
+          {
+            "source_id": "src_dcb222219624202773f81054e99dbe11",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d67bec7460dbfc374e4b2eba8d0eb146",
+            "start": 0,
+            "end": 52,
+            "quote": "BR-1: The retention business rule constrains REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 11,
+              "line_end": 11,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_2db4661d9895243861c8958c0271493b",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_e3cf4828b8a359b9b5679f2f7417b321",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Requirement source location",
+        "sources": [
+          {
+            "source_id": "src_dcb222219624202773f81054e99dbe11",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d67bec7460dbfc374e4b2eba8d0eb146",
+            "start": 0,
+            "end": 52,
+            "quote": "BR-1: The retention business rule constrains REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 11,
+              "line_end": 11,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_2ddd20ffe69f0c58c7216da9a53373f9",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_9c3ecd27dc5419de9512c4d19ea1bd8c",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_5f10f56f937624762aef2e34972a1991",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_3870d549738a7a7db697609ae87c7a3a",
+            "start": 0,
+            "end": 53,
+            "quote": "AC-1: tests REQ-2; the retained setting is returned.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_30f4139bf910c0b1071c0c4def8b6344",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_4061830070d538229abf2771f11d4199",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_d14c017e51e3b2e9c61d57ee3e63bfc4",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_679d8c0d657c2c18282bf6a7c0048326",
+            "start": 0,
+            "end": 43,
+            "quote": "REQ-3: API GET /settings implements REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 9,
+              "line_end": 9,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_32a4c69b7f7dad7b17e7eac8b29cc1e8",
+      "source": "node_e3cf4828b8a359b9b5679f2f7417b321",
+      "target": "node_8a66433fe0f98365360c6146cdfc56a3",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_dcb222219624202773f81054e99dbe11",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d67bec7460dbfc374e4b2eba8d0eb146",
+            "start": 0,
+            "end": 52,
+            "quote": "BR-1: The retention business rule constrains REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 11,
+              "line_end": 11,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_41b046fb316fe5edf167502c0b68c388",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_61db1ad19b38f8cbbdd599d1c99af573",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_661f60e2089ad52b75cb6b69c7a4ca84",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_e53fa2803426e10af0eee8f7d8888d88",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 2,
+              "line_end": 2,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_47720321344c5006022bce9717fb926a",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_89559d27de499d089b64703110cdba40",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_21669938aeb0bb2029a6dbcaa4d71c87",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_1320ce7d9720a98dca24df4827974a80",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 12,
+              "line_end": 12,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_4fde22c48c839fbf5a0a566ea24f576b",
+      "source": "node_ee60f846d1e224d6bc0101c7e1a0b457",
+      "target": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Recovered section hierarchy",
+        "sources": [
+          {
+            "source_id": "src_9903bbc0d1ad79457af32897f6f5058e",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_5350ae59e2a990212e6b09185d475122",
+            "start": 0,
+            "end": 35,
+            "quote": "# SYNTHETIC semantic graph fixture\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 1,
+              "line_end": 1,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_565ebc27c63fafe3419cce8c3d148ef8",
+      "source": "node_900d5930a7db675340573c5b08f2a24f",
+      "target": "node_44ecf4e26acdc6ffed6cd0f7464c532d",
+      "type": "DEPENDS_ON",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Explicit English 'depends on IDENTIFIER' construction",
+        "sources": [
+          {
+            "source_id": "src_be94cf2231c7bafdac7c8e5a8343c55c",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d7ebe7f9262aa0a349dfa8d2eeebe91d",
+            "start": 0,
+            "end": 60,
+            "quote": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_61f456d730e503bf489b483e1cbcb0e8",
+      "source": "node_900d5930a7db675340573c5b08f2a24f",
+      "target": "node_99ff95815d4507194973b8023589846c",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_be94cf2231c7bafdac7c8e5a8343c55c",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d7ebe7f9262aa0a349dfa8d2eeebe91d",
+            "start": 0,
+            "end": 60,
+            "quote": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_655a9f076239b28e374cd13721f5ec2e",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_89559d27de499d089b64703110cdba40",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_21669938aeb0bb2029a6dbcaa4d71c87",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_1320ce7d9720a98dca24df4827974a80",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 12,
+              "line_end": 12,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_670e4571b1e136d921cbd84c3ed29c6a",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_99ff95815d4507194973b8023589846c",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_be94cf2231c7bafdac7c8e5a8343c55c",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d7ebe7f9262aa0a349dfa8d2eeebe91d",
+            "start": 0,
+            "end": 60,
+            "quote": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_67db7e58ca37089afda95d5224467e83",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_61db1ad19b38f8cbbdd599d1c99af573",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_661f60e2089ad52b75cb6b69c7a4ca84",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_e53fa2803426e10af0eee8f7d8888d88",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 2,
+              "line_end": 2,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_6e6f5451c06bc580541ac1883c5f3025",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_7c29df70f35e81ca8fe5a7d3ae232868",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_dd25314648b3a970d60d3edc0d3a3695",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_24e0431322a06c12f2c1622fc795f964",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 4,
+              "line_end": 4,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_7874769b1a9fe484d8440a09758b8da3",
+      "source": "node_900d5930a7db675340573c5b08f2a24f",
+      "target": "node_acb8045d2461086cc1ee93fa68c1b82f",
+      "type": "IMPLEMENTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Explicit technical artifact 'implements IDENTIFIER' construction",
+        "sources": [
+          {
+            "source_id": "src_d14c017e51e3b2e9c61d57ee3e63bfc4",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_679d8c0d657c2c18282bf6a7c0048326",
+            "start": 0,
+            "end": 43,
+            "quote": "REQ-3: API GET /settings implements REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 9,
+              "line_end": 9,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_7ade0653b2da7f30a471e3eeb4d91ae3",
+      "source": "node_44ecf4e26acdc6ffed6cd0f7464c532d",
+      "target": "node_5f6d2d1c824df8f26899fcc62cf905bb",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_3ec14c925895973025d3f6731de99d85",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_f3b9c4bd2b19bbcc1f08d57638dcdd08",
+            "start": 0,
+            "end": 51,
+            "quote": "REQ-1: The system shall retain a selected setting.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_7e42ac804dd8e7abfbbc14ac738d4ebf",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_87803906512fc16a52c0662e024f07c4",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_0a5729649072bc0db7d600b956ec4faf",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_53c5ca62d40bfe9de426f2cf4a95da32",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 6,
+              "line_end": 6,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_81cead70b9ec92d0c212b428753f0d25",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_87803906512fc16a52c0662e024f07c4",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_0a5729649072bc0db7d600b956ec4faf",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_53c5ca62d40bfe9de426f2cf4a95da32",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 6,
+              "line_end": 6,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_83fc9892b848b961258a8307a0c84871",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_5f6d2d1c824df8f26899fcc62cf905bb",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_3ec14c925895973025d3f6731de99d85",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_f3b9c4bd2b19bbcc1f08d57638dcdd08",
+            "start": 0,
+            "end": 51,
+            "quote": "REQ-1: The system shall retain a selected setting.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_8b8f7c25e588a8cd1191335a92e9f8d9",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_8a76026ca31e73bee878f251ca2d6e27",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_ccd2858c47f0cef4bcf714dc46012173",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_101176e0e2928402b491db90cf3d9ff2",
+            "start": 0,
+            "end": 63,
+            "quote": "REQ-4: The system shall retain an unrelated display preference.",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 13,
+              "line_end": 13,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_8bf1d0e3c177906e1545c344c90796a6",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_8a76026ca31e73bee878f251ca2d6e27",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_ccd2858c47f0cef4bcf714dc46012173",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_101176e0e2928402b491db90cf3d9ff2",
+            "start": 0,
+            "end": 63,
+            "quote": "REQ-4: The system shall retain an unrelated display preference.",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 13,
+              "line_end": 13,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_8ec45981da5e66dbfb2dea941aa7b702",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_9c3ecd27dc5419de9512c4d19ea1bd8c",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_5f10f56f937624762aef2e34972a1991",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_3870d549738a7a7db697609ae87c7a3a",
+            "start": 0,
+            "end": 53,
+            "quote": "AC-1: tests REQ-2; the retained setting is returned.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_8f78efd9b2097d5be14e56a92cf192da",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_5df62db269d877f55bb0c370ed2682bd",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_9903bbc0d1ad79457af32897f6f5058e",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_5350ae59e2a990212e6b09185d475122",
+            "start": 0,
+            "end": 35,
+            "quote": "# SYNTHETIC semantic graph fixture\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 1,
+              "line_end": 1,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_96cf75b43fe46e5b7a2b6c341399df94",
+      "source": "node_acb8045d2461086cc1ee93fa68c1b82f",
+      "target": "node_900d5930a7db675340573c5b08f2a24f",
+      "type": "REFERENCES",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Explicit identifier mention",
+        "sources": [
+          {
+            "source_id": "src_d14c017e51e3b2e9c61d57ee3e63bfc4",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_679d8c0d657c2c18282bf6a7c0048326",
+            "start": 0,
+            "end": 43,
+            "quote": "REQ-3: API GET /settings implements REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 9,
+              "line_end": 9,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_a0449ce780384b76261ca70abaae5ba4",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_8a66433fe0f98365360c6146cdfc56a3",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_dcb222219624202773f81054e99dbe11",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d67bec7460dbfc374e4b2eba8d0eb146",
+            "start": 0,
+            "end": 52,
+            "quote": "BR-1: The retention business rule constrains REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 11,
+              "line_end": 11,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_ab8e90275b6cae893f4acae9e99fdda0",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_acb8045d2461086cc1ee93fa68c1b82f",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Requirement source location",
+        "sources": [
+          {
+            "source_id": "src_d14c017e51e3b2e9c61d57ee3e63bfc4",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_679d8c0d657c2c18282bf6a7c0048326",
+            "start": 0,
+            "end": 43,
+            "quote": "REQ-3: API GET /settings implements REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 9,
+              "line_end": 9,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_b057b1ea93b3fb0ccc8279dec647d110",
+      "source": "node_e3cf4828b8a359b9b5679f2f7417b321",
+      "target": "node_900d5930a7db675340573c5b08f2a24f",
+      "type": "CONSTRAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Explicit business rule 'constrains IDENTIFIER' construction",
+        "sources": [
+          {
+            "source_id": "src_dcb222219624202773f81054e99dbe11",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d67bec7460dbfc374e4b2eba8d0eb146",
+            "start": 0,
+            "end": 52,
+            "quote": "BR-1: The retention business rule constrains REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 11,
+              "line_end": 11,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_b99d4ceb987eb161126a02ed6080b050",
+      "source": "node_900d5930a7db675340573c5b08f2a24f",
+      "target": "node_81da79447a61422b4bfb6f874c1515fc",
+      "type": "TESTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Explicit acceptance criterion 'tests IDENTIFIER' construction",
+        "sources": [
+          {
+            "source_id": "src_5f10f56f937624762aef2e34972a1991",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_3870d549738a7a7db697609ae87c7a3a",
+            "start": 0,
+            "end": 53,
+            "quote": "AC-1: tests REQ-2; the retained setting is returned.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_bd104d797bf3040c2b268d7a910a0e1c",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_900d5930a7db675340573c5b08f2a24f",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Requirement source location",
+        "sources": [
+          {
+            "source_id": "src_be94cf2231c7bafdac7c8e5a8343c55c",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d7ebe7f9262aa0a349dfa8d2eeebe91d",
+            "start": 0,
+            "end": 60,
+            "quote": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_c85bef59d54d261cd7d604709d160d48",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_da4269cafdd56412a6ed3e96a811fec4",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_e46a7842dcc75329c3a9442ed63404f9",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_a77b630bcb0cc4578b283dd2ca6a894a",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 10,
+              "line_end": 10,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_c86cac4aa8af967f055d41294bf45841",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_ba5c557784829cf1fef50baa620c791c",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_8b7af45fe9cb16ec261ead589f123fee",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_aff37240514282b6436b63c9224acf41",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 8,
+              "line_end": 8,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_ca5ceed87bed398c04dd650a6f6f9273",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_5f6d2d1c824df8f26899fcc62cf905bb",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_3ec14c925895973025d3f6731de99d85",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_f3b9c4bd2b19bbcc1f08d57638dcdd08",
+            "start": 0,
+            "end": 51,
+            "quote": "REQ-1: The system shall retain a selected setting.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_cb49f02d9c5b01c4a3467515dfcb9b71",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_da4269cafdd56412a6ed3e96a811fec4",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_e46a7842dcc75329c3a9442ed63404f9",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_a77b630bcb0cc4578b283dd2ca6a894a",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 10,
+              "line_end": 10,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_cf960fc6c04ac002ce01e888afdc1fff",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_81da79447a61422b4bfb6f874c1515fc",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Requirement source location",
+        "sources": [
+          {
+            "source_id": "src_5f10f56f937624762aef2e34972a1991",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_3870d549738a7a7db697609ae87c7a3a",
+            "start": 0,
+            "end": 53,
+            "quote": "AC-1: tests REQ-2; the retained setting is returned.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_d5b7d823d9ccb4f5fdb1f9953e03e38d",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_ba5c557784829cf1fef50baa620c791c",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Source block belongs to recovered section",
+        "sources": [
+          {
+            "source_id": "src_8b7af45fe9cb16ec261ead589f123fee",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_aff37240514282b6436b63c9224acf41",
+            "start": 0,
+            "end": 1,
+            "quote": "\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 8,
+              "line_end": 8,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_dc213f3559792baf96bc0ee3c63eca47",
+      "source": "node_900d5930a7db675340573c5b08f2a24f",
+      "target": "node_44ecf4e26acdc6ffed6cd0f7464c532d",
+      "type": "REFERENCES",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Explicit identifier mention",
+        "sources": [
+          {
+            "source_id": "src_be94cf2231c7bafdac7c8e5a8343c55c",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d7ebe7f9262aa0a349dfa8d2eeebe91d",
+            "start": 0,
+            "end": 60,
+            "quote": "REQ-2: The system shall read the setting; depends on REQ-1.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_e0d058e5ea40736e4d5779c59478ba4d",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_31616722adddd08a7302fc22288bc15b",
+      "type": "CONTAINS",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Requirement source location",
+        "sources": [
+          {
+            "source_id": "src_ccd2858c47f0cef4bcf714dc46012173",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_101176e0e2928402b491db90cf3d9ff2",
+            "start": 0,
+            "end": 63,
+            "quote": "REQ-4: The system shall retain an unrelated display preference.",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 13,
+              "line_end": 13,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_e6625aef5fa395239b3e9838aa0639f2",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_4061830070d538229abf2771f11d4199",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_d14c017e51e3b2e9c61d57ee3e63bfc4",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_679d8c0d657c2c18282bf6a7c0048326",
+            "start": 0,
+            "end": 43,
+            "quote": "REQ-3: API GET /settings implements REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 9,
+              "line_end": 9,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_ec9e048c45d48c61f04cf84cdea1a0b2",
+      "source": "node_81da79447a61422b4bfb6f874c1515fc",
+      "target": "node_9c3ecd27dc5419de9512c4d19ea1bd8c",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_5f10f56f937624762aef2e34972a1991",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_3870d549738a7a7db697609ae87c7a3a",
+            "start": 0,
+            "end": 53,
+            "quote": "AC-1: tests REQ-2; the retained setting is returned.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_edd094cb32696cec696dd9011295c657",
+      "source": "node_31616722adddd08a7302fc22288bc15b",
+      "target": "node_8a76026ca31e73bee878f251ca2d6e27",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_ccd2858c47f0cef4bcf714dc46012173",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_101176e0e2928402b491db90cf3d9ff2",
+            "start": 0,
+            "end": 63,
+            "quote": "REQ-4: The system shall retain an unrelated display preference.",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 13,
+              "line_end": 13,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_f3413136c22d271646555589c3dfb82c",
+      "source": "node_81da79447a61422b4bfb6f874c1515fc",
+      "target": "node_900d5930a7db675340573c5b08f2a24f",
+      "type": "REFERENCES",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Explicit identifier mention",
+        "sources": [
+          {
+            "source_id": "src_5f10f56f937624762aef2e34972a1991",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_3870d549738a7a7db697609ae87c7a3a",
+            "start": 0,
+            "end": 53,
+            "quote": "AC-1: tests REQ-2; the retained setting is returned.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 7,
+              "line_end": 7,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    },
+    {
+      "edge_id": "edge_f8ae284d5ef769c58714c3b216b85cef",
+      "source": "node_49f14f52b641e564124fd38ffd47a5c6",
+      "target": "node_8a66433fe0f98365360c6146cdfc56a3",
+      "type": "SUPPORTED_BY",
+      "verification": "explicit_source_validated",
+      "provenance": {
+        "method": "synthetic",
+        "rationale": "Exact source reference",
+        "sources": [
+          {
+            "source_id": "src_dcb222219624202773f81054e99dbe11",
+            "document_id": "doc_036ed130af91938f817594404212e8a9",
+            "block_id": "blk_d67bec7460dbfc374e4b2eba8d0eb146",
+            "start": 0,
+            "end": 52,
+            "quote": "BR-1: The retention business rule constrains REQ-2.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_59cf709560ed5f4b0d3b0db5de982de6",
+              "heading_path": [
+                "SYNTHETIC semantic graph fixture"
+              ],
+              "line_start": 11,
+              "line_end": 11,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "analysis_id": "analysis_55555555555555555555555555555555",
+        "investigation_id": null,
+        "finding_id": null,
+        "uncertainty": []
+      }
+    }
+  ],
+  "validation": []
+}

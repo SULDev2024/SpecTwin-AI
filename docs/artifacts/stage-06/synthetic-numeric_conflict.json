@@ -1,0 +1,860 @@
+{
+  "verification_id": "verification_e88ea0b4aa55b85d4c8c7bfeaa1a2d76",
+  "input_identity": "formal_input_d92e64e45813ccc19a25addb1a60be83",
+  "created_at": "2026-11-26T08:27:54.923188Z",
+  "request": {
+    "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+    "document_fingerprint": "59b6d454d5d2ccdc39152a770ba154727ca8854ec5bbef94ae5d2c04fb79e64c",
+    "language_version": "6.0.0",
+    "formalization_version": "6.0.0",
+    "graph_id": "graph_fffbf69443c41e71dfda41484a4806cf",
+    "analysis_id": null,
+    "investigation_id": null,
+    "rules": [
+      {
+        "rule_id": "rule_ff376ed9ae15ed1aa270b1076cda069b",
+        "requirement_id": "req_2ab8ba33e73980a6f694c0b25e5994dd",
+        "original_identifier": "REQ-1",
+        "original_statement": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+        "sources": [
+          {
+            "source_id": "src_8eef2c5ce4a6ede8b0e976f8c8319b15",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_9c8a7e216cb1abe42f9edf5f90fdf5d9",
+            "start": 0,
+            "end": 349,
+            "quote": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "variables": [
+          {
+            "name": "x",
+            "type": "integer",
+            "unit": {
+              "kind": "dimensionless",
+              "currency": null,
+              "temporal_basis": null,
+              "timezone": null,
+              "convention": null,
+              "enumeration": null
+            },
+            "domain": {
+              "minimum": null,
+              "maximum": null,
+              "values": [],
+              "assumption": null
+            },
+            "role": "outcome",
+            "description": ""
+          }
+        ],
+        "condition": {
+          "expression": {
+            "op": "const",
+            "args": [],
+            "name": null,
+            "value": true,
+            "value_type": "boolean",
+            "unit": null,
+            "assumption": null
+          }
+        },
+        "consequence": {
+          "expression": {
+            "op": "ge",
+            "args": [
+              {
+                "op": "var",
+                "args": [],
+                "name": "x",
+                "value": null,
+                "value_type": null,
+                "unit": null,
+                "assumption": null
+              },
+              {
+                "op": "const",
+                "args": [],
+                "name": null,
+                "value": 10,
+                "value_type": "integer",
+                "unit": null,
+                "assumption": null
+              }
+            ],
+            "name": null,
+            "value": null,
+            "value_type": null,
+            "unit": null,
+            "assumption": null
+          },
+          "constraint_id": "consequence",
+          "scope": null,
+          "sources": [],
+          "assumptions": []
+        },
+        "scope": {
+          "kind": "global",
+          "customer": null,
+          "card": null,
+          "account": null,
+          "transaction": null,
+          "calendar_period": null,
+          "transaction_type": null,
+          "currency": null,
+          "component": null,
+          "operational_state": null
+        },
+        "modality": "mandatory",
+        "provenance": {
+          "method": "synthetic",
+          "human_reviewed": false,
+          "reviewer": null,
+          "description": "Hand-authored generic SYNTHETIC fixture; not Gemini extraction."
+        },
+        "assumptions": [],
+        "uncertainty": [],
+        "exceptions": [],
+        "precedence": [],
+        "status": "structurally_valid"
+      },
+      {
+        "rule_id": "rule_7e0d0a1bd4d50e396360497a44dc1aba",
+        "requirement_id": "req_505c12ac6afa7a2bf41aeb60024ad351",
+        "original_identifier": "REQ-2",
+        "original_statement": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+        "sources": [
+          {
+            "source_id": "src_d98338f9ef89d410fd927696dd482ced",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_e31db7a3b3cd9d5b557b7b626b0e6c10",
+            "start": 0,
+            "end": 348,
+            "quote": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "variables": [
+          {
+            "name": "x",
+            "type": "integer",
+            "unit": {
+              "kind": "dimensionless",
+              "currency": null,
+              "temporal_basis": null,
+              "timezone": null,
+              "convention": null,
+              "enumeration": null
+            },
+            "domain": {
+              "minimum": null,
+              "maximum": null,
+              "values": [],
+              "assumption": null
+            },
+            "role": "outcome",
+            "description": ""
+          }
+        ],
+        "condition": {
+          "expression": {
+            "op": "const",
+            "args": [],
+            "name": null,
+            "value": true,
+            "value_type": "boolean",
+            "unit": null,
+            "assumption": null
+          }
+        },
+        "consequence": {
+          "expression": {
+            "op": "le",
+            "args": [
+              {
+                "op": "var",
+                "args": [],
+                "name": "x",
+                "value": null,
+                "value_type": null,
+                "unit": null,
+                "assumption": null
+              },
+              {
+                "op": "const",
+                "args": [],
+                "name": null,
+                "value": 5,
+                "value_type": "integer",
+                "unit": null,
+                "assumption": null
+              }
+            ],
+            "name": null,
+            "value": null,
+            "value_type": null,
+            "unit": null,
+            "assumption": null
+          },
+          "constraint_id": "consequence",
+          "scope": null,
+          "sources": [],
+          "assumptions": []
+        },
+        "scope": {
+          "kind": "global",
+          "customer": null,
+          "card": null,
+          "account": null,
+          "transaction": null,
+          "calendar_period": null,
+          "transaction_type": null,
+          "currency": null,
+          "component": null,
+          "operational_state": null
+        },
+        "modality": "mandatory",
+        "provenance": {
+          "method": "synthetic",
+          "human_reviewed": false,
+          "reviewer": null,
+          "description": "Hand-authored generic SYNTHETIC fixture; not Gemini extraction."
+        },
+        "assumptions": [],
+        "uncertainty": [],
+        "exceptions": [],
+        "precedence": [],
+        "status": "structurally_valid"
+      }
+    ],
+    "initial_constraints": [],
+    "candidate_rule_sets": [],
+    "unsupported_requirement_ids": [],
+    "policy": "grounded_candidates",
+    "allow_assumptions": false,
+    "additional_checks": false,
+    "configuration": {
+      "timeout_ms": 1000,
+      "total_timeout_ms": 10000,
+      "resource_limit": 200000,
+      "max_queries": 128,
+      "max_expression_depth": 24,
+      "max_expression_nodes": 10000,
+      "max_variables": 256,
+      "max_rules": 64,
+      "max_constraints": 2048,
+      "minimize_core_checks": 8
+    }
+  },
+  "document_fingerprint": "59b6d454d5d2ccdc39152a770ba154727ca8854ec5bbef94ae5d2c04fb79e64c",
+  "parser_version": "2.0.0",
+  "solver_version": "5.4.1",
+  "solver_status": "unsat",
+  "formal_status": "formally_inconsistent_under_supplied_formalization",
+  "formalization_qualification": "source_grounded_candidate",
+  "rule_statuses": {
+    "rule_ff376ed9ae15ed1aa270b1076cda069b": "source_grounded",
+    "rule_7e0d0a1bd4d50e396360497a44dc1aba": "source_grounded"
+  },
+  "rules": [
+    {
+      "rule_id": "rule_ff376ed9ae15ed1aa270b1076cda069b",
+      "requirement_id": "req_2ab8ba33e73980a6f694c0b25e5994dd",
+      "original_identifier": "REQ-1",
+      "original_statement": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+      "sources": [
+        {
+          "source_id": "src_8eef2c5ce4a6ede8b0e976f8c8319b15",
+          "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+          "block_id": "blk_9c8a7e216cb1abe42f9edf5f90fdf5d9",
+          "start": 0,
+          "end": 349,
+          "quote": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+          "location": {
+            "page": null,
+            "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+            "heading_path": [
+              "SYNTHETIC formal verification"
+            ],
+            "line_start": 3,
+            "line_end": 3,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "variables": [
+        {
+          "name": "x",
+          "type": "integer",
+          "unit": {
+            "kind": "dimensionless",
+            "currency": null,
+            "temporal_basis": null,
+            "timezone": null,
+            "convention": null,
+            "enumeration": null
+          },
+          "domain": {
+            "minimum": null,
+            "maximum": null,
+            "values": [],
+            "assumption": null
+          },
+          "role": "outcome",
+          "description": ""
+        }
+      ],
+      "condition": {
+        "expression": {
+          "op": "const",
+          "args": [],
+          "name": null,
+          "value": true,
+          "value_type": "boolean",
+          "unit": null,
+          "assumption": null
+        }
+      },
+      "consequence": {
+        "expression": {
+          "op": "ge",
+          "args": [
+            {
+              "op": "var",
+              "args": [],
+              "name": "x",
+              "value": null,
+              "value_type": null,
+              "unit": null,
+              "assumption": null
+            },
+            {
+              "op": "const",
+              "args": [],
+              "name": null,
+              "value": 10,
+              "value_type": "integer",
+              "unit": null,
+              "assumption": null
+            }
+          ],
+          "name": null,
+          "value": null,
+          "value_type": null,
+          "unit": null,
+          "assumption": null
+        },
+        "constraint_id": "consequence",
+        "scope": null,
+        "sources": [],
+        "assumptions": []
+      },
+      "scope": {
+        "kind": "global",
+        "customer": null,
+        "card": null,
+        "account": null,
+        "transaction": null,
+        "calendar_period": null,
+        "transaction_type": null,
+        "currency": null,
+        "component": null,
+        "operational_state": null
+      },
+      "modality": "mandatory",
+      "provenance": {
+        "method": "synthetic",
+        "human_reviewed": false,
+        "reviewer": null,
+        "description": "Hand-authored generic SYNTHETIC fixture; not Gemini extraction."
+      },
+      "assumptions": [],
+      "uncertainty": [],
+      "exceptions": [],
+      "precedence": [],
+      "status": "structurally_valid"
+    },
+    {
+      "rule_id": "rule_7e0d0a1bd4d50e396360497a44dc1aba",
+      "requirement_id": "req_505c12ac6afa7a2bf41aeb60024ad351",
+      "original_identifier": "REQ-2",
+      "original_statement": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+      "sources": [
+        {
+          "source_id": "src_d98338f9ef89d410fd927696dd482ced",
+          "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+          "block_id": "blk_e31db7a3b3cd9d5b557b7b626b0e6c10",
+          "start": 0,
+          "end": 348,
+          "quote": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+          "location": {
+            "page": null,
+            "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+            "heading_path": [
+              "SYNTHETIC formal verification"
+            ],
+            "line_start": 5,
+            "line_end": 5,
+            "paragraph": null,
+            "table": null,
+            "row": null,
+            "cell": null,
+            "bbox": null
+          }
+        }
+      ],
+      "variables": [
+        {
+          "name": "x",
+          "type": "integer",
+          "unit": {
+            "kind": "dimensionless",
+            "currency": null,
+            "temporal_basis": null,
+            "timezone": null,
+            "convention": null,
+            "enumeration": null
+          },
+          "domain": {
+            "minimum": null,
+            "maximum": null,
+            "values": [],
+            "assumption": null
+          },
+          "role": "outcome",
+          "description": ""
+        }
+      ],
+      "condition": {
+        "expression": {
+          "op": "const",
+          "args": [],
+          "name": null,
+          "value": true,
+          "value_type": "boolean",
+          "unit": null,
+          "assumption": null
+        }
+      },
+      "consequence": {
+        "expression": {
+          "op": "le",
+          "args": [
+            {
+              "op": "var",
+              "args": [],
+              "name": "x",
+              "value": null,
+              "value_type": null,
+              "unit": null,
+              "assumption": null
+            },
+            {
+              "op": "const",
+              "args": [],
+              "name": null,
+              "value": 5,
+              "value_type": "integer",
+              "unit": null,
+              "assumption": null
+            }
+          ],
+          "name": null,
+          "value": null,
+          "value_type": null,
+          "unit": null,
+          "assumption": null
+        },
+        "constraint_id": "consequence",
+        "scope": null,
+        "sources": [],
+        "assumptions": []
+      },
+      "scope": {
+        "kind": "global",
+        "customer": null,
+        "card": null,
+        "account": null,
+        "transaction": null,
+        "calendar_period": null,
+        "transaction_type": null,
+        "currency": null,
+        "component": null,
+        "operational_state": null
+      },
+      "modality": "mandatory",
+      "provenance": {
+        "method": "synthetic",
+        "human_reviewed": false,
+        "reviewer": null,
+        "description": "Hand-authored generic SYNTHETIC fixture; not Gemini extraction."
+      },
+      "assumptions": [],
+      "uncertainty": [],
+      "exceptions": [],
+      "precedence": [],
+      "status": "structurally_valid"
+    }
+  ],
+  "issues": [],
+  "reason_unknown": null,
+  "core": {
+    "original_tracked_ids": [
+      "rule:rule_7e0d0a1bd4d50e396360497a44dc1aba",
+      "rule:rule_ff376ed9ae15ed1aa270b1076cda069b"
+    ],
+    "tracked_ids": [
+      "rule:rule_7e0d0a1bd4d50e396360497a44dc1aba",
+      "rule:rule_ff376ed9ae15ed1aa270b1076cda069b"
+    ],
+    "rule_ids": [
+      "rule_7e0d0a1bd4d50e396360497a44dc1aba",
+      "rule_ff376ed9ae15ed1aa270b1076cda069b"
+    ],
+    "requirement_ids": [
+      "req_2ab8ba33e73980a6f694c0b25e5994dd",
+      "req_505c12ac6afa7a2bf41aeb60024ad351"
+    ],
+    "domain_constraints": [],
+    "initial_constraints": [],
+    "trigger_constraints": [],
+    "sources": [
+      {
+        "source_id": "src_d98338f9ef89d410fd927696dd482ced",
+        "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+        "block_id": "blk_e31db7a3b3cd9d5b557b7b626b0e6c10",
+        "start": 0,
+        "end": 348,
+        "quote": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+        "location": {
+          "page": null,
+          "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+          "heading_path": [
+            "SYNTHETIC formal verification"
+          ],
+          "line_start": 5,
+          "line_end": 5,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "cell": null,
+          "bbox": null
+        }
+      },
+      {
+        "source_id": "src_8eef2c5ce4a6ede8b0e976f8c8319b15",
+        "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+        "block_id": "blk_9c8a7e216cb1abe42f9edf5f90fdf5d9",
+        "start": 0,
+        "end": 349,
+        "quote": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+        "location": {
+          "page": null,
+          "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+          "heading_path": [
+            "SYNTHETIC formal verification"
+          ],
+          "line_start": 3,
+          "line_end": 3,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "cell": null,
+          "bbox": null
+        }
+      }
+    ],
+    "subset_minimal": true,
+    "minimum_cardinality_claimed": false
+  },
+  "assignment": null,
+  "conflicts": [
+    {
+      "rule_ids": [
+        "rule_7e0d0a1bd4d50e396360497a44dc1aba",
+        "rule_ff376ed9ae15ed1aa270b1076cda069b"
+      ],
+      "triggering_state": {
+        "values": {},
+        "unassigned": [],
+        "applicable_rule_ids": [
+          "rule_ff376ed9ae15ed1aa270b1076cda069b",
+          "rule_7e0d0a1bd4d50e396360497a44dc1aba"
+        ],
+        "assumptions": [],
+        "interpretation": "One modeled state; not correctness of every state or source interpretation."
+      },
+      "reachability_status": "sat",
+      "consequence_status": "unsat",
+      "core": {
+        "original_tracked_ids": [
+          "rule:rule_7e0d0a1bd4d50e396360497a44dc1aba",
+          "rule:rule_ff376ed9ae15ed1aa270b1076cda069b"
+        ],
+        "tracked_ids": [
+          "rule:rule_7e0d0a1bd4d50e396360497a44dc1aba",
+          "rule:rule_ff376ed9ae15ed1aa270b1076cda069b"
+        ],
+        "rule_ids": [
+          "rule_7e0d0a1bd4d50e396360497a44dc1aba",
+          "rule_ff376ed9ae15ed1aa270b1076cda069b"
+        ],
+        "requirement_ids": [
+          "req_2ab8ba33e73980a6f694c0b25e5994dd",
+          "req_505c12ac6afa7a2bf41aeb60024ad351"
+        ],
+        "domain_constraints": [],
+        "initial_constraints": [],
+        "trigger_constraints": [],
+        "sources": [
+          {
+            "source_id": "src_d98338f9ef89d410fd927696dd482ced",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_e31db7a3b3cd9d5b557b7b626b0e6c10",
+            "start": 0,
+            "end": 348,
+            "quote": "REQ-2: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 5,
+              "line_end": 5,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          },
+          {
+            "source_id": "src_8eef2c5ce4a6ede8b0e976f8c8319b15",
+            "document_id": "doc_d36cb9d47935a1c73e7ca11f91c616cb",
+            "block_id": "blk_9c8a7e216cb1abe42f9edf5f90fdf5d9",
+            "start": 0,
+            "end": 349,
+            "quote": "REQ-1: The value x shall be between 0 and 100000 and 200000; limits 5 and 10 apply. Input eligible may be true or false; outcome send may be true or false. A threshold change is an explicit exception and has explicit precedence. KZT monetary values are exact: 0.10, 0.20, 0.30; 30 minor units. Occurrence seconds use UTC unix; event times 0, 5, 10.\n",
+            "location": {
+              "page": null,
+              "section_id": "sec_27f294eb6a27c5e75cddb9a30e84cafa",
+              "heading_path": [
+                "SYNTHETIC formal verification"
+              ],
+              "line_start": 3,
+              "line_end": 3,
+              "paragraph": null,
+              "table": null,
+              "row": null,
+              "cell": null,
+              "bbox": null
+            }
+          }
+        ],
+        "subset_minimal": true,
+        "minimum_cardinality_claimed": false
+      },
+      "scope": {
+        "kind": "global",
+        "customer": null,
+        "card": null,
+        "account": null,
+        "transaction": null,
+        "calendar_period": null,
+        "transaction_type": null,
+        "currency": null,
+        "component": null,
+        "operational_state": null
+      },
+      "qualification": "Incompatible formal consequences at an actual reachable modeled input state; semantic interpretation remains qualified."
+    }
+  ],
+  "checks": [
+    {
+      "operation": "overlap",
+      "rule_ids": [
+        "rule_7e0d0a1bd4d50e396360497a44dc1aba",
+        "rule_ff376ed9ae15ed1aa270b1076cda069b"
+      ],
+      "status": "sat",
+      "interpretation": "overlapping_conditions",
+      "reason_unknown": null
+    },
+    {
+      "operation": "conflict_search",
+      "rule_ids": [
+        "rule_7e0d0a1bd4d50e396360497a44dc1aba",
+        "rule_ff376ed9ae15ed1aa270b1076cda069b"
+      ],
+      "status": "sat",
+      "interpretation": "trigger_found",
+      "reason_unknown": null
+    },
+    {
+      "operation": "overlap",
+      "rule_ids": [
+        "rule_7e0d0a1bd4d50e396360497a44dc1aba"
+      ],
+      "status": "sat",
+      "interpretation": "overlapping_conditions",
+      "reason_unknown": null
+    },
+    {
+      "operation": "conflict_search",
+      "rule_ids": [
+        "rule_7e0d0a1bd4d50e396360497a44dc1aba"
+      ],
+      "status": "unsat",
+      "interpretation": "no_conflict_in_this_set",
+      "reason_unknown": null
+    },
+    {
+      "operation": "overlap",
+      "rule_ids": [
+        "rule_ff376ed9ae15ed1aa270b1076cda069b"
+      ],
+      "status": "sat",
+      "interpretation": "overlapping_conditions",
+      "reason_unknown": null
+    },
+    {
+      "operation": "conflict_search",
+      "rule_ids": [
+        "rule_ff376ed9ae15ed1aa270b1076cda069b"
+      ],
+      "status": "unsat",
+      "interpretation": "no_conflict_in_this_set",
+      "reason_unknown": null
+    },
+    {
+      "operation": "reachability",
+      "rule_ids": [
+        "rule_ff376ed9ae15ed1aa270b1076cda069b"
+      ],
+      "status": "sat",
+      "interpretation": "condition_reachable",
+      "reason_unknown": null
+    },
+    {
+      "operation": "reachability",
+      "rule_ids": [
+        "rule_7e0d0a1bd4d50e396360497a44dc1aba"
+      ],
+      "status": "sat",
+      "interpretation": "condition_reachable",
+      "reason_unknown": null
+    }
+  ],
+  "coverage": {
+    "available_requirement_ids": [
+      "req_2ab8ba33e73980a6f694c0b25e5994dd",
+      "req_505c12ac6afa7a2bf41aeb60024ad351"
+    ],
+    "formalized_requirement_ids": [
+      "req_2ab8ba33e73980a6f694c0b25e5994dd",
+      "req_505c12ac6afa7a2bf41aeb60024ad351"
+    ],
+    "unsupported_requirement_ids": [],
+    "skipped_rule_ids": [],
+    "total_submitted_rules": 2,
+    "executed_rules": 2,
+    "exhaustive_semantic_verification": false,
+    "conflict_search_complete": true
+  },
+  "metrics": {
+    "variable_count": 1,
+    "constraint_count": 2,
+    "compilation_seconds": 0.0064990999999281485,
+    "solver_seconds": 0.006758899999113055,
+    "core_extraction_seconds": 0.008273299999927985,
+    "witness_seconds": 0.014125199999398319,
+    "elapsed_seconds": 0.034538200000497454,
+    "solver_queries": 14,
+    "query_budget_exhausted": false
+  },
+  "overlay": {
+    "overlay_id": "overlay_48436c41fb98d0b5e09bd1d9d33c96c8",
+    "graph_id": "graph_fffbf69443c41e71dfda41484a4806cf",
+    "verification_id": "verification_e88ea0b4aa55b85d4c8c7bfeaa1a2d76",
+    "version": "6.0.0",
+    "associations": [
+      {
+        "node_id": "node_923c2a318c42e465c5419f1179d0032b",
+        "relationship": "FORMAL_MODEL_RESULT_FOR",
+        "rule_ids": [
+          "rule_7e0d0a1bd4d50e396360497a44dc1aba",
+          "rule_ff376ed9ae15ed1aa270b1076cda069b"
+        ],
+        "solver_status": "unsat",
+        "formalization_qualification": "source_grounded_candidate",
+        "qualification": "Incompatible formal consequences at an actual reachable modeled input state; semantic interpretation remains qualified.",
+        "covered_requirement_ids": [
+          "req_505c12ac6afa7a2bf41aeb60024ad351"
+        ],
+        "unformalized_finding_requirement_ids": [],
+        "original_finding_status_preserved": true
+      },
+      {
+        "node_id": "node_de5f4ba06da28b13e775f7d2ea03aaa3",
+        "relationship": "FORMAL_MODEL_RESULT_FOR",
+        "rule_ids": [
+          "rule_7e0d0a1bd4d50e396360497a44dc1aba",
+          "rule_ff376ed9ae15ed1aa270b1076cda069b"
+        ],
+        "solver_status": "unsat",
+        "formalization_qualification": "source_grounded_candidate",
+        "qualification": "Incompatible formal consequences at an actual reachable modeled input state; semantic interpretation remains qualified.",
+        "covered_requirement_ids": [
+          "req_2ab8ba33e73980a6f694c0b25e5994dd"
+        ],
+        "unformalized_finding_requirement_ids": [],
+        "original_finding_status_preserved": true
+      }
+    ],
+    "preserves_original_findings": true,
+    "semantic_correctness": "not_independently_verified"
+  },
+  "assumptions": [],
+  "limitations": [
+    "Solver truth is about the supplied formal model, not natural-language accuracy.",
+    "Unreviewed formalizations remain source-grounded candidates.",
+    "Scopes are compared only when their complete explicit dimensions match.",
+    "Permitted outcomes are not compiled as mandatory outcomes.",
+    "Conflict search is bounded; pairs and supplied/grouped multi-party sets only.",
+    "No arbitrary calendar, temporal logic, simulation or live inference."
+  ],
+  "execution_provenance": "offline_z3",
+  "live_requests": 0
+}

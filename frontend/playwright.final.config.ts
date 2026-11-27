@@ -1,0 +1,2 @@
+﻿import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'./e2e',testMatch:/public-demo\.spec\.ts/,workers:1,retries:0,timeout:120000,expect:{timeout:20000},use:{baseURL:'http://127.0.0.1:5173',channel:'chrome',headless:true,viewport:{width:1440,height:1100},reducedMotion:'reduce',trace:'retain-on-failure'},reporter:[['list'],['json',{outputFile:'../docs/artifacts/public-validation/browser-results.json'}]]});

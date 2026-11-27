@@ -1,0 +1,27 @@
+{
+  "run_id": "c99d2cc07b2e4cab9bb04b89bd9cbe3c",
+  "artifacts": "docs/artifacts/stage-10/runs/c99d2cc07b2e4cab9bb04b89bd9cbe3c",
+  "cases": {
+    "synthetic-full": {
+      "exit_code": 2,
+      "elapsed_seconds": 7.841019999999844,
+      "peak_python_bytes": 7597286,
+      "pdf_pages": 13,
+      "text_out_of_bounds_pages": [],
+      "manifest": "demo/synthetic/report/manifest.json",
+      "file_bytes": {
+        "pdf": 101415,
+        "json": 564688,
+        "html": 88920,
+        "docx": 71166,
+        "md": 45088
+      },
+      "current_provider_attempts": 0,
+      "benchmark_scope": "actual compatible stored artifacts"
+    }
+  },
+  "preserved_files": 946,
+  "changed_files": [],
+  "actual_provider_attempts": 0,
+  "docx_visual_render": "not_available_in_environment"
+}

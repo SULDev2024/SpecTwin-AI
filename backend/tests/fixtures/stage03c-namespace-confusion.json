@@ -1,0 +1,17 @@
+{
+  "qualification": "SYNTHETIC regression: preserves the diagnosed S27/R3 namespace pattern, not a provider response",
+  "finding": {
+    "category": "missing_information",
+    "criterion": "completeness",
+    "requirement_ids": ["R3"],
+    "severity": "medium",
+    "explanation": "Synthetic policy needs clarification.",
+    "impact": "Synthetic behavior is uncertain.",
+    "related_behavior": "Synthetic amount policy.",
+    "evidence": [
+      {"source_id": "S27", "quote": "REQ-1: The amount shall stay below 10.", "match": "exact"},
+      {"source_id": "R3", "quote": "REQ-1: The amount shall stay below 10.", "match": "exact"}
+    ],
+    "recommendation": {"kind": "clarification", "text": "Clarify the synthetic policy."}
+  }
+}

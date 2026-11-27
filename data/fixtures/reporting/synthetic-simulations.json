@@ -1,0 +1,1706 @@
+[
+  {
+    "simulation_id": "simulation_9def8c31b0d5b44a9bf0c46f3e65425b",
+    "scenario": {
+      "scenario_id": "scenario_4844182b11800c3fd759912963f5e49f",
+      "label": "SYNTHETIC conflicting_notifications",
+      "engine_version": "7.0.0",
+      "rule_request": {
+        "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+        "document_fingerprint": "2109ce688ac76e4a26f43cebede42f213d342a7df15cc3b20508a37c7ce3eadc",
+        "language_version": "6.0.0",
+        "formalization_version": "6.0.0",
+        "graph_id": null,
+        "analysis_id": null,
+        "investigation_id": null,
+        "rules": [
+          {
+            "rule_id": "rule_9ab4ced2eeaa34ce6c162b35bad52457",
+            "requirement_id": "req_11c04ad2028427cd1b642249b2e8e9f3",
+            "original_identifier": "REQ-1",
+            "original_statement": "REQ-1: For an active card, when spending reaches the threshold and count is below 1, send true; otherwise send false. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+            "sources": [
+              {
+                "source_id": "src_5541e3f44f7684d0514ca5f096a89a90",
+                "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+                "block_id": "blk_6c2e1771e7a07058a6a131cc2ff45364",
+                "start": 0,
+                "end": 259,
+                "quote": "REQ-1: For an active card, when spending reaches the threshold and count is below 1, send true; otherwise send false. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_9189f23d83d408b6a4ca8c583480e0af",
+                  "heading_path": [
+                    "SYNTHETIC simulation policy"
+                  ],
+                  "line_start": 3,
+                  "line_end": 3,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              }
+            ],
+            "variables": [
+              {
+                "name": "spent",
+                "type": "integer",
+                "unit": {
+                  "kind": "money_minor",
+                  "currency": "KZT",
+                  "temporal_basis": null,
+                  "timezone": null,
+                  "convention": null,
+                  "enumeration": null
+                },
+                "domain": {
+                  "minimum": "0",
+                  "maximum": null,
+                  "values": [],
+                  "assumption": null
+                },
+                "role": "input",
+                "description": ""
+              },
+              {
+                "name": "threshold",
+                "type": "integer",
+                "unit": {
+                  "kind": "money_minor",
+                  "currency": "KZT",
+                  "temporal_basis": null,
+                  "timezone": null,
+                  "convention": null,
+                  "enumeration": null
+                },
+                "domain": {
+                  "minimum": "0",
+                  "maximum": null,
+                  "values": [],
+                  "assumption": null
+                },
+                "role": "input",
+                "description": ""
+              },
+              {
+                "name": "count",
+                "type": "integer",
+                "unit": {
+                  "kind": "count",
+                  "currency": null,
+                  "temporal_basis": null,
+                  "timezone": null,
+                  "convention": null,
+                  "enumeration": null
+                },
+                "domain": {
+                  "minimum": "0",
+                  "maximum": null,
+                  "values": [],
+                  "assumption": null
+                },
+                "role": "input",
+                "description": ""
+              },
+              {
+                "name": "send",
+                "type": "boolean",
+                "unit": {
+                  "kind": "dimensionless",
+                  "currency": null,
+                  "temporal_basis": null,
+                  "timezone": null,
+                  "convention": null,
+                  "enumeration": null
+                },
+                "domain": {
+                  "minimum": null,
+                  "maximum": null,
+                  "values": [],
+                  "assumption": null
+                },
+                "role": "outcome",
+                "description": ""
+              },
+              {
+                "name": "card_status",
+                "type": "enum",
+                "unit": {
+                  "kind": "dimensionless",
+                  "currency": null,
+                  "temporal_basis": null,
+                  "timezone": null,
+                  "convention": null,
+                  "enumeration": "card_status"
+                },
+                "domain": {
+                  "minimum": null,
+                  "maximum": null,
+                  "values": [
+                    "active",
+                    "blocked"
+                  ],
+                  "assumption": null
+                },
+                "role": "input",
+                "description": ""
+              }
+            ],
+            "condition": {
+              "expression": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "ge",
+                    "args": [
+                      {
+                        "op": "var",
+                        "args": [],
+                        "name": "spent",
+                        "value": null,
+                        "value_type": null,
+                        "unit": null,
+                        "assumption": null
+                      },
+                      {
+                        "op": "var",
+                        "args": [],
+                        "name": "threshold",
+                        "value": null,
+                        "value_type": null,
+                        "unit": null,
+                        "assumption": null
+                      }
+                    ],
+                    "name": null,
+                    "value": null,
+                    "value_type": null,
+                    "unit": null,
+                    "assumption": null
+                  },
+                  {
+                    "op": "eq",
+                    "args": [
+                      {
+                        "op": "var",
+                        "args": [],
+                        "name": "card_status",
+                        "value": null,
+                        "value_type": null,
+                        "unit": null,
+                        "assumption": null
+                      },
+                      {
+                        "op": "const",
+                        "args": [],
+                        "name": null,
+                        "value": "active",
+                        "value_type": "enum",
+                        "unit": {
+                          "kind": "dimensionless",
+                          "currency": null,
+                          "temporal_basis": null,
+                          "timezone": null,
+                          "convention": null,
+                          "enumeration": "card_status"
+                        },
+                        "assumption": null
+                      }
+                    ],
+                    "name": null,
+                    "value": null,
+                    "value_type": null,
+                    "unit": null,
+                    "assumption": null
+                  }
+                ],
+                "name": null,
+                "value": null,
+                "value_type": null,
+                "unit": null,
+                "assumption": null
+              }
+            },
+            "consequence": {
+              "expression": {
+                "op": "eq",
+                "args": [
+                  {
+                    "op": "var",
+                    "args": [],
+                    "name": "send",
+                    "value": null,
+                    "value_type": null,
+                    "unit": null,
+                    "assumption": null
+                  },
+                  {
+                    "op": "const",
+                    "args": [],
+                    "name": null,
+                    "value": true,
+                    "value_type": "boolean",
+                    "unit": null,
+                    "assumption": null
+                  }
+                ],
+                "name": null,
+                "value": null,
+                "value_type": null,
+                "unit": null,
+                "assumption": null
+              },
+              "constraint_id": "consequence",
+              "scope": null,
+              "sources": [],
+              "assumptions": []
+            },
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            },
+            "modality": "mandatory",
+            "provenance": {
+              "method": "synthetic",
+              "human_reviewed": false,
+              "reviewer": null,
+              "description": "Hand-authored SYNTHETIC model, not extracted bank policy."
+            },
+            "assumptions": [],
+            "uncertainty": [],
+            "exceptions": [],
+            "precedence": [],
+            "status": "structurally_valid"
+          },
+          {
+            "rule_id": "rule_e5680844de1b54fd90a4ad882fc4d0bc",
+            "requirement_id": "req_f388276f9d36a9a87b645a90c5e50e2b",
+            "original_identifier": "REQ-2",
+            "original_statement": "REQ-2: When the condition is false send false; a conflicting alternative forbids send when count is at least 1. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+            "sources": [
+              {
+                "source_id": "src_0c19e2adb1c83757f73790b99f47296f",
+                "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+                "block_id": "blk_f3f1e21eaffa3081296b527ae519876e",
+                "start": 0,
+                "end": 253,
+                "quote": "REQ-2: When the condition is false send false; a conflicting alternative forbids send when count is at least 1. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+                "location": {
+                  "page": null,
+                  "section_id": "sec_9189f23d83d408b6a4ca8c583480e0af",
+                  "heading_path": [
+                    "SYNTHETIC simulation policy"
+                  ],
+                  "line_start": 5,
+                  "line_end": 5,
+                  "paragraph": null,
+                  "table": null,
+                  "row": null,
+                  "cell": null,
+                  "bbox": null
+                }
+              }
+            ],
+            "variables": [
+              {
+                "name": "spent",
+                "type": "integer",
+                "unit": {
+                  "kind": "money_minor",
+                  "currency": "KZT",
+                  "temporal_basis": null,
+                  "timezone": null,
+                  "convention": null,
+                  "enumeration": null
+                },
+                "domain": {
+                  "minimum": "0",
+                  "maximum": null,
+                  "values": [],
+                  "assumption": null
+                },
+                "role": "input",
+                "description": ""
+              },
+              {
+                "name": "threshold",
+                "type": "integer",
+                "unit": {
+                  "kind": "money_minor",
+                  "currency": "KZT",
+                  "temporal_basis": null,
+                  "timezone": null,
+                  "convention": null,
+                  "enumeration": null
+                },
+                "domain": {
+                  "minimum": "0",
+                  "maximum": null,
+                  "values": [],
+                  "assumption": null
+                },
+                "role": "input",
+                "description": ""
+              },
+              {
+                "name": "count",
+                "type": "integer",
+                "unit": {
+                  "kind": "count",
+                  "currency": null,
+                  "temporal_basis": null,
+                  "timezone": null,
+                  "convention": null,
+                  "enumeration": null
+                },
+                "domain": {
+                  "minimum": "0",
+                  "maximum": null,
+                  "values": [],
+                  "assumption": null
+                },
+                "role": "input",
+                "description": ""
+              },
+              {
+                "name": "send",
+                "type": "boolean",
+                "unit": {
+                  "kind": "dimensionless",
+                  "currency": null,
+                  "temporal_basis": null,
+                  "timezone": null,
+                  "convention": null,
+                  "enumeration": null
+                },
+                "domain": {
+                  "minimum": null,
+                  "maximum": null,
+                  "values": [],
+                  "assumption": null
+                },
+                "role": "outcome",
+                "description": ""
+              },
+              {
+                "name": "card_status",
+                "type": "enum",
+                "unit": {
+                  "kind": "dimensionless",
+                  "currency": null,
+                  "temporal_basis": null,
+                  "timezone": null,
+                  "convention": null,
+                  "enumeration": "card_status"
+                },
+                "domain": {
+                  "minimum": null,
+                  "maximum": null,
+                  "values": [
+                    "active",
+                    "blocked"
+                  ],
+                  "assumption": null
+                },
+                "role": "input",
+                "description": ""
+              }
+            ],
+            "condition": {
+              "expression": {
+                "op": "ge",
+                "args": [
+                  {
+                    "op": "var",
+                    "args": [],
+                    "name": "count",
+                    "value": null,
+                    "value_type": null,
+                    "unit": null,
+                    "assumption": null
+                  },
+                  {
+                    "op": "const",
+                    "args": [],
+                    "name": null,
+                    "value": 1,
+                    "value_type": "integer",
+                    "unit": {
+                      "kind": "count",
+                      "currency": null,
+                      "temporal_basis": null,
+                      "timezone": null,
+                      "convention": null,
+                      "enumeration": null
+                    },
+                    "assumption": null
+                  }
+                ],
+                "name": null,
+                "value": null,
+                "value_type": null,
+                "unit": null,
+                "assumption": null
+              }
+            },
+            "consequence": {
+              "expression": {
+                "op": "eq",
+                "args": [
+                  {
+                    "op": "var",
+                    "args": [],
+                    "name": "send",
+                    "value": null,
+                    "value_type": null,
+                    "unit": null,
+                    "assumption": null
+                  },
+                  {
+                    "op": "const",
+                    "args": [],
+                    "name": null,
+                    "value": false,
+                    "value_type": "boolean",
+                    "unit": null,
+                    "assumption": null
+                  }
+                ],
+                "name": null,
+                "value": null,
+                "value_type": null,
+                "unit": null,
+                "assumption": null
+              },
+              "constraint_id": "consequence",
+              "scope": null,
+              "sources": [],
+              "assumptions": []
+            },
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            },
+            "modality": "mandatory",
+            "provenance": {
+              "method": "synthetic",
+              "human_reviewed": false,
+              "reviewer": null,
+              "description": "Hand-authored SYNTHETIC model, not extracted bank policy."
+            },
+            "assumptions": [],
+            "uncertainty": [],
+            "exceptions": [],
+            "precedence": [],
+            "status": "structurally_valid"
+          }
+        ],
+        "initial_constraints": [],
+        "candidate_rule_sets": [],
+        "unsupported_requirement_ids": [],
+        "policy": "grounded_candidates",
+        "allow_assumptions": false,
+        "additional_checks": false,
+        "configuration": {
+          "timeout_ms": 1000,
+          "total_timeout_ms": 10000,
+          "resource_limit": 200000,
+          "max_queries": 128,
+          "max_expression_depth": 24,
+          "max_expression_nodes": 10000,
+          "max_variables": 512,
+          "max_rules": 128,
+          "max_constraints": 2048,
+          "minimize_core_checks": 8
+        }
+      },
+      "verification_id": null,
+      "witness_index": null,
+      "initial_state": {
+        "customers": [
+          {
+            "customer_id": "customer_0"
+          }
+        ],
+        "accounts": [
+          {
+            "account_id": "account_0",
+            "customer_id": "customer_0",
+            "currency": "KZT"
+          }
+        ],
+        "cards": [
+          {
+            "card_id": "card_0_0",
+            "account_id": "account_0",
+            "customer_id": "customer_0",
+            "currency": "KZT",
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            }
+          }
+        ],
+        "variables": {
+          "scope_9e63f9e5d409cecdceacb936a69aa09b:spent": {
+            "definition": {
+              "name": "spent",
+              "type": "integer",
+              "unit": {
+                "kind": "money_minor",
+                "currency": "KZT",
+                "temporal_basis": null,
+                "timezone": null,
+                "convention": null,
+                "enumeration": null
+              },
+              "domain": {
+                "minimum": "0",
+                "maximum": null,
+                "values": [],
+                "assumption": null
+              },
+              "role": "input",
+              "description": ""
+            },
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            },
+            "value": 0
+          },
+          "scope_9e63f9e5d409cecdceacb936a69aa09b:threshold": {
+            "definition": {
+              "name": "threshold",
+              "type": "integer",
+              "unit": {
+                "kind": "money_minor",
+                "currency": "KZT",
+                "temporal_basis": null,
+                "timezone": null,
+                "convention": null,
+                "enumeration": null
+              },
+              "domain": {
+                "minimum": "0",
+                "maximum": null,
+                "values": [],
+                "assumption": null
+              },
+              "role": "input",
+              "description": ""
+            },
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            },
+            "value": 100
+          },
+          "scope_9e63f9e5d409cecdceacb936a69aa09b:count": {
+            "definition": {
+              "name": "count",
+              "type": "integer",
+              "unit": {
+                "kind": "count",
+                "currency": null,
+                "temporal_basis": null,
+                "timezone": null,
+                "convention": null,
+                "enumeration": null
+              },
+              "domain": {
+                "minimum": "0",
+                "maximum": null,
+                "values": [],
+                "assumption": null
+              },
+              "role": "input",
+              "description": ""
+            },
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            },
+            "value": 0
+          },
+          "scope_9e63f9e5d409cecdceacb936a69aa09b:send": {
+            "definition": {
+              "name": "send",
+              "type": "boolean",
+              "unit": {
+                "kind": "dimensionless",
+                "currency": null,
+                "temporal_basis": null,
+                "timezone": null,
+                "convention": null,
+                "enumeration": null
+              },
+              "domain": {
+                "minimum": null,
+                "maximum": null,
+                "values": [],
+                "assumption": null
+              },
+              "role": "outcome",
+              "description": ""
+            },
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            },
+            "value": null
+          },
+          "scope_9e63f9e5d409cecdceacb936a69aa09b:card_status": {
+            "definition": {
+              "name": "card_status",
+              "type": "enum",
+              "unit": {
+                "kind": "dimensionless",
+                "currency": null,
+                "temporal_basis": null,
+                "timezone": null,
+                "convention": null,
+                "enumeration": "card_status"
+              },
+              "domain": {
+                "minimum": null,
+                "maximum": null,
+                "values": [
+                  "active",
+                  "blocked"
+                ],
+                "assumption": null
+              },
+              "role": "input",
+              "description": ""
+            },
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            },
+            "value": "active"
+          },
+          "scope_9e63f9e5d409cecdceacb936a69aa09b:period": {
+            "definition": {
+              "name": "period",
+              "type": "enum",
+              "unit": {
+                "kind": "period",
+                "currency": null,
+                "temporal_basis": null,
+                "timezone": "UTC",
+                "convention": "explicit_scenario_period",
+                "enumeration": "modeled_period"
+              },
+              "domain": {
+                "minimum": null,
+                "maximum": null,
+                "values": [
+                  "P1",
+                  "P2"
+                ],
+                "assumption": null
+              },
+              "role": "input",
+              "description": ""
+            },
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            },
+            "value": "P1"
+          }
+        },
+        "transactions": [],
+        "notifications": []
+      },
+      "events": [
+        {
+          "event_id": "event_f9238fb0bf34e379da6afe712d5ce912",
+          "at": 1,
+          "priority": null,
+          "event": {
+            "type": "purchase_completed",
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            },
+            "input": {
+              "updates": [],
+              "transaction_id": "tx_0",
+              "amount_minor": 100,
+              "currency": "KZT",
+              "occurrence_time": 1,
+              "processing_time": 1,
+              "occurrence_period": "P1",
+              "processing_period": "P1",
+              "threshold_minor": null,
+              "period": null
+            }
+          }
+        },
+        {
+          "event_id": "event_284ae2b9bc3cc309017bff669f57ce80",
+          "at": 2,
+          "priority": null,
+          "event": {
+            "type": "purchase_completed",
+            "scope": {
+              "kind": "entity",
+              "customer": "customer_0",
+              "card": "card_0_0",
+              "account": "account_0",
+              "transaction": null,
+              "calendar_period": null,
+              "transaction_type": null,
+              "currency": "KZT",
+              "component": null,
+              "operational_state": null
+            },
+            "input": {
+              "updates": [],
+              "transaction_id": "tx_1",
+              "amount_minor": 1,
+              "currency": "KZT",
+              "occurrence_time": 2,
+              "processing_time": 2,
+              "occurrence_period": "P1",
+              "processing_period": "P1",
+              "threshold_minor": null,
+              "period": null
+            }
+          }
+        }
+      ],
+      "time_representation": "relative_seconds",
+      "timezone": "UTC",
+      "epoch": null,
+      "seed": null,
+      "provenance": {
+        "kind": "synthetic",
+        "description": "Synthetic scenario; no bank behavior or model accuracy claim.",
+        "author": null,
+        "bank_approval_claimed": false
+      },
+      "assumptions": [
+        {
+          "assumption_id": "adapter",
+          "text": "Synthetic choices: spending uses the declared processing period; refunds, declines, duplicates, resets and counters follow the supplied policy. These are scenario assumptions, not universal banking behavior."
+        }
+      ],
+      "mappings": [],
+      "banking_policy": {
+        "bindings": {
+          "spending": "spent",
+          "threshold": "threshold",
+          "notification_count": "count",
+          "send": "send",
+          "period": "period",
+          "card_state": "card_status"
+        },
+        "spending_on_completion": "add",
+        "spending_on_processing": "add",
+        "spending_on_initiation": "none",
+        "spending_on_decline": "none",
+        "refund_accounting": "subtract",
+        "duplicate_handling": "ignore",
+        "threshold_notification_count": "reset",
+        "period_spending": "reset",
+        "period_notification_count": "reset",
+        "period_accounting": "processing_period",
+        "notification_on": [
+          "purchase_completed",
+          "transaction_processed",
+          "notification_requested"
+        ],
+        "notification_count_on_send": "increment",
+        "sources": [],
+        "assumption_id": "adapter"
+      },
+      "configuration": {
+        "ordering": "unique_times",
+        "conflict_policy": "stop",
+        "max_events": 1000,
+        "max_virtual_time": 100000,
+        "max_wall_seconds": 10.0,
+        "max_state_variables": 256,
+        "max_timeline_bytes": 5000000,
+        "max_export_bytes": 10000000,
+        "max_numeric_bits": 4096,
+        "snapshot_interval": 50
+      },
+      "supported_behavior": [],
+      "unsupported_behavior": []
+    },
+    "input_identity": "simulation_input_efcd581f165bbc235f35a8e3eac3a054",
+    "context_version": {},
+    "engine_version": "7.0.0",
+    "simpy_version": "4.1.2",
+    "created_at": "2026-11-26T12:31:14.443765Z",
+    "replay_of": null,
+    "status": "blocked_by_unresolved_conflict",
+    "final_state": {
+      "customers": [
+        {
+          "customer_id": "customer_0"
+        }
+      ],
+      "accounts": [
+        {
+          "account_id": "account_0",
+          "customer_id": "customer_0",
+          "currency": "KZT"
+        }
+      ],
+      "cards": [
+        {
+          "card_id": "card_0_0",
+          "account_id": "account_0",
+          "customer_id": "customer_0",
+          "currency": "KZT",
+          "scope": {
+            "kind": "entity",
+            "customer": "customer_0",
+            "card": "card_0_0",
+            "account": "account_0",
+            "transaction": null,
+            "calendar_period": null,
+            "transaction_type": null,
+            "currency": "KZT",
+            "component": null,
+            "operational_state": null
+          }
+        }
+      ],
+      "variables": {
+        "scope_9e63f9e5d409cecdceacb936a69aa09b:spent": {
+          "definition": {
+            "name": "spent",
+            "type": "integer",
+            "unit": {
+              "kind": "money_minor",
+              "currency": "KZT",
+              "temporal_basis": null,
+              "timezone": null,
+              "convention": null,
+              "enumeration": null
+            },
+            "domain": {
+              "minimum": "0",
+              "maximum": null,
+              "values": [],
+              "assumption": null
+            },
+            "role": "input",
+            "description": ""
+          },
+          "scope": {
+            "kind": "entity",
+            "customer": "customer_0",
+            "card": "card_0_0",
+            "account": "account_0",
+            "transaction": null,
+            "calendar_period": null,
+            "transaction_type": null,
+            "currency": "KZT",
+            "component": null,
+            "operational_state": null
+          },
+          "value": 100
+        },
+        "scope_9e63f9e5d409cecdceacb936a69aa09b:threshold": {
+          "definition": {
+            "name": "threshold",
+            "type": "integer",
+            "unit": {
+              "kind": "money_minor",
+              "currency": "KZT",
+              "temporal_basis": null,
+              "timezone": null,
+              "convention": null,
+              "enumeration": null
+            },
+            "domain": {
+              "minimum": "0",
+              "maximum": null,
+              "values": [],
+              "assumption": null
+            },
+            "role": "input",
+            "description": ""
+          },
+          "scope": {
+            "kind": "entity",
+            "customer": "customer_0",
+            "card": "card_0_0",
+            "account": "account_0",
+            "transaction": null,
+            "calendar_period": null,
+            "transaction_type": null,
+            "currency": "KZT",
+            "component": null,
+            "operational_state": null
+          },
+          "value": 100
+        },
+        "scope_9e63f9e5d409cecdceacb936a69aa09b:count": {
+          "definition": {
+            "name": "count",
+            "type": "integer",
+            "unit": {
+              "kind": "count",
+              "currency": null,
+              "temporal_basis": null,
+              "timezone": null,
+              "convention": null,
+              "enumeration": null
+            },
+            "domain": {
+              "minimum": "0",
+              "maximum": null,
+              "values": [],
+              "assumption": null
+            },
+            "role": "input",
+            "description": ""
+          },
+          "scope": {
+            "kind": "entity",
+            "customer": "customer_0",
+            "card": "card_0_0",
+            "account": "account_0",
+            "transaction": null,
+            "calendar_period": null,
+            "transaction_type": null,
+            "currency": "KZT",
+            "component": null,
+            "operational_state": null
+          },
+          "value": 1
+        },
+        "scope_9e63f9e5d409cecdceacb936a69aa09b:send": {
+          "definition": {
+            "name": "send",
+            "type": "boolean",
+            "unit": {
+              "kind": "dimensionless",
+              "currency": null,
+              "temporal_basis": null,
+              "timezone": null,
+              "convention": null,
+              "enumeration": null
+            },
+            "domain": {
+              "minimum": null,
+              "maximum": null,
+              "values": [],
+              "assumption": null
+            },
+            "role": "outcome",
+            "description": ""
+          },
+          "scope": {
+            "kind": "entity",
+            "customer": "customer_0",
+            "card": "card_0_0",
+            "account": "account_0",
+            "transaction": null,
+            "calendar_period": null,
+            "transaction_type": null,
+            "currency": "KZT",
+            "component": null,
+            "operational_state": null
+          },
+          "value": true
+        },
+        "scope_9e63f9e5d409cecdceacb936a69aa09b:card_status": {
+          "definition": {
+            "name": "card_status",
+            "type": "enum",
+            "unit": {
+              "kind": "dimensionless",
+              "currency": null,
+              "temporal_basis": null,
+              "timezone": null,
+              "convention": null,
+              "enumeration": "card_status"
+            },
+            "domain": {
+              "minimum": null,
+              "maximum": null,
+              "values": [
+                "active",
+                "blocked"
+              ],
+              "assumption": null
+            },
+            "role": "input",
+            "description": ""
+          },
+          "scope": {
+            "kind": "entity",
+            "customer": "customer_0",
+            "card": "card_0_0",
+            "account": "account_0",
+            "transaction": null,
+            "calendar_period": null,
+            "transaction_type": null,
+            "currency": "KZT",
+            "component": null,
+            "operational_state": null
+          },
+          "value": "active"
+        },
+        "scope_9e63f9e5d409cecdceacb936a69aa09b:period": {
+          "definition": {
+            "name": "period",
+            "type": "enum",
+            "unit": {
+              "kind": "period",
+              "currency": null,
+              "temporal_basis": null,
+              "timezone": "UTC",
+              "convention": "explicit_scenario_period",
+              "enumeration": "modeled_period"
+            },
+            "domain": {
+              "minimum": null,
+              "maximum": null,
+              "values": [
+                "P1",
+                "P2"
+              ],
+              "assumption": null
+            },
+            "role": "input",
+            "description": ""
+          },
+          "scope": {
+            "kind": "entity",
+            "customer": "customer_0",
+            "card": "card_0_0",
+            "account": "account_0",
+            "transaction": null,
+            "calendar_period": null,
+            "transaction_type": null,
+            "currency": "KZT",
+            "component": null,
+            "operational_state": null
+          },
+          "value": "P1"
+        }
+      },
+      "transactions": [
+        {
+          "event_id": "event_f9238fb0bf34e379da6afe712d5ce912",
+          "transaction_id": "tx_0",
+          "scope": {
+            "kind": "entity",
+            "customer": "customer_0",
+            "card": "card_0_0",
+            "account": "account_0",
+            "transaction": null,
+            "calendar_period": null,
+            "transaction_type": null,
+            "currency": "KZT",
+            "component": null,
+            "operational_state": null
+          },
+          "amount_minor": 100,
+          "currency": "KZT",
+          "status": "purchase_completed",
+          "occurrence_time": 1,
+          "processing_time": 1,
+          "occurrence_period": "P1",
+          "processing_period": "P1"
+        }
+      ],
+      "notifications": [
+        {
+          "event_id": "event_f9238fb0bf34e379da6afe712d5ce912",
+          "notification_id": "notification_8c3063ea7ccc68bb3fb97e2d21d80277",
+          "scope": {
+            "kind": "entity",
+            "customer": "customer_0",
+            "card": "card_0_0",
+            "account": "account_0",
+            "transaction": null,
+            "calendar_period": null,
+            "transaction_type": null,
+            "currency": "KZT",
+            "component": null,
+            "operational_state": null
+          },
+          "at": 1,
+          "period": "P1",
+          "rule_ids": [
+            "rule_9ab4ced2eeaa34ce6c162b35bad52457"
+          ],
+          "source_ids": [
+            "src_5541e3f44f7684d0514ca5f096a89a90"
+          ]
+        }
+      ]
+    },
+    "timeline": {
+      "entries": [
+        {
+          "event_id": "event_f9238fb0bf34e379da6afe712d5ce912",
+          "sequence": 1,
+          "virtual_time": 1,
+          "scheduled": {
+            "event_id": "event_f9238fb0bf34e379da6afe712d5ce912",
+            "at": 1,
+            "priority": null,
+            "event": {
+              "type": "purchase_completed",
+              "scope": {
+                "kind": "entity",
+                "customer": "customer_0",
+                "card": "card_0_0",
+                "account": "account_0",
+                "transaction": null,
+                "calendar_period": null,
+                "transaction_type": null,
+                "currency": "KZT",
+                "component": null,
+                "operational_state": null
+              },
+              "input": {
+                "updates": [],
+                "transaction_id": "tx_0",
+                "amount_minor": 100,
+                "currency": "KZT",
+                "occurrence_time": 1,
+                "processing_time": 1,
+                "occurrence_period": "P1",
+                "processing_period": "P1",
+                "threshold_minor": null,
+                "period": null
+              }
+            }
+          },
+          "state_before_hash": "de40cad13a938356d7f89eaa92bfd1f9a47383d8f00a5dd301d63f63ef1f5c71",
+          "evaluation_state": {
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:spent": 100,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:threshold": 100,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:count": 0,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:send": null,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:card_status": "active",
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:period": "P1"
+          },
+          "evaluations": [
+            {
+              "rule_id": "rule_9ab4ced2eeaa34ce6c162b35bad52457",
+              "applicable": true,
+              "mode": "executable",
+              "consequence_satisfied": true,
+              "reason": "condition_applicable"
+            },
+            {
+              "rule_id": "rule_e5680844de1b54fd90a4ad882fc4d0bc",
+              "applicable": false,
+              "mode": "executable",
+              "consequence_satisfied": null,
+              "reason": "condition_false"
+            }
+          ],
+          "proposals": [
+            {
+              "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:spent",
+              "old_value": 0,
+              "value": 100,
+              "origin": "event_adapter",
+              "rule_id": null,
+              "rationale": "Explicit banking policy: adapter",
+              "source_ids": []
+            },
+            {
+              "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:send",
+              "old_value": null,
+              "value": true,
+              "origin": "rule",
+              "rule_id": "rule_9ab4ced2eeaa34ce6c162b35bad52457",
+              "rationale": "Validated formal outcome or explicit transition mapping",
+              "source_ids": [
+                "src_5541e3f44f7684d0514ca5f096a89a90"
+              ]
+            },
+            {
+              "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:count",
+              "old_value": 0,
+              "value": 1,
+              "origin": "notification_adapter",
+              "rule_id": null,
+              "rationale": "Explicit notification counting policy",
+              "source_ids": []
+            }
+          ],
+          "committed": [
+            {
+              "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:spent",
+              "old_value": 0,
+              "value": 100,
+              "origins": [
+                "event_adapter"
+              ],
+              "rule_ids": []
+            },
+            {
+              "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:count",
+              "old_value": 0,
+              "value": 1,
+              "origins": [
+                "notification_adapter"
+              ],
+              "rule_ids": []
+            },
+            {
+              "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:send",
+              "old_value": null,
+              "value": true,
+              "origins": [
+                "rule"
+              ],
+              "rule_ids": [
+                "rule_9ab4ced2eeaa34ce6c162b35bad52457"
+              ]
+            }
+          ],
+          "conflicts": [],
+          "violations": [],
+          "warnings": [],
+          "added_transactions": [
+            {
+              "event_id": "event_f9238fb0bf34e379da6afe712d5ce912",
+              "transaction_id": "tx_0",
+              "scope": {
+                "kind": "entity",
+                "customer": "customer_0",
+                "card": "card_0_0",
+                "account": "account_0",
+                "transaction": null,
+                "calendar_period": null,
+                "transaction_type": null,
+                "currency": "KZT",
+                "component": null,
+                "operational_state": null
+              },
+              "amount_minor": 100,
+              "currency": "KZT",
+              "status": "purchase_completed",
+              "occurrence_time": 1,
+              "processing_time": 1,
+              "occurrence_period": "P1",
+              "processing_period": "P1"
+            }
+          ],
+          "added_notifications": [
+            {
+              "event_id": "event_f9238fb0bf34e379da6afe712d5ce912",
+              "notification_id": "notification_8c3063ea7ccc68bb3fb97e2d21d80277",
+              "scope": {
+                "kind": "entity",
+                "customer": "customer_0",
+                "card": "card_0_0",
+                "account": "account_0",
+                "transaction": null,
+                "calendar_period": null,
+                "transaction_type": null,
+                "currency": "KZT",
+                "component": null,
+                "operational_state": null
+              },
+              "at": 1,
+              "period": "P1",
+              "rule_ids": [
+                "rule_9ab4ced2eeaa34ce6c162b35bad52457"
+              ],
+              "source_ids": [
+                "src_5541e3f44f7684d0514ca5f096a89a90"
+              ]
+            }
+          ],
+          "state_after_hash": "2f170eccf1ff3a01e00c0ab77b91ae37e231fd9e35d531d3dd883d2b6935d43d",
+          "source_ids": [
+            "src_5541e3f44f7684d0514ca5f096a89a90"
+          ],
+          "outcome": "processed"
+        },
+        {
+          "event_id": "event_284ae2b9bc3cc309017bff669f57ce80",
+          "sequence": 2,
+          "virtual_time": 2,
+          "scheduled": {
+            "event_id": "event_284ae2b9bc3cc309017bff669f57ce80",
+            "at": 2,
+            "priority": null,
+            "event": {
+              "type": "purchase_completed",
+              "scope": {
+                "kind": "entity",
+                "customer": "customer_0",
+                "card": "card_0_0",
+                "account": "account_0",
+                "transaction": null,
+                "calendar_period": null,
+                "transaction_type": null,
+                "currency": "KZT",
+                "component": null,
+                "operational_state": null
+              },
+              "input": {
+                "updates": [],
+                "transaction_id": "tx_1",
+                "amount_minor": 1,
+                "currency": "KZT",
+                "occurrence_time": 2,
+                "processing_time": 2,
+                "occurrence_period": "P1",
+                "processing_period": "P1",
+                "threshold_minor": null,
+                "period": null
+              }
+            }
+          },
+          "state_before_hash": "2f170eccf1ff3a01e00c0ab77b91ae37e231fd9e35d531d3dd883d2b6935d43d",
+          "evaluation_state": {
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:spent": 101,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:threshold": 100,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:count": 1,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:send": true,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:card_status": "active",
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:period": "P1"
+          },
+          "evaluations": [
+            {
+              "rule_id": "rule_9ab4ced2eeaa34ce6c162b35bad52457",
+              "applicable": true,
+              "mode": "executable",
+              "consequence_satisfied": null,
+              "reason": "condition_applicable"
+            },
+            {
+              "rule_id": "rule_e5680844de1b54fd90a4ad882fc4d0bc",
+              "applicable": true,
+              "mode": "executable",
+              "consequence_satisfied": null,
+              "reason": "condition_applicable"
+            }
+          ],
+          "proposals": [
+            {
+              "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:spent",
+              "old_value": 100,
+              "value": 101,
+              "origin": "event_adapter",
+              "rule_id": null,
+              "rationale": "Explicit banking policy: adapter",
+              "source_ids": []
+            },
+            {
+              "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:send",
+              "old_value": true,
+              "value": true,
+              "origin": "rule",
+              "rule_id": "rule_9ab4ced2eeaa34ce6c162b35bad52457",
+              "rationale": "Validated formal outcome or explicit transition mapping",
+              "source_ids": [
+                "src_5541e3f44f7684d0514ca5f096a89a90"
+              ]
+            },
+            {
+              "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:send",
+              "old_value": true,
+              "value": false,
+              "origin": "rule",
+              "rule_id": "rule_e5680844de1b54fd90a4ad882fc4d0bc",
+              "rationale": "Validated formal outcome or explicit transition mapping",
+              "source_ids": [
+                "src_0c19e2adb1c83757f73790b99f47296f"
+              ]
+            }
+          ],
+          "committed": [],
+          "conflicts": [
+            {
+              "conflict_id": "conflict_d794f88670a0f3c778dad77d3bd81e37",
+              "event_id": "event_284ae2b9bc3cc309017bff669f57ce80",
+              "scope": {
+                "kind": "entity",
+                "customer": "customer_0",
+                "card": "card_0_0",
+                "account": "account_0",
+                "transaction": null,
+                "calendar_period": null,
+                "transaction_type": null,
+                "currency": "KZT",
+                "component": null,
+                "operational_state": null
+              },
+              "variable_keys": [
+                "scope_9e63f9e5d409cecdceacb936a69aa09b:send"
+              ],
+              "rule_ids": [
+                "rule_9ab4ced2eeaa34ce6c162b35bad52457",
+                "rule_e5680844de1b54fd90a4ad882fc4d0bc"
+              ],
+              "proposals": [
+                {
+                  "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:send",
+                  "old_value": true,
+                  "value": true,
+                  "origin": "rule",
+                  "rule_id": "rule_9ab4ced2eeaa34ce6c162b35bad52457",
+                  "rationale": "Validated formal outcome or explicit transition mapping",
+                  "source_ids": [
+                    "src_5541e3f44f7684d0514ca5f096a89a90"
+                  ]
+                },
+                {
+                  "variable_key": "scope_9e63f9e5d409cecdceacb936a69aa09b:send",
+                  "old_value": true,
+                  "value": false,
+                  "origin": "rule",
+                  "rule_id": "rule_e5680844de1b54fd90a4ad882fc4d0bc",
+                  "rationale": "Validated formal outcome or explicit transition mapping",
+                  "source_ids": [
+                    "src_0c19e2adb1c83757f73790b99f47296f"
+                  ]
+                }
+              ],
+              "evaluation_state": {
+                "scope_9e63f9e5d409cecdceacb936a69aa09b:spent": 101,
+                "scope_9e63f9e5d409cecdceacb936a69aa09b:threshold": 100,
+                "scope_9e63f9e5d409cecdceacb936a69aa09b:count": 1,
+                "scope_9e63f9e5d409cecdceacb936a69aa09b:send": true,
+                "scope_9e63f9e5d409cecdceacb936a69aa09b:card_status": "active",
+                "scope_9e63f9e5d409cecdceacb936a69aa09b:period": "P1"
+              },
+              "source_ids": [
+                "src_0c19e2adb1c83757f73790b99f47296f",
+                "src_5541e3f44f7684d0514ca5f096a89a90"
+              ],
+              "verification_id": null,
+              "interpretation": "unresolved_modeled_policy_conflict"
+            }
+          ],
+          "violations": [],
+          "warnings": [],
+          "added_transactions": [],
+          "added_notifications": [],
+          "state_after_hash": "2f170eccf1ff3a01e00c0ab77b91ae37e231fd9e35d531d3dd883d2b6935d43d",
+          "source_ids": [
+            "src_0c19e2adb1c83757f73790b99f47296f",
+            "src_5541e3f44f7684d0514ca5f096a89a90"
+          ],
+          "outcome": "unresolved_conflict_no_commit"
+        }
+      ],
+      "snapshots": [
+        {
+          "after_sequence": 0,
+          "virtual_time": 0,
+          "values": {
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:spent": 0,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:threshold": 100,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:count": 0,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:send": null,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:card_status": "active",
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:period": "P1"
+          },
+          "transaction_count": 0,
+          "notification_count": 0
+        },
+        {
+          "after_sequence": 2,
+          "virtual_time": 2,
+          "values": {
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:spent": 100,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:threshold": 100,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:count": 1,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:send": true,
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:card_status": "active",
+            "scope_9e63f9e5d409cecdceacb936a69aa09b:period": "P1"
+          },
+          "transaction_count": 1,
+          "notification_count": 1
+        }
+      ]
+    },
+    "metrics": {
+      "wall_seconds": 0.011786200000642566,
+      "rule_evaluation_seconds": 0.00020170000061625615,
+      "timeline_seconds": 0.0001432999997632578,
+      "virtual_duration": 2,
+      "scheduled_events": 2,
+      "executed_events": 2,
+      "attempted_events": 2,
+      "skipped_events": 0,
+      "committed_transitions": 3,
+      "observed_conflicts": 1,
+      "observed_violations": 0,
+      "unresolved_transitions": 1
+    },
+    "coverage": {
+      "total_rules": 2,
+      "executable_rules": [
+        "rule_9ab4ced2eeaa34ce6c162b35bad52457",
+        "rule_e5680844de1b54fd90a4ad882fc4d0bc"
+      ],
+      "check_only_rules": [],
+      "unsupported_rules": [],
+      "evaluated_rules": [
+        "rule_9ab4ced2eeaa34ce6c162b35bad52457",
+        "rule_e5680844de1b54fd90a4ad882fc4d0bc"
+      ],
+      "activated_rules": [
+        "rule_9ab4ced2eeaa34ce6c162b35bad52457",
+        "rule_e5680844de1b54fd90a4ad882fc4d0bc"
+      ],
+      "completed_scenarios": 0,
+      "incomplete_scenarios": 1,
+      "exhaustive_behavioral_testing": false,
+      "document_coverage_claimed": false
+    },
+    "warnings": [],
+    "evidence": {
+      "src_5541e3f44f7684d0514ca5f096a89a90": {
+        "source_id": "src_5541e3f44f7684d0514ca5f096a89a90",
+        "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+        "block_id": "blk_6c2e1771e7a07058a6a131cc2ff45364",
+        "start": 0,
+        "end": 259,
+        "quote": "REQ-1: For an active card, when spending reaches the threshold and count is below 1, send true; otherwise send false. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+        "location": {
+          "page": null,
+          "section_id": "sec_9189f23d83d408b6a4ca8c583480e0af",
+          "heading_path": [
+            "SYNTHETIC simulation policy"
+          ],
+          "line_start": 3,
+          "line_end": 3,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "cell": null,
+          "bbox": null
+        }
+      },
+      "src_0c19e2adb1c83757f73790b99f47296f": {
+        "source_id": "src_0c19e2adb1c83757f73790b99f47296f",
+        "document_id": "doc_e0309898939e508ae22e48bc650541fa",
+        "block_id": "blk_f3f1e21eaffa3081296b527ae519876e",
+        "start": 0,
+        "end": 253,
+        "quote": "REQ-2: When the condition is false send false; a conflicting alternative forbids send when count is at least 1. Currency KZT; count domain starts at 0; values 0, 1, 2. An explicit exception flag permits another notification. Card states active blocked.\n",
+        "location": {
+          "page": null,
+          "section_id": "sec_9189f23d83d408b6a4ca8c583480e0af",
+          "heading_path": [
+            "SYNTHETIC simulation policy"
+          ],
+          "line_start": 5,
+          "line_end": 5,
+          "paragraph": null,
+          "table": null,
+          "row": null,
+          "cell": null,
+          "bbox": null
+        }
+      }
+    },
+    "substantive_hash": "3d54048e2bfc631d6eac2b0ba0742136b1eb740b27d16834ed905e19f7342ded",
+    "graph_overlay": null,
+    "reachability": "not_assessed",
+    "live_requests": 0,
+    "limitations": [
+      "Modeled execution only; not actual bank production behavior.",
+      "Source validity and simulation do not prove natural-language interpretation.",
+      "Accounting, event order and clock policies are explicit scenario declarations.",
+      "No exhaustive document or behavioral coverage is claimed."
+    ]
+  }
+]
