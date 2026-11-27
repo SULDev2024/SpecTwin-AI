@@ -187,6 +187,12 @@ def markdown(report):
 
 
 def pdf(report, target, configuration, chart=None):
+    from app.reporting.premium_pdf import render
+
+    return render(report, target, configuration)
+
+
+def legacy_pdf(report, target, configuration, chart=None):
     font_setup()
     styles = dict(
         body=ParagraphStyle(
@@ -360,6 +366,8 @@ def docx(report, target, chart=None):
                     for paragraph in cell.paragraphs:
                         for run in paragraph.runs:
                             run.font.size = Pt(8)
+        if s.section_id.startswith("executive-") or s.section_id == "contents":
+            document.add_page_break()
     document.core_properties.author = "SpecTwin AI"
     document.core_properties.title = "Отчет о проверке требований"
     document.save(target)

@@ -61,7 +61,7 @@ def numerical_demo():
     )
 
 
-def studio_router(documents, intelligence):
+def studio_router(documents, intelligence, *, catalog=None):
     router = APIRouter(prefix="/api/v1/studios", tags=["studios"])
 
     @router.get("/demonstrations/investigation", response_model=WorkbenchData)
@@ -72,7 +72,22 @@ def studio_router(documents, intelligence):
     def numerical():
         return numerical_demo().model_copy(deep=True)
 
-    def context(key, document_id, demo_case):
+    def context(key, document_id, demo_case, run_id=None, graph_id=None):
+        if catalog and key in {"local", "latest"}:
+            entries = catalog.entries()
+            entry = (
+                catalog.official(entries=entries)
+                if key == "latest"
+                else catalog.select(document_id, run_id, entries=entries)
+            )
+            if entry:
+                # Validate only the selected publication, not every historical analysis.
+                bundle = catalog.bundle(entry, entries=entries)
+                if graph_id and (not bundle.graph or bundle.graph.graph_id != graph_id):
+                    raise DocumentError("graph_not_found", "Graph is outside selected run.", 404)
+                return bundle.document, [bundle.graph] if bundle.graph else []
+            if run_id:
+                raise DocumentError("run_not_found", "Run is outside selected document.", 404)
         if key == "synthetic" and demo_case == "numerical":
             bundle = numerical_demo()
             return bundle.document, [bundle.graph]
@@ -122,11 +137,12 @@ def studio_router(documents, intelligence):
         key: WorkspaceKey,
         document_id: str | None = Query(None, pattern=r"^doc_[a-f0-9]{32}$"),
         demo_case: Literal["simulation", "investigation", "numerical"] = "simulation",
+        run_id: str | None = Query(None, pattern=r"^report_[a-f0-9]{32}$"),
     ):
-        return context(key, document_id, demo_case)[1]
+        return context(key, document_id, demo_case, run_id)[1]
 
-    def engine(key, graph_id, document_id, demo_case):
-        document, graphs = context(key, document_id, demo_case)
+    def engine(key, graph_id, document_id, demo_case, run_id=None):
+        document, graphs = context(key, document_id, demo_case, run_id, graph_id)
         graph = next((g for g in graphs if g.graph_id == graph_id), None)
         if not graph:
             raise DocumentError("graph_not_found", "Graph is outside selected source context.", 404)
@@ -138,8 +154,9 @@ def studio_router(documents, intelligence):
         graph_id: str,
         document_id: str | None = Query(None, pattern=r"^doc_[a-f0-9]{32}$"),
         demo_case: Literal["simulation", "investigation", "numerical"] = "simulation",
+        run_id: str | None = Query(None, pattern=r"^report_[a-f0-9]{32}$"),
     ):
-        return engine(key, graph_id, document_id, demo_case).export("react_flow")
+        return engine(key, graph_id, document_id, demo_case, run_id).export("react_flow")
 
     @router.get(
         "/{key}/graphs/{graph_id}/nodes/{node_id}/impact", response_model=ImpactAnalysisResult
@@ -152,8 +169,9 @@ def studio_router(documents, intelligence):
         limit: int = Query(100, ge=1, le=1000),
         document_id: str | None = Query(None, pattern=r"^doc_[a-f0-9]{32}$"),
         demo_case: Literal["simulation", "investigation", "numerical"] = "simulation",
+        run_id: str | None = Query(None, pattern=r"^report_[a-f0-9]{32}$"),
     ):
-        return engine(key, graph_id, document_id, demo_case).query(
+        return engine(key, graph_id, document_id, demo_case, run_id).query(
             GraphQuery(node_id=node_id, depth=depth, limit=limit), impact=True
         )
 

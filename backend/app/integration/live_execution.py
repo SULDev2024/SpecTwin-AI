@@ -65,6 +65,7 @@ class LiveCheckpoint(StrictModel):
     diagnostics: list[dict] = Field(default_factory=list)
     downstream_execution_id: str | None = None
     semantic_completeness_claimed: bool = False
+    recovery: dict = Field(default_factory=dict)
 
 
 class Checkpoints:
@@ -154,6 +155,14 @@ class PhaseCompact(CompactIntelligenceService):
                     s for r in response.requirements for s in r.source_ids
                 }
                 expected = set(payload["assessment_target_source_ids"])
+                result.context_manifest.setdefault("source_classification", {})[
+                    self.active_reference_map.request_key
+                ] = dict(
+                    expected=sorted(expected),
+                    classified=sorted(classified),
+                    missing=sorted(expected - classified),
+                    unexpected=sorted(classified - expected),
+                )
                 if classified != expected:
                     self._reject(
                         result,
@@ -165,8 +174,12 @@ class PhaseCompact(CompactIntelligenceService):
                     return False
             return valid
 
+        before_metrics = len(result.metrics.requests)
         response = super()._call(document, result, stage, payload, schema, checked)
-        if result.metrics.requests and result.metrics.requests[-1].status != "success":
+        if (
+            len(result.metrics.requests) > before_metrics
+            and result.metrics.requests[-1].status != "success"
+        ):
             self.batch_rejected = True
         return response
 
@@ -375,6 +388,16 @@ class LiveExecutionService:
                 raise DocumentError(
                     "checkpoint_incompatible", "Document or request versions differ.", 409
                 )
+            if phase == "extraction" and state.recovery:
+                targets = state.recovery.get("extraction_target_source_ids", [])
+                original = next(r for r in plan["requests"] if r["purpose"] == "extraction")
+                expected = set(original["payload"]["assessment_target_source_ids"])
+                if not targets or not set(targets) <= expected:
+                    raise DocumentError(
+                        "invalid_recovery_targets", "Recovery source targets differ.", 409
+                    )
+                original["payload"]["assessment_target_source_ids"] = targets
+                original["payload"]["neighbor_context_only_ids"] = sorted(expected - set(targets))
         else:
             if phase != "extraction" or list(self.output.glob("execution_*.json")):
                 raise DocumentError(
@@ -384,6 +407,7 @@ class LiveExecutionService:
                 )
             now = datetime.now(UTC)
             analysis = AnalysisResult(
+                model=self.settings.gemini_model,
                 analysis_id="analysis_" + uuid.uuid4().hex,
                 request=AnalysisRequest(
                     document_id=document_id,
@@ -464,9 +488,17 @@ class LiveExecutionService:
             )
             # Rebuild the selected phase from its exact successful batch checkpoints only.
             if phase == "extraction":
-                analysis.requirements = []
+                if not state.recovery:
+                    analysis.requirements = []
             elif phase == "individual":
-                analysis.assessments = []
+                if state.recovery:
+                    service.reuse_accepted_assessments = True
+                    redo = set(state.recovery.get("individual_target_requirement_ids", []))
+                    analysis.assessments = [
+                        a for a in analysis.assessments if a.requirement_id not in redo
+                    ]
+                else:
+                    analysis.assessments = []
                 analysis.findings = [
                     f for f in analysis.findings if "individual" not in f.provenance
                 ]
@@ -479,7 +511,7 @@ class LiveExecutionService:
                 getattr(service, "_extract" if phase == "extraction" else "_" + phase)(
                     document, analysis
                 )
-                if analysis.rejected or any(
+                if any(r.stage == phase for r in analysis.rejected) or any(
                     m.status != "success" for m in analysis.metrics.requests[before:]
                 ):
                     raise InferenceError(

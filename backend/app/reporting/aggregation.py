@@ -9,6 +9,7 @@ from time import perf_counter
 from app.document_processing.common import DocumentError, stable_id
 from app.document_processing.evidence import validate_reference
 from app.reporting.localization import ru
+from app.reporting.quality import executive, expression_text, review
 from app.reporting.security import sanitize
 from app.schemas.reports import (
     ReportClarification,
@@ -401,7 +402,35 @@ def aggregate(request, inputs, secrets=()):
             else []
         ),
     )
-    report.sections = sections(report, inputs)
+    review(report)
+    report.sections = executive(report) + sections(report, inputs)
+    contents = ReportSection(
+        section_id="contents", title="Содержание", headers=["Раздел", "Содержание"]
+    )
+    report.sections.insert(2, contents)
+    contents.rows = [
+        [str(i + 1), s.title]
+        for i, s in enumerate(report.sections)
+        if s.section_id
+        in {
+            "executive-1",
+            "executive-2",
+            "summary",
+            "document",
+            "methods",
+            "registry",
+            "global",
+            "formal",
+            "simulation",
+            "passports",
+            "corrections",
+            "limitations",
+        }
+    ]
+    if config.profile == "executive":
+        from app.reporting.executive import build
+
+        report.sections = build(report)
     report.metrics.aggregation_seconds = perf_counter() - started
     cleaned, count = sanitize(report.model_dump(mode="json"), secrets)
     report = ReportData.model_validate_json(json.dumps(cleaned, ensure_ascii=False))
@@ -559,7 +588,7 @@ def sections(r, inputs):
         result.append(
             section(
                 f"req-{i}",
-                f"Требование {req.original_identifier or req.requirement_id}",
+                f"Требование {req.original_identifier or 'R' + str(i + 1)} — {req.statement[:80]}",
                 [
                     "Стабильный идентификатор: " + req.requirement_id,
                     "Категория: " + ru(req.category),
@@ -599,47 +628,63 @@ def sections(r, inputs):
     result.append(
         section(
             "registry",
-            "Реестр потенциальных замечаний",
-            headers=["Идентификатор", "Категория", "Важность", "Проверка"],
+            "Консолидированные проблемы — темы для решения",
+            headers=["Тема", "Классификация", "Наблюдения / критерии"],
             rows=[
                 [
-                    f.finding.finding_id,
-                    ru(f.finding.category),
-                    ru(f.finding.severity),
-                    ru(f.passport_status),
+                    f.title,
+                    f.classification,
+                    str(len(f.finding_ids)) + " / " + ", ".join(ru(c) for c in f.criteria),
                 ]
-                for f in r.findings
+                for f in r.issue_groups
             ],
             paragraphs=[]
             if r.findings
             else ["Совместимых принятых замечаний нет. Это не доказывает отсутствие дефектов."],
         )
     )
-    for i, item in enumerate(r.findings):
-        f = item.finding
+    for i, f in enumerate(r.issue_groups):
         result.append(
             section(
-                f"finding-{i}",
-                f"Замечание {i + 1} {ru(f.category)}",
+                f"issue-{i}",
+                f"Проблема {i + 1} — {f.title}",
                 [
-                    "Идентификатор: " + f.finding_id,
-                    "Требования: " + ", ".join(f.requirement_ids),
-                    "Важность: " + ru(f.severity),
-                    "Проверка: " + ru(item.passport_status),
-                    "Пояснение: " + f.explanation,
-                    "Потенциальные последствия: " + f.impact,
-                    "Рекомендация: " + f.recommendation.text,
+                    "Классификация: " + f.classification,
+                    "Критерии сохранённых индивидуальных оценок: "
+                    + ", ".join(ru(c) for c in f.criteria),
+                    "Исходные наблюдения (не независимые дефекты): " + ", ".join(f.finding_ids),
+                    "Потенциальные последствия: " + f.consequence,
                     "Источники проверяют цитату, но не подтверждают смысловой вывод.",
                 ]
-                + [
-                    ("Исходный блок: " if e.evidence_scope == "source_block" else "Цитата: ")
-                    + e.cited_quote
-                    + "\nИсточник: "
-                    + location(e.reference)
-                    for e in item.evidence
+                + ["Цитата: " + e.quote + "\nИсточник: " + location(e) for e in f.sources],
+                ["Элемент", "Предложение для согласования"],
+                [
+                    ["Исходное требование", f.original],
+                    ["Проблема", f.problem],
+                    ["Предлагаемое уточнение / исправление", f.proposed_correction],
+                    ["Предлагаемый приёмочный тест", f.acceptance_test],
                 ],
             )
         )
+    result.append(
+        section(
+            "observation-trace",
+            "Трассировка наблюдений и отклонённые гипотезы",
+            [
+                "Сохранённые AI-оценки не переписаны. Редакционное ревью отделено от паспорта. "
+                "Полные пояснения и цитаты остаются в JSON."
+            ],
+            ["Наблюдение / критерий", "Ревью", "Примечание"],
+            [
+                [
+                    f.finding.finding_id + " / " + ru(f.finding.criterion),
+                    f.review_status,
+                    f.review_note or ("Группа: " + (f.issue_group_id or "не назначена")),
+                ]
+                for f in r.findings
+            ],
+        )
+    )
     result.append(
         section(
             "global",
@@ -696,7 +741,8 @@ def sections(r, inputs):
                     ru(x.result.solver_status),
                     str(len(x.result.rules)),
                     str(x.result.metrics.solver_queries),
-                    "\n".join(x.result.limitations),
+                    "Результат только для модели; трактовки и допущения не одобрены человеком. "
+                    "Полные данные сохранены в JSON.",
                 ]
                 for x in r.formal
             ]
@@ -709,36 +755,33 @@ def sections(r, inputs):
                 f"formal-{i}",
                 f"Свидетельства модели {i + 1}",
                 [
-                    "Происхождение формализации и условия: "
-                    + json.dumps(
-                        [
-                            dict(
-                                requirement_id=z.requirement_id,
-                                provenance=z.provenance.model_dump(mode="json"),
-                                scope=z.scope.model_dump(mode="json"),
-                                assumptions=z.assumptions,
-                                condition=z.condition.model_dump(mode="json"),
-                            )
-                            for z in x.result.rules
-                        ],
-                        ensure_ascii=False,
-                    ),
-                    "Ядро несовместимости: "
-                    + json.dumps(
-                        x.result.core.model_dump(mode="json") if x.result.core else None,
-                        ensure_ascii=False,
-                    ),
-                    "Конфликты и свидетели: "
-                    + json.dumps(
-                        [z.model_dump(mode="json") for z in x.result.conflicts], ensure_ascii=False
-                    ),
-                    "Присваивание модели: "
-                    + json.dumps(
-                        x.result.assignment.model_dump(mode="json")
-                        if x.result.assignment
-                        else None,
-                        ensure_ascii=False,
-                    ),
+                    "Ниже показаны достижимые входы, при которых последствия правил несовместимы. "
+                    "SAT общей модели не исключает конфликтов на отдельных входах.",
+                    *list(dict.fromkeys(a for z in x.result.rules for a in z.assumptions)),
+                    "Полные AST, источники, ядра и присваивания доступны в JSON-отчёте.",
+                ],
+                ["Требования источника", "Контрпример: вход", "Результат"],
+                [
+                    [
+                        "\n".join(
+                            q.statement
+                            for q in r.requirements
+                            if q.requirement_id in w.core.requirement_ids
+                        ),
+                        "; ".join(
+                            f"{v.name} = {v.value}" for v in w.triggering_state.values.values()
+                        ),
+                        f"Вход: {w.reachability_status}; последствия: {w.consequence_status}. "
+                        "Трактовка не подтверждена человеком.",
+                    ]
+                    for w in x.result.conflicts
+                ]
+                or [
+                    [
+                        "Конфликт не найден",
+                        "В пределах выполненных проверок",
+                        "Не доказательство полной корректности",
+                    ]
                 ],
             )
         )
@@ -752,7 +795,7 @@ def sections(r, inputs):
             headers=["Сценарий", "Статус", "События", "Конфликты", "Нарушения", "Достижимость"],
             rows=[
                 [
-                    x.result.scenario.scenario_id,
+                    x.result.scenario.label,
                     ru(x.result.status),
                     str(x.result.metrics.executed_events),
                     str(x.result.metrics.observed_conflicts),
@@ -770,15 +813,25 @@ def sections(r, inputs):
                 f"timeline-{i}",
                 f"Хронология сценария {i + 1}",
                 [
-                    "Исходное состояние: "
-                    + json.dumps(
-                        x.result.scenario.initial_state.model_dump(mode="json"), ensure_ascii=False
+                    x.result.scenario.label,
+                    "Ожидаемые последствия по правилам модели (могут конфликтовать): "
+                    + "; ".join(
+                        expression_text(rule.consequence.expression)
+                        for rule in x.result.scenario.rule_request.rules
                     ),
-                    "Допущения: "
-                    + json.dumps(
-                        [a.model_dump(mode="json") for a in x.result.scenario.assumptions],
-                        ensure_ascii=False,
+                    "Исходные тестовые входы: "
+                    + "; ".join(
+                        f"{v.definition.name} = {v.value}"
+                        for v in x.result.scenario.initial_state.variables.values()
                     ),
+                    "Итоговое состояние: "
+                    + "; ".join(
+                        f"{v.definition.name} = {v.value}"
+                        for v in x.result.final_state.variables.values()
+                    ),
+                    *[a.text for a in x.result.scenario.assumptions],
+                    "При конфликте переход не применяется; это реальный результат остановки "
+                    "модели, а не выбранное бизнес-решение.",
                 ],
                 ["Событие", "Время", "Исход", "Изменения состояния"],
                 [
@@ -786,9 +839,8 @@ def sections(r, inputs):
                         str(e.sequence),
                         str(e.virtual_time),
                         str(e.outcome),
-                        json.dumps(
-                            [a.model_dump(mode="json") for a in e.committed], ensure_ascii=False
-                        ),
+                        "; ".join(f"{a.variable_key} = {a.value}" for a in e.committed)
+                        or ("Не применены: конфликт правил" if e.conflicts else "Нет изменений"),
                     ]
                     for e in x.result.timeline.entries
                 ],

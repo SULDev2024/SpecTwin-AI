@@ -15,6 +15,7 @@ FORMAT = Literal["pdf", "json", "html", "docx", "md"]
 
 
 class ReportConfiguration(StrictModel):
+    profile: Literal["full_technical", "executive"] = "full_technical"
     synthetic_demo: bool = False
     language: Literal["ru"] = "ru"
     formats: list[FORMAT] = Field(
@@ -115,6 +116,24 @@ class ReportFinding(StrictModel):
     evidence: list[ReportEvidence]
     passport_status: str
     correction_statuses: list[str]
+    review_status: str = "potential"
+    review_note: str = ""
+    issue_group_id: str | None = None
+
+
+class ReportIssueGroup(StrictModel):
+    group_id: str
+    title: str
+    classification: str
+    finding_ids: list[str]
+    requirement_ids: list[str]
+    criteria: list[str]
+    sources: list[SourceReference]
+    original: str
+    problem: str
+    consequence: str
+    proposed_correction: str
+    acceptance_test: str
 
 
 class ReportGraphSummary(StrictModel):
@@ -221,6 +240,8 @@ class ReportData(StrictModel):
     input_hashes: dict[str, str]
     metrics: ReportMetrics
     redactions: int = 0
+    issue_groups: list[ReportIssueGroup] = Field(default_factory=list)
+    quality_review: dict = Field(default_factory=dict)
 
 
 class ReportArtifact(StrictModel):

@@ -661,6 +661,49 @@ class InvestigationService:
             + "; no semantic proof claimed.",
         )
 
+    def from_completed_analysis(self, analysis):
+        """Run existing deterministic LangGraph nodes over validated completed phases only."""
+        from app.schemas.investigations import InvestigationRequest
+
+        self.document = self.documents.get(analysis.request.document_id).content
+        if (
+            set(analysis.completed_steps) != {"extraction", "individual", "global"}
+            or analysis.document_fingerprint != self.document.fingerprint
+            or analysis.parser_version != self.document.parser_version
+        ):
+            raise DocumentError(
+                "completed_analysis_required", "Compatible completed phases required.", 409
+            )
+        for requirement in analysis.requirements:
+            validate_requirement(self.document, requirement)
+        request = InvestigationRequest(
+            document_id=self.document.document_id, mode="cache_only", max_requests=0
+        )
+        now = datetime.now(UTC)
+        # Preserve the source analysis and all provider records; projections get a new identity.
+        projected = analysis.model_copy(deep=True)
+        projected.analysis_id = "analysis_" + uuid.uuid4().hex
+        state = InvestigationResult(
+            investigation_id="investigation_" + uuid.uuid4().hex,
+            document_id=self.document.document_id,
+            document_fingerprint=self.document.fingerprint,
+            configuration=request,
+            compatibility_hash=compatibility(self.document, self.gemini.settings, request),
+            analysis=projected,
+            agents=list(DEFINITIONS),
+            request_budget=0,
+            coverage=WorkflowCoverage(analysis=projected.coverage),
+            phase_status={p: AgentStatus.completed for p in ("extraction", "individual", "global")},
+            completed_nodes=["extraction", "individual", "global"],
+            started_at=now,
+            updated_at=now,
+        )
+        with self.snapshots.lease(state.investigation_id), tracing_context(enabled=False):
+            output = self.graph.invoke(
+                state.model_dump(mode="python"), config={"recursion_limit": 40}
+            )
+            return self.snapshots.save(InvestigationResult.model_validate(output))
+
     def run(self, request):
         if request.mode == "fixture" and self.gemini.settings.app_env == "production":
             raise DocumentError("fixture_disabled", "Synthetic fixtures are development-only.", 403)

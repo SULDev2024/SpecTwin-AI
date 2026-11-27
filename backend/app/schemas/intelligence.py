@@ -229,7 +229,7 @@ class GeminiRequestMetrics(StrictModel):
     finish_reasons: list[str] = Field(default_factory=list)
     request_id: str
     stage: str
-    model: Literal["gemini-2.5-flash"] = "gemini-2.5-flash"
+    model: Literal["gemini-2.5-flash", "gemini-4-hydrogen"] = "gemini-2.5-flash"
     provenance: Literal["live", "cache", "fixture_replay", "blocked"]
     cache_key: str
     cache_status: Literal["hit", "miss", "bypass", "not_applicable"] = "miss"
@@ -295,7 +295,7 @@ class AnalysisResult(StrictModel):
     document_fingerprint: str
     parser_version: str
     schema_version: str = SCHEMA_VERSION
-    model: Literal["gemini-2.5-flash"] = "gemini-2.5-flash"
+    model: Literal["gemini-2.5-flash", "gemini-4-hydrogen"] = "gemini-2.5-flash"
     created_at: datetime
     updated_at: datetime
     prompt_metadata: dict[str, dict[str, str]] = Field(default_factory=dict)

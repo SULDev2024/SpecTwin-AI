@@ -35,3 +35,8 @@ npm run test:browser
 ```
 
 Extraction, individual assessment and global consistency use explicitly mocked independently authored fixtures. Local LangGraph orchestration, graph/evidence/correction/report services, Z3 and SimPy execute real code. Genuine provider execution is not claimed. No live Gemini request was made. Stage 3B remains unresolved.
+
+
+## Website integration publication update
+
+Five focused offline tests passed in the isolated publication checkout: existing public synthetic five-format report, public PDF parsing/rendering, immutable synthetic source, source-only website gates, and selected-run graph scoping. The public PDF dependency migration was retained. No live provider was invoked. Private archive-dependent tests were not copied into this update. The development website separately passed eleven actual Chrome sidebar workflows, graph export/impact, selection persistence and both preserved PDF downloads; its private artifacts are excluded from this repository. Existing full-suite validation below/above is historical, not a new full-suite run.

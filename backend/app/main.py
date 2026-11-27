@@ -28,15 +28,28 @@ def create_app(settings: Settings | None = None, *, ai_client_factory=None):
     configure_logging(settings.log_level)
     app = FastAPI(title="SpecTwin AI", version="0.3.0")
     repository = DocumentRepository(settings.document_storage_root, settings.document_limits)
+    catalog = None
+    if settings.website_submission_discovery:
+        from app.storage.submissions import FederatedDocuments, SubmissionCatalog
+
+        catalog = SubmissionCatalog()
+        repository = FederatedDocuments(repository, catalog)
     app.include_router(document_router(repository))
     intelligence = IntelligenceStore(
         settings.intelligence_storage_root, settings.intelligence_limits
     )
-    app.include_router(workbench_router(repository, intelligence))
+    app.include_router(
+        workbench_router(
+            repository, intelligence, catalog=catalog, live_enabled=settings.website_live_enabled
+        )
+    )
     app.include_router(integration_router(settings, repository, intelligence))
-    app.include_router(studio_router(repository, intelligence))
-    app.include_router(correction_router(repository, intelligence, settings))
-    app.include_router(report_router(settings, repository, intelligence))
+    app.include_router(studio_router(repository, intelligence, catalog=catalog))
+    app.include_router(correction_router(repository, intelligence, settings, catalog=catalog))
+    app.include_router(report_router(settings, repository, intelligence, catalog=catalog))
+    from app.api.website import website_router
+
+    app.include_router(website_router(settings, repository, client_factory=ai_client_factory))
     app.add_middleware(
         VerificationBodyLimit,
         paths={"/api/v1/reports", "/api/v1/reports/*"},

@@ -28,7 +28,16 @@ ROOT = Path(__file__).resolve().parents[2]
 ARCHIVE = ROOT / "docs/artifacts/stage-13b/full-v2t"
 
 
-def execute(args, *, settings=None, client_factory=None):
+def execute(
+    args,
+    *,
+    settings=None,
+    client_factory=None,
+    progress=None,
+    cancelled=None,
+    consolidate_analysis=False,
+    recovery_execution_id=None,
+):
     live = args.mode == "live"
     if live != bool(args.authorize_live) or (live and not 1 <= args.max_live_requests <= 30):
         raise DocumentError(
@@ -39,7 +48,7 @@ def execute(args, *, settings=None, client_factory=None):
     output = args.output_dir.absolute()
     if any(p.is_symlink() or p.is_junction() for p in (output, *output.parents)):
         raise DocumentError("unsafe_output", "Output links are forbidden.", 422)
-    if output.exists() and any(output.iterdir()):
+    if output.exists() and any(output.iterdir()) and not recovery_execution_id:
         raise DocumentError("output_not_empty", "Use a new empty output directory.", 409)
     settings = settings or (Settings() if live else Settings(_env_file=None))
     if (
@@ -63,7 +72,7 @@ def execute(args, *, settings=None, client_factory=None):
             )
         suffix = output.relative_to(ROOT / "docs/artifacts/stage-13b")
         storage = ROOT / "data/intelligence/stage13b-workspace" / suffix
-        if storage.exists():
+        if storage.exists() and not recovery_execution_id:
             raise DocumentError("store_exists", "Fresh live storage required.", 409)
     else:
         storage = output / "working-artifacts"
@@ -125,10 +134,30 @@ def execute(args, *, settings=None, client_factory=None):
             service = LiveExecutionService(
                 documents, intelligence, settings, output, client_factory=client_factory
             )
+            historical_attempts = 0
+            if recovery_execution_id:
+                state = service.checkpoints.load(recovery_execution_id)
+                if (
+                    not state.recovery
+                    or state.analysis.request.document_id != parsed.content.document_id
+                ):
+                    raise DocumentError(
+                        "recovery_checkpoint_required", "Prepared recovery required.", 409
+                    )
+                historical_attempts = sum(
+                    m.provenance == "live" for m in state.analysis.metrics.requests
+                )
+                # A failed attempt is consumed; another continuation requires another reviewed fork.
+                with (output / "resume-invocation.claim").open("xb") as claim:
+                    claim.write(b"explicit website resume invocation; no automatic retry")
             remaining = args.max_live_requests
             for phase in ("extraction", "individual", "global"):
-                if remaining <= 0:
+                if state and state.phase_status.get(phase) == "completed":
+                    continue
+                if remaining <= 0 or (cancelled and cancelled()):
                     break
+                if progress:
+                    progress(phase, state)
                 state = service.execute(
                     parsed.content.document_id,
                     phase,
@@ -138,13 +167,35 @@ def execute(args, *, settings=None, client_factory=None):
                     resume=state.execution_id if state else None,
                 )
                 actual = sum(m.provenance == "live" for m in state.analysis.metrics.requests)
-                remaining = args.max_live_requests - actual
+                remaining = args.max_live_requests - (actual - historical_attempts)
+                if progress:
+                    progress(phase, state)
                 if state.phase_status.get(phase) != "completed":
                     break
+        if progress:
+            progress("downstream", state)
+        investigation = None
+        if consolidate_analysis and state and not state.remaining_phases:
+            from app.services.gemini import GeminiService
+            from app.services.investigations import InvestigationService
+
+            def no_provider(**kwargs):
+                raise RuntimeError("Deterministic consolidation cannot construct a provider")
+
+            investigation = InvestigationService(
+                documents,
+                intelligence,
+                GeminiService(settings, intelligence, client_factory=no_provider),
+            ).from_completed_analysis(state.analysis)
         request = IntegrationRequest(
             document_id=parsed.content.document_id,
             mode="existing" if state else "document_only",
-            analysis_id=state.analysis.analysis_id if state else None,
+            analysis_id=investigation.analysis.analysis_id
+            if investigation
+            else state.analysis.analysis_id
+            if state
+            else None,
+            investigation_id=investigation.investigation_id if investigation else None,
         )
         result = ExecutionService(documents, intelligence, settings).execute(request)
         receipt = result.model_dump(mode="json")
@@ -152,6 +203,11 @@ def execute(args, *, settings=None, client_factory=None):
             sum(m.provenance == "live" for m in state.analysis.metrics.requests) if state else 0
         )
         receipt["authorized_live_cap"] = args.max_live_requests
+        if recovery_execution_id:
+            receipt["historical_provider_attempts"] = historical_attempts
+            receipt["new_provider_attempts"] = (
+                receipt["actual_provider_attempts"] - historical_attempts
+            )
         result = ReportStore(intelligence.root / "reports").get(receipt["artifacts"]["report"][0])
     manifest = result.manifest
     report_store = ReportStore(intelligence.root / "reports")
@@ -168,6 +224,8 @@ def execute(args, *, settings=None, client_factory=None):
     (output / "submission-manifest.json").write_text(
         json.dumps(receipt, indent=2), encoding="utf-8"
     )
+    if progress:
+        progress("finished", state if args.mode != "latest" else None)
     return receipt
 
 

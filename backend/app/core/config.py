@@ -16,7 +16,7 @@ class Settings(BaseSettings):
         env_file=ROOT / ".env", extra="ignore", hide_input_in_errors=True, env_nested_delimiter="__"
     )
     gemini_api_key: SecretStr = Field(default=SecretStr(""), exclude=True, repr=False)
-    gemini_model: Literal["gemini-2.5-flash"] = "gemini-2.5-flash"
+    gemini_model: Literal["gemini-2.5-flash", "gemini-4-hydrogen"] = "gemini-2.5-flash"
     app_env: Literal["development", "test", "production"] = "development"
     log_level: Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"] = "INFO"
     document_storage_root: Path = Field(
@@ -32,4 +32,6 @@ class Settings(BaseSettings):
     intelligence_limits: IntelligenceSettings = Field(default_factory=IntelligenceSettings)
     compact_limits: CompactLimits = Field(default_factory=CompactLimits)
     evidence_live_enabled: bool = False
+    website_live_enabled: bool = False
+    website_submission_discovery: bool = False
     provider_diagnostics_limits: DiagnosticLimits = Field(default_factory=DiagnosticLimits)

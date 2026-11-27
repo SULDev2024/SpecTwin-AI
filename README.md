@@ -116,3 +116,14 @@ These are actual application captures of independently authored fixtures. No org
 [Third-party notices](THIRD_PARTY_NOTICES.md) and the [dependency inventory](licenses/inventory.json) preserve supplied license/copyright texts. Fonts retain SIL OFL notices. The PDF replacement uses BSD/MIT/Apache components with PDFium's relevant third-party notices retained. No commercial license was purchased and no AGPL project relicensing was imposed. This is evidence of the dependency review, not a blanket legal opinion or a new contributor license.
 
 Synthetic outcomes are not semantic accuracy measurements. Precision/recall/F1/accuracy are not measured; independent semantic verification and fresh genuine automatic formalization remain incomplete. The private genuine run remains partial, with no claim of complete acceptance. No publication or hackathon form submission occurs automatically.
+
+
+## Website integration update
+
+The Local workspace supports saved analysis selection, document upload, bounded explicitly authorized jobs and incomplete-phase recovery. Run `scripts\start-website.cmd` after installing the dependencies above; stop with `scripts\stop-website.cmd`. Startup and uploads make no model requests. Keep Gemini 2.5 Flash as the default. Every live job requires explicit consent and a request budget; optional model availability is not a reliability guarantee.
+
+Historical graph requests are scoped to the selected document and report run. Document options load independently, navigation preserves the selection, and request deadlines are distinguished from obsolete request cancellation. Compatible saved solver rules, witnesses and simulation timelines appear in their studios. Executive and full technical report PDFs are generated from available evidence.
+
+This public repository still excludes all genuine organizer documents, analysis stores, generated reports and screenshots. A clean checkout opens the synthetic demonstration; it does not contain the private official run. "Latest official analysis" and "Official pilot" require a separately retained compatible private archive. No missing result is replaced by demonstration data. Public PDF processing continues to use pypdf/pdfplumber/PDFium; no PyMuPDF dependency was added.
+
+The private integration was verified across eleven sidebar pages in actual Chrome, including six saved Z3 rules, two conditional witnesses, four saved SimPy scenarios, graph impact, historical selection persistence and both unchanged report downloads. Those are private historical results, not results reproduced by this public checkout. Semantic analysis remains partial; source quotation validity does not establish semantic correctness.

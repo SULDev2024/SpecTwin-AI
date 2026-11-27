@@ -23,12 +23,12 @@ export function filterGraph(graph:Model<'KnowledgeGraph'>,filter:{search:string;
  const ids=new Set(nodes.map(n=>n.node_id));edges=edges.filter(e=>ids.has(e.source)&&ids.has(e.target));return {nodes,edges};
 }
 export default function GraphStudio({data,id}:{data:Bundle;id?:string}){
- const {s,language}=useStudio(),{workspace,documentId,demoCase,t,theme}=usePreferences();const queryString=new URLSearchParams({demo_case:demoCase,...(workspace==='local'&&documentId?{document_id:documentId}:{})}).toString();
+ const {s,language}=useStudio(),{workspace,documentId,runId,demoCase,t,theme}=usePreferences();const queryString=new URLSearchParams({demo_case:demoCase,...(workspace==='local'&&documentId?{document_id:documentId}:{}),...(workspace==='local'&&runId?{run_id:runId}:{})}).toString();
  const base=`/api/v1/studios/${workspace}/graphs`;
- const graphs=useQuery({queryKey:['studioGraphs',workspace,documentId,demoCase],enabled:workspace!=='local'||!!documentId,queryFn:({signal})=>request<Model<'KnowledgeGraph'>[]>(`${base}?${queryString}`,{signal}),retry:false});
+ const graphs=useQuery({queryKey:['studioGraphs',workspace,documentId,runId,demoCase,data.graph?.graph_id],enabled:workspace!=='local'||!!documentId,queryFn:({signal})=>data.graph&&['local','latest'].includes(workspace)?Promise.resolve([data.graph]):request<Model<'KnowledgeGraph'>[]>(`${base}?${queryString}`,{signal}),retry:false});
  const [parameters]=useSearchParams();
  const canvasRef=useRef<HTMLDivElement>(null);
- const [choice,setChoice]=useState('');const graph=graphs.data?.find(g=>g.graph_id===(choice||id))||graphs.data?.[0];
+ const [choice,setChoice]=useState('');const graph=graphs.data?.find(g=>g.graph_id===(choice||id||data.graph?.graph_id))||graphs.data?.[0];
  const [search,setSearch]=useState(''),[type,setType]=useState(''),[relation,setRelation]=useState(''),[verification,setVerification]=useState(''),[origin,setOrigin]=useState(''),[selected,setSelected]=useState(parameters.get('node')||''),[edgeId,setEdgeId]=useState(''),[neighbor,setNeighbor]=useState(true),[depth,setDepth]=useState(2),[layoutVersion,setLayoutVersion]=useState(0);
  const exported=useQuery({queryKey:['flowExport',workspace,documentId,demoCase,graph?.graph_id],enabled:!!graph,queryFn:({signal})=>request<FlowExport>(`${base}/${graph!.graph_id}/export?${queryString}`,{signal}),retry:false});
  const [impactTarget,setImpactTarget]=useState<{node:string;depth:number}|null>(null);

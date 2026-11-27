@@ -301,6 +301,7 @@ class GeminiService:
             {"api_version": "v1beta", "parameters": generation},
         )
         metric = GeminiRequestMetrics(
+            model=self.settings.gemini_model,
             request_id=uuid.uuid4().hex,
             stage=stage,
             provenance="blocked",
@@ -442,7 +443,7 @@ class GeminiService:
                         self.candidate_sink(stage, response, metric)
                     returned_model = response.model_version
                     if isinstance(returned_model, str) and re.fullmatch(
-                        r"gemini-2\.5-flash(?:-\d{3})?", returned_model
+                        re.escape(self.settings.gemini_model) + r"(?:-\d{3})?", returned_model
                     ):
                         metric.returned_model = returned_model
                     usage = response.usage_metadata

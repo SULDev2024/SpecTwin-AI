@@ -29,10 +29,11 @@ export function parseExactJson(text: string): unknown {
 
 export async function request<T>(path: string, options: RequestInit = {}, timeout = 60000): Promise<T> {
   const controller = new AbortController();
+  let timedOut = false;
   const cancel = () => controller.abort();
   if (options.signal?.aborted) controller.abort();
   options.signal?.addEventListener('abort', cancel, {once: true});
-  const timer = setTimeout(cancel, timeout);
+  const timer = setTimeout(() => {timedOut = true; cancel();}, timeout);
   try {
     const headers = new Headers(options.headers);
     if (options.body && !(options.body instanceof FormData)) headers.set('Content-Type', 'application/json');
@@ -44,15 +45,16 @@ export async function request<T>(path: string, options: RequestInit = {}, timeou
     return parseExactJson(await response.text()) as T;
   } catch (error) {
     if (error instanceof ApiError) throw error;
-    throw new ApiError(controller.signal.aborted ? 'request_cancelled' : 'backend_unavailable');
+    if (options.signal?.aborted && !timedOut) throw new DOMException('Obsolete request cancelled', 'AbortError');
+    throw new ApiError(timedOut ? 'request_timeout' : 'backend_unavailable');
   } finally {
     clearTimeout(timer);
     options.signal?.removeEventListener('abort', cancel);
   }
 }
 
-export const getBundle = (key: WorkspaceKey, documentId: string, signal?: AbortSignal) =>
-  request<Bundle>(`/api/v1/workbench/workspaces/${key}${key === 'local' && documentId ? `?document_id=${encodeURIComponent(documentId)}` : ''}`, {signal});
+export const getBundle = (key: WorkspaceKey, documentId: string, signal?: AbortSignal, runId = '') =>
+  request<Bundle>(`/api/v1/workbench/workspaces/${key}${key === 'local' ? `?${new URLSearchParams({...documentId ? {document_id: documentId} : {}, ...runId ? {run_id: runId} : {}})}` : ''}`, {signal});
 export const post = <T>(path: string, body: unknown) => request<T>(path, {method: 'POST', body: JSON.stringify(body)}, 180000);
 export function upload(file: File, signal?: AbortSignal) {
   const body = new FormData(); body.append('file', file);

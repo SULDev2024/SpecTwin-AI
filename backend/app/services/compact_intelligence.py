@@ -82,6 +82,7 @@ class CompactIntelligenceService(IntelligenceService):
                     raise ValueError("Checkpoint checksum mismatch")
                 parsed = schema.model_validate_json(json.dumps(checkpoint["response"]), strict=True)
                 if validate(parsed):
+                    self.last_call_valid = True
                     if "checkpoint_reuse" not in result.execution_provenance:
                         result.execution_provenance.append("checkpoint_reuse")
                     return parsed
@@ -129,11 +130,12 @@ class CompactIntelligenceService(IntelligenceService):
                 "response": response.model_dump(mode="json"),
                 "checksum": canonical_hash(response.model_dump(mode="json")),
             }
+        self.last_call_valid = good
         return response
 
     def _extract(self, document, result):
         context = self.context = self._context(document)
-        result.context_manifest = dict(context.manifest)
+        result.context_manifest = {**result.context_manifest, **context.manifest}
         result.context_manifest["unfinished_batches"] = []
         result.context_manifest["unfinished_stages"] = ["extraction", "individual", "global"]
         result.context_manifest["manifest_scope"] = "prepared_context_not_confirmed_model_review"
@@ -214,7 +216,7 @@ class CompactIntelligenceService(IntelligenceService):
                 validate,
             )
             result.requirements.extend(accepted)
-            if len(accepted) == len(response.requirements):
+            if self.last_call_valid and len(accepted) == len(response.requirements):
                 result.context_manifest["completed_extraction_batches"].append(
                     [s["id"] for s in batch]
                 )
@@ -232,8 +234,10 @@ class CompactIntelligenceService(IntelligenceService):
         result.requirements = list({r.requirement_id: r for r in result.requirements}.values())
         if not result.requirements:
             result.coverage.partial_reasons.append("No semantic requirements accepted.")
+        # Legacy completed_steps records function return; phase acceptance is a separate gate.
         result.completed_steps.append("extraction")
-        result.context_manifest["unfinished_stages"].remove("extraction")
+        if "extraction" in result.context_manifest.get("unfinished_stages", []):
+            result.context_manifest["unfinished_stages"].remove("extraction")
         self.store.save(result)
 
     def _inventory(self, result):
@@ -286,6 +290,9 @@ class CompactIntelligenceService(IntelligenceService):
 
     def _individual(self, document, result):
         inventory = self._inventory(result)
+        if getattr(self, "reuse_accepted_assessments", False):
+            assessed = {a.requirement_id for a in result.assessments}
+            inventory = [r for r in inventory if self.req_ids[r["id"]] not in assessed]
         criteria = self.limits.quality_criteria
         for batch in batches(
             self.context, "individual", inventory, self.gemini.settings.compact_limits
@@ -353,7 +360,8 @@ class CompactIntelligenceService(IntelligenceService):
             )
             self.store.save(result)
         result.completed_steps.append("individual")
-        result.context_manifest["unfinished_stages"].remove("individual")
+        if "individual" in result.context_manifest.get("unfinished_stages", []):
+            result.context_manifest["unfinished_stages"].remove("individual")
         self.store.save(result)
 
     def _global(self, document, result):
@@ -405,7 +413,8 @@ class CompactIntelligenceService(IntelligenceService):
                 "Global response did not report reviewing every section."
             )
         result.completed_steps.append("global")
-        result.context_manifest["unfinished_stages"].remove("global")
+        if "global" in result.context_manifest.get("unfinished_stages", []):
+            result.context_manifest["unfinished_stages"].remove("global")
         self.store.save(result)
 
     def _combined(self, document, result):

@@ -52,8 +52,8 @@ class WorkbenchData(StrictModel):
     reports: list[ReportData] = Field(default_factory=list)
     manifests: list[ReportManifest] = Field(default_factory=list)
     limitations: list[str] = Field(default_factory=list)
-    live_execution_enabled: Literal[False] = False
-    model: Literal["gemini-2.5-flash"] = "gemini-2.5-flash"
+    live_execution_enabled: bool = False
+    model: Literal["gemini-2.5-flash", "gemini-4-hydrogen"] = "gemini-2.5-flash"
 
 
 def historical_directory(key):
@@ -193,23 +193,67 @@ def summary(parsed):
     )
 
 
-def workbench_router(documents, intelligence):
+def workbench_router(documents, intelligence, *, catalog=None, live_enabled=False):
     router = APIRouter(prefix="/api/v1/workbench", tags=["workbench"])
 
     @router.get("/workspaces", response_model=list[Workspace])
     def workspaces():
         return [
+            Workspace(key="latest", read_only=True, provenance="historical_live_partial"),
+            Workspace(key="pilot", read_only=True, provenance="historical_live_partial"),
             Workspace(key="synthetic", read_only=True, provenance="synthetic_fixture"),
             Workspace(key="local", read_only=False, provenance="local_persisted"),
         ]
 
     @router.get("/workspaces/{key}", response_model=WorkbenchData)
     def get(
-        key: WorkspaceKey, document_id: str | None = Query(None, pattern=r"^doc_[a-f0-9]{32}$")
+        key: WorkspaceKey,
+        document_id: str | None = Query(None, pattern=r"^doc_[a-f0-9]{32}$"),
+        run_id: str | None = Query(None, pattern=r"^report_[a-f0-9]{32}$"),
     ):
+        if key == "latest" and catalog:
+            entries = catalog.entries()
+            official = catalog.official(entries=entries)
+            if official:
+                data = catalog.bundle(official, entries=entries)
+                data.workspace = Workspace(
+                    key="latest", read_only=True, provenance="latest_genuine_official_publication"
+                )
+                data.live_execution_enabled = live_enabled
+                return data
         if key != "local":
             return archived(key)
+        if catalog:
+            entries = catalog.entries()
+            entry = catalog.select(document_id, run_id, entries=entries)
+            if run_id and not entry:
+                raise DocumentError("run_not_found", "Run is outside selected document.", 404)
+            if entry:
+                data = catalog.bundle(entry, entries=entries)
+                data.live_execution_enabled = live_enabled
+                data.documents = (
+                    documents.list(0, 100, entries=entries)
+                    if getattr(documents, "catalog", None) is catalog
+                    else documents.list(0, 100)
+                )
+                working = CorrectionStore(intelligence)
+                for item in working.list(0, 100):
+                    value = working.get(item["correction_id"])
+                    if (
+                        value.request.document_id == data.document.content.document_id
+                        and value.request.analysis_id
+                        == (data.analysis.analysis_id if data.analysis else None)
+                    ):
+                        data.corrections.append(value)
+                if working.versions(data.document.content.document_id):
+                    data.limitations.append(
+                        "A local document revision exists. This analysis, its findings, graph, "
+                        "reports and evidence remain historical and are stale for the revised "
+                        "document; semantic reanalysis has not run."
+                    )
+                return data
         data = WorkbenchData(
+            live_execution_enabled=live_enabled,
             workspace=Workspace(key="local", read_only=False, provenance="local_persisted"),
             documents=documents.list(0, 100),
             limitations=[
@@ -291,12 +335,41 @@ def workbench_router(documents, intelligence):
             data.workspace.provenance = "synthetic_local"
         return data
 
+    @router.get("/local-runs")
+    def local_runs():
+        return (
+            [
+                dict(
+                    run_id=e["report"].metadata.report_id,
+                    document_id=e["document"].content.document_id,
+                    filename=e["document"].metadata.original_filename,
+                    generated_at=e["report"].metadata.generated_at,
+                    status=e["manifest"].status,
+                )
+                for e in catalog.entries()
+            ]
+            if catalog
+            else []
+        )
+
     @router.get("/workspaces/{key}/reports/{report_id}/download")
     def download(
-        key: Literal["latest", "pilot", "synthetic"],
+        key: WorkspaceKey,
         report_id: str,
         format: Literal["pdf", "json", "html", "docx", "md"] = "pdf",
     ):
+        if key == "local":
+            entry = catalog.select(run_id=report_id) if catalog else None
+            path = (
+                catalog.download(entry, format)
+                if entry
+                else ReportStore(intelligence.root / "reports").download(report_id, format)
+            )
+            return FileResponse(
+                path,
+                filename="report." + format,
+                media_type="application/pdf" if format == "pdf" else "application/octet-stream",
+            )
         directory = historical_directory(key)
         manifest = ReportManifest.model_validate_json((directory / "manifest.json").read_bytes())
         if report_id != manifest.report_id:
@@ -326,7 +399,7 @@ def workbench_router(documents, intelligence):
     @router.get("/workspaces/{key}/reports/{report_id}/preview")
     def preview(key: WorkspaceKey, report_id: str, page: int = Query(1, ge=1, le=1000)):
         path = (
-            ReportStore(intelligence.root / "reports").download(report_id, "pdf")
+            download(key, report_id, "pdf").path
             if key == "local"
             else download(key, report_id, "pdf").path
         )

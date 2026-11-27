@@ -104,6 +104,57 @@ def test_workflow_is_real_compiled_definition_not_execution(client):
     assert "persist" in result["nodes"]
 
 
+def test_publication_graph_is_scoped_to_one_selected_run():
+    """Historical discovery must not load every publication or leak another run's graph."""
+    from types import SimpleNamespace
+
+    bundle = archived("synthetic")
+    from app.knowledge_graph.construction import build_graph
+
+    bundle = bundle.model_copy(
+        update={"graph": build_graph(bundle.document.content, mode="synthetic")}
+    )
+    run_id = "report_" + "a" * 32
+    selected = object()
+    entries = [selected, object(), object()]
+    calls = []
+
+    def select(document_id, requested, *, entries):
+        assert len(entries) == 3
+        return (
+            selected
+            if document_id == bundle.document.content.document_id and requested == run_id
+            else None
+        )
+
+    def load(entry, *, entries):
+        assert entry is selected
+        calls.append(entry)
+        return bundle
+
+    catalog = SimpleNamespace(entries=lambda: entries, select=select, bundle=load)
+    app = FastAPI()
+
+    @app.exception_handler(DocumentError)
+    async def error(request, exc):
+        return JSONResponse(status_code=exc.http_status, content={"code": exc.code})
+
+    app.include_router(studio_router(None, None, catalog=catalog))
+    client = TestClient(app)
+    params = dict(document_id=bundle.document.content.document_id, run_id=run_id)
+    result = client.get("/api/v1/studios/local/graphs", params=params)
+    assert result.status_code == 200
+    assert len(result.json()) == len(calls) == 1
+    wrong_graph = "graph_" + "f" * 32
+    assert (
+        client.get(f"/api/v1/studios/local/graphs/{wrong_graph}/export", params=params).status_code
+        == 404
+    )
+    params["run_id"] = "report_" + "b" * 32
+    assert client.get("/api/v1/studios/local/graphs", params=params).status_code == 404
+    assert len(calls) == 2
+
+
 def test_stage12_provider_guard_and_genuine_mutation_boundary():
     from app.workbench_stage12 import app
 

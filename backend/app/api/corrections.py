@@ -1,5 +1,7 @@
 """Local review actions only; no authenticated organizational authority or inference GETs."""
 
+from typing import Literal
+
 from app.corrections.engine import CorrectionService
 from app.schemas.corrections import (
     AlternativeRequest,
@@ -11,6 +13,7 @@ from app.schemas.corrections import (
 )
 from app.schemas.intelligence import StrictModel
 from fastapi import APIRouter, Query
+from fastapi.responses import Response
 from pydantic import Field
 
 
@@ -18,7 +21,13 @@ class SequenceRequest(StrictModel):
     expected_sequence: int = Field(ge=1)
 
 
-def correction_router(documents, intelligence, settings=None):
+class EditableCopyRequest(StrictModel):
+    author: str = Field(min_length=1, max_length=100)
+    workspace: Literal["local", "latest", "pilot", "synthetic"] = "local"
+    run_id: str | None = Field(default=None, pattern=r"^report_[a-f0-9]{32}$")
+
+
+def correction_router(documents, intelligence, settings=None, *, catalog=None):
     service = CorrectionService(documents, intelligence)
     router = APIRouter(prefix="/api/v1/corrections", tags=["specflow"])
 
@@ -33,6 +42,86 @@ def correction_router(documents, intelligence, settings=None):
     @router.get("/{identity}", response_model=CorrectionWorkspace)
     def get(identity: str):
         return service.store.get(identity)
+
+    @router.post("/{identity}/editable-copy", response_model=CorrectionWorkspace, status_code=201)
+    def editable_copy(identity: str, request: EditableCopyRequest):
+        import uuid
+
+        from app.api.workbench import archived
+        from app.corrections.engine import event
+        from app.document_processing.common import DocumentError
+        from app.schemas.corrections import CorrectionStatus
+
+        if request.workspace == "local":
+            entry = catalog.select(run_id=request.run_id) if catalog and request.run_id else None
+            if not entry:
+                raise DocumentError(
+                    "source_run_required", "Select the historical analysis run.", 409
+                )
+            bundle = catalog.bundle(entry)
+        else:
+            bundle = archived(request.workspace)
+        source = next((w for w in bundle.corrections if w.correction_id == identity), None)
+        if not source or not source.eligibility.draft_allowed:
+            raise DocumentError(
+                "correction_not_editable", "Finding is unavailable or ineligible.", 409
+            )
+        w = source.model_copy(deep=True)
+        version, state = service.store.head(
+            w.request.document_id, w.request.document_fingerprint, w.base_requirements
+        )
+        if version != w.base_version:
+            raise DocumentError(
+                "stale_document", "A newer local revision exists; re-review is required.", 409
+            )
+        w.correction_id = "correction_" + uuid.uuid4().hex
+        w.sequence = 1
+        w.request.author = request.author
+        # Import a validated graph locally; the archived graph remains unchanged.
+        if bundle.graph and w.request.graph_id:
+            from app.storage.graphs import GraphStore
+
+            GraphStore(intelligence, documents).save(bundle.graph)
+        w.base_requirements = state
+        w.status = CorrectionStatus.awaiting_clarification
+        w.answers, w.decisions, w.patches, w.diffs, w.audit = [], [], [], [], []
+        w.approval = w.revision = w.derived_document = w.plan = w.revalidation = w.comparison = None
+        w.proposal.proposed_text = {}
+        event(
+            w,
+            "editable_fork_created",
+            "Editable copy of historical workspace " + identity,
+            request.author,
+            "human_authored",
+        )
+        return service.store.save(w)
+
+    @router.get("/{identity}/document-download")
+    def corrected_document(identity: str):
+        from app.document_processing.common import DocumentError
+
+        w = service.store.get(identity)
+        if not w.revision or not w.derived_document:
+            raise DocumentError(
+                "revision_required", "Apply an approved revision before downloading.", 409
+            )
+        import hashlib
+
+        text = "# SpecFlow structured revision\n\n" + "\n\n".join(
+            f"REQ-{i + 1}: {wording}" for i, wording in enumerate(w.revision.requirements.values())
+        )
+        if hashlib.sha256(text.encode()).hexdigest() != w.derived_document.content.fingerprint:
+            raise DocumentError(
+                "revision_integrity_failed", "Derived document checksum differs.", 409
+            )
+        return Response(
+            text,
+            media_type="text/markdown; charset=utf-8",
+            headers={
+                "Content-Disposition": 'attachment; filename="corrected-requirements.md"',
+                "X-Content-Type-Options": "nosniff",
+            },
+        )
 
     @router.get("/{identity}/export", response_model=CorrectionWorkspace)
     def export(identity: str):
@@ -82,11 +171,18 @@ def correction_router(documents, intelligence, settings=None):
         from app.services.gemini import GeminiService, InferenceError
 
         service._load(identity, request.expected_sequence)
+
         def forbidden(**kwargs):
             raise AssertionError("Stage 9 cache-only generation cannot initialize a provider")
+
         try:
-            return generate(service, [identity], GeminiService(settings or Settings(_env_file=None),
-                intelligence, client_factory=forbidden))
+            return generate(
+                service,
+                [identity],
+                GeminiService(
+                    settings or Settings(_env_file=None), intelligence, client_factory=forbidden
+                ),
+            )
         except InferenceError as exc:
             raise DocumentError("correction_cache_unavailable", exc.message, 409) from None
 

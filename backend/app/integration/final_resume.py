@@ -63,6 +63,7 @@ def request_plan(document, analysis, stage, settings, provider, targets):
     # Deterministic geometry for every Markdown table, without selecting expected defects.
     # Models can cite two actual rows of one block without guessing Unicode offsets.
     for source in payload["sources"]:
+        source["character_count"] = len(source["t"])
         if source["t"].lstrip().startswith("|"):
             cursor, spans = 0, []
             for number, line in enumerate(source["t"].splitlines(keepends=True), 1):
@@ -296,6 +297,7 @@ def execute(
     budget,
     source_root=None,
     client_factory=None,
+    cancelled=None,
 ):
     if not live or not authorize or budget != 2:
         raise ValueError("Explicit authorization and maximum two-request bound required")
@@ -378,6 +380,8 @@ def execute(
     save()
     last_error = None
     for planned in plan["requests"]:
+        if cancelled and cancelled():
+            break
         stage = planned["stage"]
         if stage.endswith("global"):
             gate = global_gate(document, analysis, recovery["target_requirement_ids"], last_error)

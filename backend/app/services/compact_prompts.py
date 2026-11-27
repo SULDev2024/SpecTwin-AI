@@ -6,6 +6,7 @@ from app.services.compact_context import compact_json
 
 VERSION = "prompt-3a.1"
 GLOBAL_VERSION = "prompt-3d.1"
+EXTRACTION_VERSION = "prompt-website-recovery.1"
 GLOBAL_REFERENCE_RULES = """Reference namespaces are disjoint:
 source_id accepts supplied S aliases; requirement_ids accepts supplied R aliases;
 reviewed_section_ids accepts supplied H headings.
@@ -25,7 +26,13 @@ TASKS = {
 APIs and examples. Separate explicit/inferred requirements and descriptive sources.
 source_ids are compact source ids; original_id only if present in cited text.
 Do not reproduce source quotes/metadata. Keep statements concise, complete and atomic;
-record uncertainty. Do not turn every descriptive sentence into a requirement.""",
+record uncertainty. Do not turn every descriptive sentence into a requirement.
+When assessment_target_source_ids is supplied, classify EVERY target source ID:
+each must occur in a requirement's source_ids or descriptive_source_ids. Open questions,
+headings and other non-requirement text still need explicit descriptive_source_ids;
+mentioning them in limitations does not classify their sources. Do not classify neighbor
+context-only IDs as targets. Never invent an answer or turn an open question into a rule.
+On recovery, extract/classify only the supplied unresolved targets; context is read-only.""",
     "individual": """Assess each requirement exactly once. outcomes positions follow criteria.
 issue_reasons keys are criterion names; give short reasons for potential_issue only.
 No prose for satisfied criteria. Use not_assessable for feasibility/necessity without facts.
@@ -43,7 +50,11 @@ def metadata(stage):
     task = stage.removeprefix("compact_")
     extra = GLOBAL_REFERENCE_RULES if task == "global" else ""
     return {
-        "version": GLOBAL_VERSION if extra else VERSION,
+        "version": GLOBAL_VERSION
+        if extra
+        else VERSION + "/" + EXTRACTION_VERSION
+        if task == "extraction"
+        else VERSION,
         "hash": hashlib.sha256((SYSTEM + TASKS[task] + extra).encode()).hexdigest(),
     }
 

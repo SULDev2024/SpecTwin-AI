@@ -19,6 +19,7 @@ backend/app/api/reports.py
 backend/app/api/simulations.py
 backend/app/api/studios.py
 backend/app/api/verifications.py
+backend/app/api/website.py
 backend/app/api/workbench.py
 backend/app/cli.py
 backend/app/core/ai_errors.py
@@ -50,8 +51,10 @@ backend/app/integration/formalization.py
 backend/app/integration/formalization_prompts.py
 backend/app/integration/live_cli.py
 backend/app/integration/live_execution.py
+backend/app/integration/official_recovery.py
 backend/app/integration/quotation_recovery.py
 backend/app/integration/received_prefix.py
+backend/app/integration/recovery.py
 backend/app/integration/reference_resume.py
 backend/app/integration/semantic.py
 backend/app/integration/synthetic.py
@@ -61,14 +64,18 @@ backend/app/knowledge_graph/fixtures.py
 backend/app/main.py
 backend/app/reporting/aggregation.py
 backend/app/reporting/collection.py
+backend/app/reporting/executive.py
 backend/app/reporting/fixtures.py
 backend/app/reporting/fonts/NotoSans-Bold.ttf
 backend/app/reporting/fonts/NotoSans-Regular.ttf
 backend/app/reporting/fonts/OFL.txt
 backend/app/reporting/localization.py
+backend/app/reporting/premium_pdf.py
+backend/app/reporting/quality.py
 backend/app/reporting/renderers.py
 backend/app/reporting/security.py
 backend/app/reporting/service.py
+backend/app/reporting/variants.py
 backend/app/schemas/compact.py
 backend/app/schemas/corrections.py
 backend/app/schemas/documents.py
@@ -131,6 +138,7 @@ backend/app/storage/provider_diagnostics.py
 backend/app/storage/reference_maps.py
 backend/app/storage/reports.py
 backend/app/storage/simulations.py
+backend/app/storage/submissions.py
 backend/app/storage/verifications.py
 backend/app/submission.py
 backend/app/verification/compiler.py
@@ -139,6 +147,7 @@ backend/app/verification/formalization.py
 backend/app/verification/integration.py
 backend/app/verification/solver.py
 backend/app/verification/validation.py
+backend/app/website_main.py
 backend/app/workbench_final.py
 backend/app/workbench_main.py
 backend/app/workbench_stage12.py
@@ -168,6 +177,7 @@ backend/tests/test_integration13b0.py
 backend/tests/test_intelligence.py
 backend/tests/test_investigations.py
 backend/tests/test_public_demo.py
+backend/tests/test_public_website.py
 backend/tests/test_quotation_recovery.py
 backend/tests/test_reference_reliability.py
 backend/tests/test_reporting.py
@@ -222,6 +232,7 @@ frontend/public/fonts/NotoSans-Regular.ttf
 frontend/public/fonts/OFL.txt
 frontend/src/api/client.ts
 frontend/src/api/schema.ts
+frontend/src/api/website.ts
 frontend/src/components/Distribution.tsx
 frontend/src/components/Shell.tsx
 frontend/src/components/ui.tsx
@@ -235,6 +246,7 @@ frontend/src/pages/Executions.tsx
 frontend/src/pages/Explorer.tsx
 frontend/src/pages/Findings.tsx
 frontend/src/pages/Investigations.tsx
+frontend/src/pages/LiveAnalyses.tsx
 frontend/src/pages/NotFound.tsx
 frontend/src/pages/Overview.tsx
 frontend/src/pages/Reports.tsx
@@ -803,6 +815,10 @@ scripts/prepare_final_simulation.py
 scripts/prepare_final_validation.py
 scripts/start-final.cmd
 scripts/start-final.ps1
+scripts/start-website.cmd
+scripts/start-website.ps1
 scripts/stop-final.ps1
+scripts/stop-website.cmd
+scripts/stop-website.ps1
 scripts/validate_stage03b.py
 scripts/validate_stage03c.py
